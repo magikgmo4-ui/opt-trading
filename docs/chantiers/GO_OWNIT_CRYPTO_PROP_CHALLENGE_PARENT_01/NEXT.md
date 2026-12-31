@@ -36,3 +36,6 @@ links:
 
 ## Priorité de reprise V11 — 31-12-2026
 H01_EMAIL SENT_VERIFIED : autorisation acquise, envoi vérifié à 19:47 UTC, aucune réponse correspondante retrouvée. Ne pas renvoyer ; attendre et qualifier la réponse. Cette instruction prévaut sur les demandes historiques d'autorisation/envoi. Formulaire wallet toujours bloqué ; DQ0 HOLD et G01–G09 maintenus.
+
+## V12 — suivi des supports (31-12-2026)
+Contrôle Gmail élargi par expéditeur : accusé Hyperliquid reçu à 19:47:20 UTC, demande prise en charge par Zendesk, aucune réponse de fond retrouvée. H01_EMAIL = ACK_VERIFIED ; formulaire toujours BLOCKED_REQUIRED_WALLET. D01 OWNIT : accusé à 18:54:48 UTC, réponse annoncée sous 12 h, aucune réponse de fond retrouvée. D02 reportée. DQ0 HOLD, R01–R09 et G01–G09 inchangés. Relecture documentaire des limites API officielles (https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits) : 1200 poids REST/min/IP, 10 connexions WS ; aucune licence de conservation établie. Aucun appel marché, achat, déploiement ni relance. Prochaine reprise : qualifier les réponses de fond, ne pas renvoyer les demandes.
