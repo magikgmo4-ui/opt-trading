@@ -30,7 +30,7 @@ archive_after_apply: false
 # GO_OWNIT_CRYPTO_RULES_AUDIT_01 — entrée atomique
 
 - GO_CHILD_ATTACHED_TO_PARENT : GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.
-- Branche héritée : go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01. Audit V8 : 86/86 offline, DQ0 partiel/HOLD, Student CLOSED_FINAL et rattachement candidat non approuvé ; V1–V7 conservées, 32 lignes réévaluées, 33 tests V5, 36 sizing et 27 contrôles V6, 18 contrôles documentaires et 35 fixtures V7, protocole collecte non déployé ; accusé réception support, AMF non complète/reportée ; OPEN/BLOCKED (pacte funded, Risk Disclosure, divergences, admissibilité Québec, sécurité, checkout).
-- NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01, continuation. NO GO achat ; playbook en attente.
+- Branche héritée : go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01 ; audit V15 synchronisé, 74/74 fixtures rejouées hors ligne, DQ0 HOLD, H01/D01 ACK_VERIFIED, AMF reportée, G01–G09 ouverts.
+- NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V16 (continuation documentaire hors ligne, OPEN/BLOCKED) ; NO GO achat, HOLD playbook.
 - Reprise : [NEXT](../../chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md) puis [rapport](../../chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md).
 - Agrégation globale pending ; aucune promotion implicite.

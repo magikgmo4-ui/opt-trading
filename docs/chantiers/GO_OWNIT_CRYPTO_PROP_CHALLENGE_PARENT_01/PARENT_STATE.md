@@ -27,14 +27,15 @@ point_de_reprise: docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/NEXT.m
 
 # GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01 — CANONICAL STATE
 
-Date : 2026-12-31 (Montréal) | Révision : 12 | Statut parent : OUVERT
-État : AUDIT V10 : AMF NON COMPLÈTE / REPORTÉE ; réponse support de fond en attente ; V5 33/33, V6 36/36 + 27/27 ; V7 qualification documentaire 18 contrôles d'exécution et 35/35 contrôles synthétiques, protocole collecte préparé non déployé. V8 86/86 contrôles hors ligne, DQ0 partiel/HOLD, Student CLOSED_FINAL, aucun réseau marché. V10 vérification humaine PASS, formulaire wallet obligatoire BLOCKED/NOT_SUBMITTED ; courriel alternatif PREPARED_NOT_SENT / AUTORISATION_DISTINCTE_EN_ATTENTE ; Trading Lab sélection fonctionnelle, attache formelle HOLD ; Student exclu, host UNASSIGNED. 9 gaps restent ouverts. NO GO achat, HOLD playbook.
+Date : 2026-12-31 (Montréal) | Révision : 15 (sync canonique) | Statut parent : OUVERT
+État : V15_SYNC_GIT_CANONICAL_01 — V13–V15 consolidés ; V14 32/32 et V15 42/42 fixtures rejouées hors ligne ; DQ0 HOLD, H01_EMAIL et D01 ACK_VERIFIED (dernier contrôle V12, aucune réponse de fond alors validée), H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED, D02 AMF non complète/reportée, R01–R09 et G01–G09 ouverts. Trading Lab evidence-only sélection fonctionnelle, contrat/attache structurelle HOLD ; Data Center candidat, Student CLOSED_FINAL exclu, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché/stockage réel/déploiement/runtime.
 
 ## 7_CANONICAL_STATE
+- État courant : V15_SYNC_GIT_CANONICAL_01 — V13–V15 consolidés ; V14 32/32 et V15 42/42 fixtures rejouées hors ligne ; DQ0 HOLD, H01_EMAIL et D01 ACK_VERIFIED (dernier contrôle V12, aucune réponse de fond alors validée), H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED, D02 AMF non complète/reportée, R01–R09 et G01–G09 ouverts. Trading Lab evidence-only sélection fonctionnelle, contrat/attache structurelle HOLD ; Data Center candidat, Student CLOSED_FINAL exclu, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché/stockage réel/déploiement/runtime. [Consolidation V13–V15](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/25_V13_V15_CANONICAL_SYNC.md). NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V16 (continuation documentaire hors ligne, OPEN/BLOCKED). Les lignes V1–V12 ci-dessous sont historiques et ne prévalent pas sur cet état.
 - Parent : GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01
 - Cadrage V1.0 : `01_cadrage_parent.md` ; document initial figé : [00_INITIAL_PROJECT_DOC.md](00_INITIAL_PROJECT_DOC.md), snapshot historique V0.1.
 - Mode : documentation et monitor-only ; branche `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01` ; aucune opération financière, wallet, PR, merge ni code runtime.
-- GO courant et NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — OPEN/BLOCKED, audit V1, preuves app V2, documentation officielle V3, suivi V4, tests arithmétiques V5, dimensionnement/stress V6 et qualification exécution/protocole collecte V7 et préflight droits/Student V8 et décision documentaire/plan conditionnel V9 et vérification du canal H01 V10 intégrés. [Rapport](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md) ; [lecture détaillée](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/06_OFFICIAL_DOCS_AUDIT.md).
+- Historique GO courant — GO_OWNIT_CRYPTO_RULES_AUDIT_01 : audit V1, preuves app V2, documentation officielle V3, suivi V4, tests arithmétiques V5, dimensionnement/stress V6 et qualification exécution/protocole collecte V7 et préflight droits/Student V8 et décision documentaire/plan conditionnel V9 et vérification du canal H01 V10 intégrés. [Rapport](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md) ; [lecture détaillée](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/06_OFFICIAL_DOCS_AUDIT.md).
 - S17 Terms publics datés du 7 septembre 2026 trouvés ; S18–S28 documentent mécanique deux phases, coûts, exécution, payout et restrictions. S29 contexte réglementaire. 32/32 lignes réévaluées, pas toutes clôturées. Contrat funded séparé et Risk Disclosure non obtenus, divergences refund et activation/résiliation, Québec, sécurité et précisions restantes.
 - Suivi V4 D01–D04 : demande écrite support@ownit.xyz envoyée le 31-12-2026 avec accord explicite, accusé de réception vérifié en V5, réponse de fond en attente ; D02 AMF non complète/reportée par l'utilisateur, formulaire non soumis ; checkout/preuves indépendantes à obtenir. [Suivi](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/07_DUE_DILIGENCE_FOLLOWUP.md). Aucun identifiant personnel de messagerie dans Git.
 - V5 : 33 cas arithmétiques synthétiques exécutés et convergents après correction de précision, six ambiguïtés exclues. [Preuves de calcul](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/08_RULES_ARITHMETIC_TESTS.md). Ce n'est pas une validation du moteur, des résultats de trading ou du risque.
@@ -58,14 +59,14 @@ A. Audit contractuel, sécurité et fiabilité. B. Playbook/risk. C. Backtest/fo
 ## 5_GO_PLAN
 | GO | Statut | Dépendance |
 |---|---|---|
-| GO_OWNIT_CRYPTO_RULES_AUDIT_01 | OPEN/BLOCKED — V10 droits partiels, DQ0 HOLD, H01 formulaire wallet obligatoire bloqué, courriel alternatif PREPARED_NOT_SENT / AUTORISATION_DISTINCTE_EN_ATTENTE, Trading Lab fonctionnel sélectionné / attache formelle HOLD, Student exclu, protocole non déployé, AMF reportée, réponse support de fond en attente | aucune |
+| GO_OWNIT_CRYPTO_RULES_AUDIT_01 | OPEN/BLOCKED — V15 synchronisée ; DQ0 HOLD, H01/D01 ACK_VERIFIED, 74/74 rejeu synthétique, attache formelle HOLD, G01–G09 ouverts | aucune |
 | GO_OWNIT_CRYPTO_RISK_PLAYBOOK_01 | EN ATTENTE | audit |
 | GO_OWNIT_CRYPTO_BACKTEST_VALIDATION_01 | EN ATTENTE | playbook |
 | GO_OWNIT_CRYPTO_EVALUATION_EXECUTION_01 | BLOQUÉ PAR GATE | tests et autorisation |
 | GO_OWNIT_CRYPTO_FUNDED_PAYOUT_01 | BLOQUÉ PAR GATE | challenge réussi |
 
 ## 6_FINAL_TARGET
-Phase A : matrice 32 points V3, suivi D01–D04, calculs arithmétiques V5, sizing/stress V6, coûts/exécution et protocole de collecte V7, droits et préflight V8 hors ligne, DQ0/H01 et plan conditionnel V9, qualification canal V10, neuf TX et six captures app conservées, Terms évaluation et documentation officielle deux phases lus. Compléter accord funded, Risk Disclosure, divergences contractuelles/refund, admissibilité Québec, sécurité, détails résiduels payout/exécution et checkout. NO GO achat, HOLD playbook.
+Phase A : audit V1–V15, V13 cadrage consommateur, V14/V15 schémas synthétiques et 74/74 rejoués. [Consolidation V13–V15](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/25_V13_V15_CANONICAL_SYNC.md). Compléter les preuves contractuelles, les droits et les contrats consommateurs ; aucune validation de stratégie ni de source réelle. NO GO achat, HOLD playbook.
 
 ## 8_VALIDATED_PLAN
 Cadrage et ordre des phases validés au niveau du projet par la demande d'ouverture ; le passage aux phases suivantes est conditionnel. Compte, risque, univers, seuils de performance et achat ne sont pas encore validés.
@@ -77,6 +78,7 @@ Stratégie intraday H4/H1 → M15/M5, 2 setups à qualifier : sweep et retournem
 Base de simulation proposée : compte 5K ou 10K (10K désormais candidat documenté, non choisi) ; risque 0,25 % tout compris par trade et cumulé ; stop jour -0,5 % ou 2 pertes, max 3 trades ; stop semaine -1,5 % ; suspension -3 % (sommet equity ou capital initial, premier seuil atteint) ; ratio net cible ≥2R ; réduire risque à proximité de l'objectif. Ce ne sont pas des paramètres autorisés pour achat/trading réel.
 
 ## 11_KEY_DECISIONS
+- V15 sync : conserver les quatre JSON source exacts du patch, Trading Lab evidence-only ; contrat Data Center candidat, aucune promotion, MPP ni machine modifiés. G01–G09/R01–R09 maintenus.
 - Parent documentaire, état évolutif, document initial figé.
 - Priorité audit/simulation ; aucune action financière sans décision explicite, pas de montée de taille ni intégration d'exécution.
 - V2 formules UI conservées ; V3 les règles publiques mécaniques sont exploitables en calcul/tests hors ligne seulement. Ne pas prendre un doc opérationnel pour garantie contractuelle ; départager les contradictions via texte daté et réponse écrite.
@@ -93,6 +95,7 @@ Base de simulation proposée : compte 5K ou 10K (10K désormais candidat documen
 Pas de martingale, pas de rattrapage de pertes, pas de réachat automatique, aucune obligation quotidienne de trader ; ne jamais partager la seed phrase ; portefeuille dédié si nécessaire ; vérification du contrat et des preuves ; discipline des gates.
 
 ## 13_ESTABLISHED
+- V13–V15 : synthèse V13 (aucun artefact autonome), fichiers V14/V15 récupérés et contrôlés, deux schémas valides et 74/74 fixtures rejouées. [Consolidation V13–V15](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/25_V13_V15_CANONICAL_SYNC.md). H01/D01 accusés seulement au dernier contrôle V12 ; aucune nouvelle qualification de droit.
 - Parent ouvert le 31 décembre 2026. Aucune donnée de performance personnelle mesurée.
 - Identité historique : OWNIT.XYZ s.r.o., IČO 29804892, immatriculée juillet 2026 ; FTMO Invest associé à 100 % à la constitution. Terms publics nomment la contrepartie évaluation ; ni garantie FTMO ni preuve de solvabilité.
 - Neuf transferts attribués à OWNIT, finalisés sur Solana ; 6 634,07 USDC, 5 destinataires rapportés, programme recoupé officiel. [Preuves](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/02_PAYOUT_EVIDENCE.md). Pas de droit au paiement ni réserves prouvés.
@@ -105,6 +108,7 @@ Pas de martingale, pas de rattrapage de pertes, pas de réachat automatique, auc
 - Canada/Québec non listés parmi exclusions publiques ; droit local exigé, non validation de l'admissibilité. AMF : liste des personnes agréées pour dérivés sans occurrence OWNIT ; modèle simulé à qualifier. D01 envoyé et accusé réception vérifié, réponse de fond non validée ; D02 non complet/reporté (formulaire non soumis). S30–S34 ajoutés, S21 lien corrigé.
 
 ## 14_HYPOTHESIS
+- V13–V15 : contrats consommateurs et provenance dataset non établis ; 99,5 % proposé en V13 non validé, seuil candidat V7 99 % inchangé ; SHA-256 intra-fixture syntaxique seulement ; aucune mesure réelle.
 - Remboursement réel de la fee remisée, qualification locale, droit au payout et protections du pacte funded, sécurité, arrondis, funding frontière horaire et recalcul du floor post-payout le même jour UTC non prouvés.
 - V6 : comparaison Base/Stress sous prix, incréments et buffers arbitraires ; ne jamais interpréter les scénarios comme limites réelles des pertes. 0,25 % par idée corrélée, 0,5 % jour, 1,5 % semaine, 3 % suspension restent hypothèses.
 - V7 : protocole externe candidat BTC/ETH/SOL, préflight DQ0, pilote 24h/7j, grille 2s et tailles fictives 1K/2K/4K/7K, critères de fraîcheur/qualité non approuvés ; student candidat isolé, capacité et machine split à arbitrer, pas d'allocation.
@@ -113,23 +117,24 @@ Pas de martingale, pas de rattrapage de pertes, pas de réachat automatique, auc
 - Compte 5K/10K, BTC/ETH/SOL et paramètres de risque à éprouver ; prix checkout/limites spécifiques non vérifiés. Aucune probabilité de réussite validée.
 
 ## 15_REMAINING_GAP
+- V16 : compatibilité effective Trading Lab/Data Center, contrôle digest sur données synthétiques, cohérence manifeste/agrégat, provenance et sémantique temporelle ; droits et gaps demeurent ouverts.
 - Pacte funded et Risk Disclosure ; cohérence Terms/Rulebook/FAQ sur remboursements, activation/inactivité/résiliation, conditions modifiables, sanctions et retrait.
 - Admissibilité écrite Québec et qualification indépendante, sécurité et solvabilité ; historique TX insuffisant comme garantie.
 - Checkout final, conditions offre/remboursement, limites notionnelles, détails coûts et reset intraday, règles discrétionnaires.
-- G06/G07 : minimum ordre, lot et caps réels OWNIT, modèle de marge/maintenance, fills/latence, funding exact, précision/FX et seuils discrétionnaires non résolus. DQ0 : texte Terms actuel, droits source externe (privé, rétention, dérivés, partage), géographie, H01 formulaire bloqué (wallet obligatoire, non soumis), canal email PREPARED_NOT_SENT / AUTORISATION_DISTINCTE_EN_ATTENTE, rattachement fonctionnel sélectionné mais scope MPP et contrat consommateur non validés, machine UNASSIGNED, Student exclu, capacité/quotas/horloge non mesurés ; aucune collecte, stockage ou lancement.
+- G06/G07 : minimum ordre, lot et caps réels OWNIT, modèle de marge/maintenance, fills/latence, funding exact, précision/FX et seuils discrétionnaires non résolus. DQ0 : texte Terms actuel, droits source externe (privé, rétention, dérivés, partage), géographie, H01 formulaire bloqué (wallet obligatoire, non soumis), canal email ACK_VERIFIED (V12, réponse de fond non validée), rattachement fonctionnel sélectionné mais scope MPP et contrat consommateur non validés, machine UNASSIGNED, Student exclu, capacité/quotas/horloge non mesurés ; aucune collecte, stockage ou lancement.
 - Choix de compte, disponibilité utilisateur, journal, backtest et forward test restent du ressort des GO ultérieurs.
 - [Gaps P0/P1 et questions](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/04_REMAINING_GAPS.md).
 
 ## 16_TODO — continuation du NEXT_GO
-1. Reprendre D01–D04 : attendre et lire réponse de fond au fil support par objet ; D02 AMF non complète/reportée, poursuivre les points indépendants ; obtenir pacte funded/Risk Disclosure et checkout sans achat ni signature ; vérifier audit/réserves.
-2. Comparer textes datés et preuve ; ne pas effacer les contradictions non résolues.
-3. Actualiser R01–R32 et gaps après preuve ; V5 33 cas et V6 36 + 27 cas exécutés, six ambiguïtés à retester si réponse. V7 18 contrôles documentaires et 35/35 fixtures synthétiques, protocole préparé. V8 : préflight et fixtures de référence 86/86 réalisés. V11 : Obtenir l'autorisation spécifique d'envoyer une seule demande d'orientation au support publié ; si accord, effectuer l'envoi et vérifier la réponse par objet, sinon conserver HOLD sans envoi. Obtenir conditions datées/droits/territoire, qualifier R01–R09 avant la décision DQ0 ; arbitrer scope MPP, contrat consommateur, machine et capacité séparément. Maintenir Student CLOSED_FINAL, aucune allocation, réseau/stockage réels HOLD. D01–D04 indépendants ; G01–G09 inchangés. Aucun nouveau GO, déploiement, achat ou backtest. Obtenir lots/limites/coûts réels sans achat ni signature si disponibles. Pas de backtest stratégique ni playbook avant gate.
-4. Réévaluer gate ; aucun nouveau GO tant que critères critiques non levés, aucune opération financière.
+1. Reprendre le parent, les initial docs et le rapport V13–V15 ; vérifier les réponses de fond H01/D01 sans relance, qualifier droits/territoire et R01–R09, G01–G09 sans présumer de licence. D02 reste reportée.
+2. Examiner les contrats existants Trading Lab et Data Center, documenter l'écart de scope producteur/consommateur et vérifier compatibilité/versioning sans modifier les MPP ni attacher le GO.
+3. Préparer des fixtures de vérification effective du SHA-256 d'un dataset synthétique (octets, sérialisation, provenance, intégrité, corruption), cohérence manifeste/agrégat, unicité et temps as-of ; aucun dataset réel, aucun flux, aucun seuil nouveau approuvé.
+4. Réévaluer uniquement sur preuves ; conserver DQ0 HOLD, GO_PARENT, host UNASSIGNED, NO GO achat et HOLD playbook tant que gates non levés ; aucun merge, déploiement ou runtime.
 
 ## 17_RESUME_POINT
-NEXT_GO = GO_OWNIT_CRYPTO_RULES_AUDIT_01 (continuation)
+NEXT_GO = GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V16 (continuation documentaire hors ligne, OPEN/BLOCKED)
 
-Point opérationnel : [NEXT child](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md) → rapport → gaps. Les preuves V1/V2, la lecture officielle V3, le suivi V4, les tests V5 et le dimensionnement/stress V6 et la qualification/protocole V7 sont intégrés. Reprendre sur [D01–D04](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/07_DUE_DILIGENCE_FOLLOWUP.md), les G01–G09 et le [dossier officiel](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/06_OFFICIAL_DOCS_AUDIT.md), en priorité réponse de fond support, pacte funded, Risk Disclosure et points indépendants. Reprendre [Protocole collecte V7](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/11_MARKET_DATA_COLLECTION_PROTOCOL.md) à DQ0 ; [Droits/DQ0 V8](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/12_HYPERLIQUID_DATA_RIGHTS_DQ0.md) ; [Préflight Student Lab](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/13_COLLECTOR_PREFLIGHT_STUDENT_LAB.md) ; [86 contrôles](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/17_PREFLIGHT_FIXTURE_REPORT.md). V11 : Obtenir l'autorisation spécifique d'envoyer une seule demande d'orientation au support publié ; si accord, effectuer l'envoi et vérifier la réponse par objet, sinon conserver HOLD sans envoi. Obtenir conditions datées/droits/territoire, qualifier R01–R09 avant la décision DQ0 ; arbitrer scope MPP, contrat consommateur, machine et capacité séparément. Maintenir Student CLOSED_FINAL, aucune allocation, réseau/stockage réels HOLD. D01–D04 indépendants ; G01–G09 inchangés. Aucun nouveau GO, déploiement, achat ou backtest. AMF reportée, non complète.
+Lire [NEXT child](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md), [Consolidation V13–V15](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/25_V13_V15_CANONICAL_SYNC.md), puis rapport et gaps. Ne pas renvoyer H01/D01.
 
 Commande de reprise à utiliser dans n'importe quelle nouvelle conversation :
 "Reprendre GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01. Retrouve et lis `docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md` sur GitHub dans `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`, puis `01_cadrage_parent.md` et `00_INITIAL_PROJECT_DOC.md`. Repars de 7_CANONICAL_STATE, puis 1/2/4 et 5/6. Exécute uniquement le NEXT_GO ; distingue ESTABLISHED, HYPOTHESIS et TODO. À la clôture, mets à jour l'état canonique et le point de reprise. Ne modifie pas le plan initial sans décision explicite."
@@ -160,6 +165,8 @@ Bloc de continuité : ID parent + chemins Git + NEXT_GO + invariants. Git est la
 
 | 2026-12-31 | V10 vérification H01 et orientation juridique | Challenge humain PASS, wallet obligatoire, formulaire non soumis ; courriel PREPARED_NOT_SENT / AUTORISATION_DISTINCTE_EN_ATTENTE ; DQ0 HOLD, D01 accusé, D02 reportée, G01–G09 ouverts, aucun runtime | GO_OWNIT_CRYPTO_RULES_AUDIT_01 continuation V11 |
 
+| 2026-12-31 | V13–V15 et synchronisation Git | V13 cadrage ; 32/32 + 42/42 fixtures rejouées ; 4 JSON préservés ; gates inchangés | V16 documentaire |
+
 ## Rattachement et reprise Git
 - GO_STRUCTURAL_ROLE: GO_PARENT ; NEXT_ATTACH_TARGET : PF_PERF_ENGINE_TRADING_LAB / MT_PERF_ENGINE_TRADING_LAB / MPP_PERF_ENGINE_TRADING_LAB sélection fonctionnelle V9, SELECTED_FUNCTIONAL_PENDING_FORMAL_SCOPE ; MPP/contrat consommateur et attache structurelle restent HOLD. Student CLOSED_FINAL exclu, host UNASSIGNED, aucune allocation. Voir [plan V9](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/19_V9_ATTACHMENT_CONDITIONAL_IMPLEMENTATION.md).
 - Repo : `magikgmo4-ui/opt-trading`, branche `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`. Base d'ouverture : `4b974100b0703cec743023dfa665ae50ddd9813d`.
@@ -171,3 +178,7 @@ L'autorisation explicite V11 est acquise. H01_EMAIL = SENT_VERIFIED (courriel en
 
 ## V12 — suivi des supports (31-12-2026)
 Contrôle Gmail élargi par expéditeur : accusé Hyperliquid reçu à 19:47:20 UTC, demande prise en charge par Zendesk, aucune réponse de fond retrouvée. H01_EMAIL = ACK_VERIFIED ; formulaire toujours BLOCKED_REQUIRED_WALLET. D01 OWNIT : accusé à 18:54:48 UTC, réponse annoncée sous 12 h, aucune réponse de fond retrouvée. D02 reportée. DQ0 HOLD, R01–R09 et G01–G09 inchangés. Relecture documentaire des limites API officielles (https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits) : 1200 poids REST/min/IP, 10 connexions WS ; aucune licence de conservation établie. Aucun appel marché, achat, déploiement ni relance. Prochaine reprise : qualifier les réponses de fond, ne pas renvoyer les demandes.
+
+## Actualisation V15 — priorité canonique
+V15_SYNC_GIT_CANONICAL_01 — V13–V15 consolidés ; V14 32/32 et V15 42/42 fixtures rejouées hors ligne ; DQ0 HOLD, H01_EMAIL et D01 ACK_VERIFIED (dernier contrôle V12, aucune réponse de fond alors validée), H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED, D02 AMF non complète/reportée, R01–R09 et G01–G09 ouverts. Trading Lab evidence-only sélection fonctionnelle, contrat/attache structurelle HOLD ; Data Center candidat, Student CLOSED_FINAL exclu, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché/stockage réel/déploiement/runtime.
+[Consolidation V13–V15](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/25_V13_V15_CANONICAL_SYNC.md). Les états précédents sont conservés comme historique. GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V16 (continuation documentaire hors ligne, OPEN/BLOCKED).

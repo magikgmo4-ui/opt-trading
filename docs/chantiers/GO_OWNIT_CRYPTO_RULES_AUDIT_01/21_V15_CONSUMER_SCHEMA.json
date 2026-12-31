@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "source",
+    "symbol",
+    "kind",
+    "synthetic",
+    "rights",
+    "export_allowed",
+    "start_ms",
+    "end_ms",
+    "observed_ms",
+    "expected",
+    "valid",
+    "spread_bps",
+    "unit",
+    "dataset_id",
+    "sha256",
+    "duplicates",
+    "missing"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.2"
+    },
+    "source": {
+      "const": "hyperliquid"
+    },
+    "symbol": {
+      "enum": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "cost_aggregate",
+        "quality_manifest"
+      ]
+    },
+    "synthetic": {
+      "const": true
+    },
+    "rights": {
+      "const": "HOLD"
+    },
+    "export_allowed": {
+      "const": false
+    },
+    "start_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "end_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "observed_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "expected": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "valid": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "spread_bps": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]+(\\.[0-9]+)?$"
+    },
+    "unit": {
+      "const": "bps"
+    },
+    "dataset_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_-]+$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "duplicates": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "missing": {
+      "type": "integer",
+      "minimum": 0
+    }
+  }
+}
