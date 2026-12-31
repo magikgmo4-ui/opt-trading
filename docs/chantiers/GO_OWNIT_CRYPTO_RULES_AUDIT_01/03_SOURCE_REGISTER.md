@@ -78,6 +78,12 @@ Consultées le 31 décembre 2026. Les liens et synthèses sont datés ; Terms pu
 | S47 | [Support officiel](https://hyperliquid.gitbook.io/hyperliquid-docs/support) ; [formulaire](https://hyperliquid.zendesk.com/hc/en-us/requests/new) | Canal de clarification | Brouillon V8 non envoyé, permission spécifique nécessaire |
 | S48 | [Foundation non-validating node](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/nodes/foundation-non-validating-node) | Conditions particulières accès node | Ne pas extrapoler à API directe ni contourner restrictions |
 
+| S49 | [FAQ API support](https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/building-on-hyperliquid/i-have-api-related-questions) | Primaire, questions API orientées vers Discord #api-traders, pas de ticket technique | Ne vaut pas canal juridique/autorité de licence ; aucun post |
+| S50 | [Guide support](https://hyperliquid.gitbook.io/hyperliquid-docs/support) et [Zendesk](https://hyperliquid.zendesk.com/hc/en-us/requests/new) | Guide officiel, formulaire sans PJ ; accès interactif V9 vérification humaine Cloudflare | H01 autorisé conditionnellement, non soumis ; aucun champ ni ticket |
+| S51 | [Hyper Foundation](https://hyperfoundation.org/) | Site officiel mentionne Terms et Privacy Policy | Pas de texte applicable à l'API directe établi ; ne pas confondre les entités/conditions |
+
+Recontrôle V9 : S39 et S38 relus, S44 toujours illisible par consultation documentaire ; S49–S51 ajoutés. H01 juridique préparé, autorisation conditionnelle obtenue mais vérification humaine bloque le formulaire, aucun envoi. Voir [DQ0 V9](18_V9_DQ0_RIGHTS_SUBMISSION.md). G01–G09 inchangés.
+
 Recontrôle V8 : S39 documente l'enregistrement API pour autres historiques ; S44 toujours illisible, S36 plafond 500/range et timestamp funding non exactement heure, S37 champs trades utilisateur/hash exclus avant persistance, S38 quotas. V8 aucune connexion marché et DQ0 toujours ouvert. [Droits](12_HYPERLIQUID_DATA_RIGHTS_DQ0.md).
 
 Recontrôle V7 du 31-12-2026 : S17/S19/S21–S23/S26 et S35–S44 ; les liens OWNIT directs initialement non accessibles ont été rouverts via références V6. Les sources externes documentent des interfaces, pas leur exercice ni une licence générale sur les données. Pas de closure de G06/G07.
