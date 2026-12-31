@@ -29,7 +29,7 @@ archive_after_apply: false
 
 # GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01 — entrée atomique
 
-- OPEN — chantier parent documentaire ; child GO_OWNIT_CRYPTO_RULES_AUDIT_01 OPEN/BLOCKED, audit public V1 livré.
+- OPEN — chantier parent documentaire ; child GO_OWNIT_CRYPTO_RULES_AUDIT_01 OPEN/BLOCKED, audit V2 (six captures in-app, formules évaluation établies ; contrat/funded en attente).
 - Branche : `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01` ; base : `sot/mainline`.
 - Cible : audit et préparation d'une méthode de challenge OWNIT, tests avant toute décision financière.
 - NEXT_GO : `GO_OWNIT_CRYPTO_RULES_AUDIT_01` (continuation ; NO GO achat, HOLD playbook).

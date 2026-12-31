@@ -43,5 +43,6 @@ Consultées le 31 décembre 2026. Les liens et synthèses sont datés ; pas de c
 | S13 | [CIRO — CTP](https://www.ciro.ca/firms/becoming-crypto-asset-trading-platform) | Processus des plateformes crypto | Applicabilité au service simulé à clarifier |
 | S14 | [Publications OWNIT via miroir](https://teapawt.org/ownit_xyz) | Promotion Seeker première évaluation annoncée 28–30 décembre | Code, expiration, taille, remboursement réels à confirmer |
 | S15 | [Solana — sécurité](https://solana.com/learn/staying-safe-on-solana) | Bonnes pratiques portefeuille et signatures | Pas d'attestation de sécurité OWNIT |
+| S16 | [Six captures app OWNIT, synthèse E01–E06](05_APP_EVALUATION_EVIDENCE.md) | Évaluation one-step 10K, tarif 95/47,50 affiché, règles 10/3/8, reset, balance/equity, best day 50 % et gate non éliminatoire, remboursement 100 % premier payout | Preuve UI reçue le 31 décembre, version app/date de capture inconnues ; pas de contrat signé, checkout final ou détails funded |
 
 Les sources secondaires ne sont pas garanties indépendantes économiquement. Le registre ne stocke aucun identifiant privé, coordonnées de résident, wallet personnel ou secret.

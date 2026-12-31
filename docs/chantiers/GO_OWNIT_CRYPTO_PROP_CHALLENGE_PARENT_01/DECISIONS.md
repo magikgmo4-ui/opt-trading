@@ -33,8 +33,10 @@ links:
 | 2026-12-31 | Audit puis simulation puis décision ; aucun achat sans autorisation. | ACCEPTÉ |
 | 2026-12-31 | 5K/10K, BTC/ETH/SOL, 0,25 % de risque et limites proposées. | HYPOTHÈSES À TESTER |
 | 2026-12-31 | Inbox locale ; aucune agrégation globale ni promotion de produit. | DIFFÉRÉ |
-
 | 2026-12-31 | Child GO_OWNIT_CRYPTO_RULES_AUDIT_01 ouvert sur branche parent ; recherche publique V1 livrée, 32 règles/contrôles et neuf TX vérifiées. | APPLIQUÉ |
 | 2026-12-31 | NO GO achat et HOLD passage playbook : contrat, éligibilité, formules et payout non établis. | GATE BLOQUÉ |
+
+| 2026-12-31 | S16 E01–E06 intégrées : formules évaluation/app, best day et tarif affiché 10K ; ne pas les assimiler à un contrat ni à une sélection de compte. | APPLIQUÉ |
+| 2026-12-31 | Gate réévalué : contrat/funded/payout, frais, checkout, Québec restant ; NO GO achat, HOLD playbook maintenus. | BLOQUÉ |
 
 Invariants : ne pas confondre plan, hypothèses et performance prouvée ; aucune opération financière ; aucune clé/seed ; pas de martingale ou achat automatique ; ne pas modifier la fiche initiale.
