@@ -165,3 +165,6 @@ Bloc de continuité : ID parent + chemins Git + NEXT_GO + invariants. Git est la
 - Repo : `magikgmo4-ui/opt-trading`, branche `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`. Base d'ouverture : `4b974100b0703cec743023dfa665ae50ddd9813d`.
 - Index global inchangé ; entrée atomique `docs/index/inbox/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.md` à agréger ultérieurement.
 - Commande de reprise : lire PARENT_STATE, 01_cadrage_parent, 00_INITIAL_PROJECT_DOC puis NEXT.md ; exécuter uniquement NEXT_GO et mettre à jour l'état canonique en fin de session.
+
+## Actualisation V11 — rapprochement documentaire (31-12-2026)
+L'autorisation explicite V11 est acquise. H01_EMAIL = SENT_VERIFIED (courriel envoyé le 31-12-2026 à 19:47 UTC, vérifié dans le dossier Envoyés par objet ; aucune réponse correspondante retrouvée lors du contrôle). Cette actualisation prévaut sur les mentions historiques PREPARED_NOT_SENT / AUTORISATION_DISTINCTE_EN_ATTENTE ci-dessus. Ne pas renvoyer la demande. H01_ZENDESK_FORM reste BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED. DQ0 HOLD, R01–R09 et G01–G09 inchangés ; aucun achat, playbook, collecte ou déploiement autorisé. Prochaine action : attendre et qualifier une réponse de fond, sans présumer de droits.
