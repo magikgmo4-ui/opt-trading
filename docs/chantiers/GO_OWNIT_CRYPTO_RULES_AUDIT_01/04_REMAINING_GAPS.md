@@ -22,10 +22,10 @@ links:
   - docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md
 ---
 
-# 15_REMAINING_GAP / 16_TODO — V4
+# 15_REMAINING_GAP / 16_TODO — V5
 
 ## Pièces acquises, portée limitée
-S16 : six captures UI. S17–S28 : Terms publics 07-09-2026, Rulebook, payout, FAQ, Fees, Markets, Funding, admissibilité et exécution ; [lecture détaillée](06_OFFICIAL_DOCS_AUDIT.md). 32 lignes réévaluées, aucune prétention de clôture contractuelle. S27 recoupe le programme de neuf TX. S29 contexte réglementaire ; pas de qualification OWNIT. Aucun achat ni wallet. V4 : recontrôle ciblé S30–S34 ; demande support envoyée après autorisation explicite, AMF préparée non soumise. [Suivi D01–D04](07_DUE_DILIGENCE_FOLLOWUP.md).
+S16 : six captures UI. S17–S28 : Terms publics 07-09-2026, Rulebook, payout, FAQ, Fees, Markets, Funding, admissibilité et exécution ; [lecture détaillée](06_OFFICIAL_DOCS_AUDIT.md). 32 lignes réévaluées, aucune prétention de clôture contractuelle. S27 recoupe le programme de neuf TX. S29 contexte réglementaire ; pas de qualification OWNIT. Aucun achat ni wallet. V4 : recontrôle ciblé S30–S34 ; demande support envoyée après autorisation explicite, AMF préparée non soumise. [Suivi D01–D04](07_DUE_DILIGENCE_FOLLOWUP.md). V5 : accusé de réception obtenu, réponse de fond en attente ; D02 marqué NON COMPLET / REPORTÉ par l'utilisateur. [33 cas arithmétiques et six ambiguïtés](08_RULES_ARITHMETIC_TESTS.md) ; aucun gap contractuel fermé.
 
 ## Questions résiduelles par priorité — demande écrite envoyée à support@ownit.xyz le 31-12-2026 ; G01–G09 restent ouverts jusqu'aux preuves
 
@@ -41,7 +41,7 @@ S16 : six captures UI. S17–S28 : Terms publics 07-09-2026, Rulebook, payout, F
 | G08 | P1 | Checkout 10K montré à 47,50 USD : prix final, taxes/frais prestataire, éligibilité/expiration de l'offre et autres tailles, sans confirmer achat ni signer. | Récapitulatif expurgé, tarif exact, contrat applicable. |
 | G09 | P0 | Audit programme Solana, gouvernance et autorité d'upgrade, garde et flux trésorerie, preuve de solvabilité et conditions du paiement. | Preuves indépendantes ou risque résiduel explicitement non démontré soumis à décision ; aucune seed/clé/signature. |
 
-Aucune réponse n'est validée à ce checkpoint. P0 bloque gate formel ; P1 nécessaire avant décision achat et simulation qualifiée selon portée. Aucune obligation de répondre par prise de risque ; absence de réponse = NON VÉRIFIÉ. Ne pas publier de données personnelles, d'UID, wallet, clé, seed ou KYC. Voir [registre](03_SOURCE_REGISTER.md).
+Aucune réponse de fond n'est validée à ce checkpoint. D02/G02 reste un P0 non complet ; l'utilisateur a demandé de poursuivre les points indépendants, sans lever le gate. P0 bloque gate formel ; P1 nécessaire avant décision achat et simulation qualifiée selon portée. Aucune obligation de répondre par prise de risque ; absence de réponse = NON VÉRIFIÉ. Ne pas publier de données personnelles, d'UID, wallet, clé, seed ou KYC. Voir [registre](03_SOURCE_REGISTER.md).
 
 ## Gate actualisé
 | Contrôle | Statut |
@@ -52,8 +52,8 @@ Aucune réponse n'est validée à ce checkpoint. P0 bloque gate formel ; P1 néc
 | Terms évaluation | PUBLIC, divergence activations/refund, non acceptés |
 | Accord funded/Risk Disclosure | BLOQUANT, non trouvés publiquement |
 | Payout/droit/conditions discrétionnaires | PARTIEL, gate critique |
-| Québec et sécurité | BLOQUANT, preuves insuffisantes |
+| Québec et sécurité | BLOQUANT, AMF non complète/reportée et preuves indépendantes insuffisantes |
 | Prix final | PARTIEL, 10K affiché seulement |
 | Décision | NO GO achat, HOLD playbook, OPEN/BLOCKED |
 
-Reprise : consulter le fil D01, soumettre D02 via l'utilisateur, obtenir D03 et D04, documenter date/version et preuve expurgée, actualiser R01–R32, soumettre gate. Tests arithmétiques hors ligne permis dans cet audit uniquement ; aucun child suivant ouvert. Achat reste derrière simulation et autorisation explicite.
+Reprise : consulter le fil D01 pour réponse de fond, reprendre D02 seulement avec l'utilisateur, obtenir D03 et D04, documenter date/version et preuve expurgée, actualiser R01–R32, soumettre gate. Tests arithmétiques hors ligne permis dans cet audit uniquement ; aucun child suivant ouvert. Achat reste derrière simulation et autorisation explicite.

@@ -27,7 +27,7 @@ links:
 Statut : préparé, non appliqué aux index globaux.
 - GO_ID : `GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`
 - rôle : GO_PARENT
-- statut : OPEN — documentaire, child GO_OWNIT_CRYPTO_RULES_AUDIT_01 OPEN/BLOCKED V4 (support contacté ; réponse, AMF, pacte funded et divergences en attente)
+- statut : OPEN — documentaire, child GO_OWNIT_CRYPTO_RULES_AUDIT_01 OPEN/BLOCKED V5 (accusé réception support ; AMF non complète/reportée, 33 tests arithmétiques ; pacte funded et divergences en attente)
 - cible : méthode de challenge OWNIT qualifiée en simulation + suivi conditionnel funded/payout
 - NEXT_GO : `GO_OWNIT_CRYPTO_RULES_AUDIT_01` (continuation ; gate bloqué)
 - référence : `docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/01_cadrage_parent.md` et `docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md`

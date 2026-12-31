@@ -91,3 +91,6 @@ Les paramètres de risque, le compte 5K/10K et les setups initiaux ne sont pas v
 
 ## 11_KEY_DECISIONS / 15_REMAINING_GAP
 **NO GO achat ; HOLD passage playbook ; enfant OPEN/BLOCKED.** La lecture publique a levé l'essentiel des inconnues mécaniques ; preuves contractuelles funded, Risk Disclosure, confirmation Québec et arbitrage refund/activation/résiliation restent critiques. Vérifier checkout, limites de marché, sécurité et conditions discrétionnaires. Aucun autre GO ouvert ou achat autorisé. Reprendre [gaps et questions ciblées](04_REMAINING_GAPS.md).
+
+
+> Addendum V5 (31-12-2026) : accusé de réception du support vérifié, aucune réponse de fond validée. D02 AMF non complet/reporté (G02 P0). [Tests arithmétiques hors ligne](08_RULES_ARITHMETIC_TESTS.md) : 33/33 après correction de précision, six ambiguïtés restantes ; pas de test du moteur réel, ni de backtest, ni de validation du risque. Matrice V3 inchangée sur le fond ; NO GO achat/HOLD playbook.

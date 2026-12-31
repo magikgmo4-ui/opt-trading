@@ -25,11 +25,12 @@ links:
 # ACTIVE
 
 - Parent OPEN (documentation ; horizon multi-session).
-- Child actif unique : GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED après audit public V1, preuves in-app V2 lecture officielle V3 et suivi V4 ; aucune clôture.
+- Child actif unique : GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED après audit public V1, preuves in-app V2 lecture officielle V3, suivi V4 et tests V5 ; aucune clôture.
 - NEXT_GO : `GO_OWNIT_CRYPTO_RULES_AUDIT_01`.
 - Branche dédiée `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01` ; pas d'activité machine/runtime.
 - Le 10K affiché 47,50 $ est candidat, pas de choix définitif ni achat ; stratégie non validée.
-- Support contacté 31-12-2026 avec autorisation explicite ; demande AMF prête non soumise, attendre preuves. [Suivi](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/07_DUE_DILIGENCE_FOLLOWUP.md).
+- Support contacté 31-12-2026 avec autorisation explicite ; accusé réception vérifié, attendre réponse de fond ; D02 AMF NON COMPLET / REPORTÉ, formulaire non soumis. [Suivi](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/07_DUE_DILIGENCE_FOLLOWUP.md).
+- V5 : 33 tests arithmétiques synthétiques convergents, six ambiguïtés ; seuls travaux indépendants permis. Aucun backtest ni déblocage de gate.
 - Blocage confirmé : pacte funded/Risk Disclosure, divergences refund/activation, Québec, sécurité et détails résiduels ; règles opérationnelles publiques documentées ; NO GO achat, HOLD playbook.
 - [Rapport child](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md) et [gaps](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/04_REMAINING_GAPS.md).
 - Cross-session : [PARENT_STATE.md](PARENT_STATE.md) est l'état évolutif canonique.

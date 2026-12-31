@@ -36,12 +36,12 @@ Date : 2026-12-31, fuseau Montréal. Périmètre : child GO_OWNIT_CRYPTO_RULES_A
 - Promotion Seeker : 50 % pour première évaluation annoncée le 28-12 et limitée sans date précise dans les publications recoupées. Pas de prix final validé. Une publication miroir du compte OWNIT indique qu'il n'existe pas de jeton OWNIT (S34) ; un jeton homonyme référencé par un tiers ne prouve aucune affiliation. Ne pas acheter de jeton, ne pas signer pour réclamer une offre ou prétendu airdrop.
 - Correction bibliographique S21 : URL /trading/funding désigne la transition en compte funded, non les frais de funding. Sources de funding horaires = Fees, Perps and CFDs, FAQ. Les deux formulations de Fees (résumé durée >= une heure, texte détaillé passage de l'heure) restent à clarifier. Les résultats du rapport V3 restent qualifiés, aucune hypothèse transformée en certitude.
 
-## 16_TODO — registre de démarches
+## 16_TODO — registre de démarches (actualisation V5)
 
 | Démarche | Canal | État | Gaps |
 |---|---|---|---|
-| D01 | support@ownit.xyz | ENVOYÉ le 31-12-2026 après accord explicite de l'utilisateur ; réponse non reçue/vérifiée à ce checkpoint | G01–G09 |
-| D02 | formulaire AMF | PRÊT À SOUMETTRE PAR L'UTILISATEUR ; non envoyé | G02 |
+| D01 | support@ownit.xyz | ENVOYÉ le 31-12-2026 après accord explicite ; accusé de réception vérifié en V5, réponse de fond non obtenue | G01–G09 |
+| D02 | formulaire AMF | NON COMPLET / REPORTÉ à la demande de l'utilisateur ; formulaire prêt, non soumis ; G02 P0 maintenu | G02 |
 | D03 | checkout sans obligation | À FOURNIR : captures expurgées du récapitulatif, Risk Disclosure et contrat si visible sans accepter ni soumettre le formulaire de commande | G01, G08 |
 | D04 | preuve indépendante audit/réserves | Recherche sans preuve trouvée ; attendre D01, vérifier documents si reçus | G09 |
 
@@ -105,7 +105,7 @@ Merci de votre aide.
 | Gap | Preuve attendue | État V4 |
 |---|---|---|
 | G01 | Documents complets datés applicables avant achat, clause et durée/droits/refus | ATTENTE OWNIT |
-| G02 | Réponse écrite OWNIT + avis/information AMF contextualisée, sans supposer une approbation | ATTENTE OWNIT + FORMULAIRE AMF NON SOUMIS |
+| G02 | Réponse écrite OWNIT + avis/information AMF contextualisée, sans supposer une approbation | ATTENTE OWNIT + AMF NON COMPLET / REPORTÉ |
 | G03 | Clause refund remisé + rétractation et procédure | ATTENTE OWNIT |
 | G04 | Articulation 30j/90j, 8/10 %, changements, exceptions | ATTENTE OWNIT |
 | G05 | Exemple de retrait, reset floor, cap et arrondi, refus | ATTENTE OWNIT |
@@ -116,6 +116,10 @@ Merci de votre aide.
 
 Qualification : dater/versionner chaque pièce et enregistrer son type (réponse fournisseur, contrat, document indépendant, preuve UI), identifier les contradictions, actualiser ligne Rxx et Gxx, ne clôturer que la partie effectivement démontrée. Une déclaration du fournisseur ne remplace pas l'avis d'un régulateur ou une preuve indépendante. En cas d'absence persistante ou réponse insuffisante : conserver NO GO ou soumettre un arbitrage explicite documenté sans présumer de la sécurité. Le plan initial n'est pas changé.
 
+## Addendum V5 — poursuite indépendante
+
+La consultation AMF n'est pas abandonnée ni clôturée. Aucun nouvel envoi ou relance. Les cas arithmétiques indépendants ont été exécutés dans [08_RULES_ARITHMETIC_TESTS.md](08_RULES_ARITHMETIC_TESTS.md) : 33/33 après correction de précision, six ambiguïtés restent ouvertes. Aucun texte du courriel reçu ni identifiant de messagerie n'est conservé dans Git.
+
 ## 17_RESUME_POINT
 
-Rester sur GO_OWNIT_CRYPTO_RULES_AUDIT_01. Lire 07_DUE_DILIGENCE_FOLLOWUP.md, puis [gaps](04_REMAINING_GAPS.md). Reprendre à la réponse du support (objet ci-dessus), à la demande AMF à soumettre et aux captures autorisées. NO GO achat ; HOLD playbook. 
+Rester sur GO_OWNIT_CRYPTO_RULES_AUDIT_01. Lire 07_DUE_DILIGENCE_FOLLOWUP.md, puis [gaps](04_REMAINING_GAPS.md). Reprendre à la réponse de fond du support (objet ci-dessus), puis à la demande AMF reportée (si l'utilisateur reprend D02) et aux captures autorisées. Les calculs indépendants V5 sont documentés. NO GO achat ; HOLD playbook. 
