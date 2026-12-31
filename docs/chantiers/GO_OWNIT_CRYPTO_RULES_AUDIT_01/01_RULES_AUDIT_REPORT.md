@@ -25,7 +25,7 @@ links:
 # Audit OWNIT — rapport V3.0 (lecture officielle détaillée)
 
 31 décembre 2026 (Montréal). **32/32 lignes réévaluées ; conditions d'évaluation publiques trouvées, règles opérationnelles deux phases documentées. Contrat funded distinct, divergences et admissibilité Québec non résolus. NO GO achat, HOLD playbook.**
-[Lecture détaillée](06_OFFICIAL_DOCS_AUDIT.md) · [sources](03_SOURCE_REGISTER.md) · [preuves in-app V2](05_APP_EVALUATION_EVIDENCE.md) · [preuves Solana V1](02_PAYOUT_EVIDENCE.md) · [gaps et gate](04_REMAINING_GAPS.md). Aucun achat, connexion wallet, ordre, acceptation de contrat ou contact support.
+[Lecture détaillée](06_OFFICIAL_DOCS_AUDIT.md) · [sources](03_SOURCE_REGISTER.md) · [preuves in-app V2](05_APP_EVALUATION_EVIDENCE.md) · [preuves Solana V1](02_PAYOUT_EVIDENCE.md) · [gaps et gate](04_REMAINING_GAPS.md). Aucun achat, connexion wallet, ordre ou acceptation de contrat. V4 : contrôle des preuves disponibles et demande support envoyée le 31-12-2026 ; voir [suivi](07_DUE_DILIGENCE_FOLLOWUP.md). Les lignes R01–R32 restent à l'état V3 tant qu'aucune réponse ou pièce n'est reçue et validée.
 
 ## 13_ESTABLISHED — portée de la preuve
 - OWNIT.XYZ s.r.o., IČO 29804892, immatriculée juillet 2026 à Prague ; capital statutaire 10 000 CZK, FTMO Invest s.r.o. associé à 100 % à la constitution [S01–S02]. Terms publics S17 nomment OWNIT.XYZ s.r.o. comme contrepartie de l'évaluation. Ni garantie FTMO, ni solvabilité, ni conclusion réglementaire indépendante.

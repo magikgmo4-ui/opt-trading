@@ -39,5 +39,6 @@ links:
 | 2026-12-31 | Gate réévalué : contrat/funded/payout, frais, checkout, Québec restant ; NO GO achat, HOLD playbook maintenus. | BLOQUÉ |
 | 2026-12-31 | Lecture officielle V3 : 32 lignes réévaluées ; remplacer les anciens paramètres secondaires par les spécifications publiques ; conserver les divergences refund/activation et accord funded non obtenu. | APPLIQUÉ |
 | 2026-12-31 | Gate V3 : aucun achat, HOLD playbook ; G01–G09 à traiter, audit seul actif. | BLOQUÉ |
+| 2026-12-31 | V4 : demande écrite support expédiée avec accord explicite ; AMF préparée non soumise, aucune commande ni validation contractuelle. | APPLIQUÉ / GATE BLOQUÉ |
 
 Invariants : ne pas confondre plan, hypothèses et performance prouvée ; aucune opération financière ; aucune clé/seed ; pas de martingale ou achat automatique ; ne pas modifier la fiche initiale.

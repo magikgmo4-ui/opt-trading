@@ -95,3 +95,6 @@ S28 checkout prévoit récapitulatif prix et Risk Disclosure, règlement USDC et
 S29 AMF : documentation publique et listes consultées, aucune approbation OWNIT établie, service simulé à qualifier avec l'autorité. Sécurité wallet : portefeuille dédié si autorisé ultérieurement, vérifier destination/token/mint/instructions/permissions, jamais seed, clé ou signature opaque. Ne pas attribuer de garantie FTMO à l'actionnariat historique.
 
 **NO GO achat, HOLD ouverture playbook.** Les règles publiques opérationnelles sont suffisamment détaillées pour tests arithmétiques hors ligne, pas pour valider la sûreté contractuelle/financière. Les questions résiduelles et critères de gate sont dans [04_REMAINING_GAPS.md](04_REMAINING_GAPS.md). Aucun nouvel enfant ouvert.
+
+
+> Addendum V4 (31-12-2026) : lien S21 corrigé dans le [registre](03_SOURCE_REGISTER.md) : /trading/funding est la page de transition funded ; funding horaire documenté dans Fees, Perps and CFDs et FAQ. Le suivi de la demande support expédiée, des pièces non publiques et de la demande AMF non soumise figure dans [07_DUE_DILIGENCE_FOLLOWUP.md](07_DUE_DILIGENCE_FOLLOWUP.md). Pas de changement de règle ni fermeture de gap sans preuve.

@@ -1,0 +1,121 @@
+---
+doc_id: GO_OWNIT_CRYPTO_RULES_AUDIT_01_DUE_DILIGENCE_FOLLOWUP
+doc_type: due_diligence_followup
+repo: opt-trading
+project: opt-trading
+module:
+go_id: GO_OWNIT_CRYPTO_RULES_AUDIT_01
+status: open
+lifecycle_stage: continuity
+topic_keys:
+  - opt-trading
+  - ownit
+  - prop_trading
+  - solana
+  - rules_audit
+surface: chantier
+source_kind: canonical
+updated_at: 2026-12-31
+links:
+  - docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md
+  - docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/00_INITIAL_PROJECT_DOC.md
+  - docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md
+---
+
+# Audit V4 — suivi des recommandations et demandes d'éclaircissement
+
+Date : 2026-12-31, fuseau Montréal. Périmètre : child GO_OWNIT_CRYPTO_RULES_AUDIT_01 uniquement, phase A. Pas de transaction, d'inscription, de signature, de réachat, de wallet, ni de GO supplémentaire. Le suivi de la réponse externe doit rester dans ce GO. 
+
+## 13_ESTABLISHED — vérifications ciblées
+
+- Le [catalogue officiel](https://docs.ownit.xyz/llms.txt) (S30) contient les Terms de l'évaluation, le Rulebook, les pages de compte et de payout, mais pas de document séparé intitulé OWNIT Account Terms and Conditions ni Risk Disclosure. La clause 6 du contrat public indique un pacte séparé et un accès funded non garanti ; le [guide de setup](https://docs.ownit.xyz/getting-started/account-set-up) annonce le Risk Disclosure lors du checkout. Recherche web complémentaire sans copie publique trouvée. Ne pas s'inscrire ni effectuer un ordre pour y accéder.
+- [Who can join OWNIT](https://docs.ownit.xyz/appendix/who-can-join) : Québec/Canada absents des pays exclus ; le droit local et les autres conditions d'admissibilité restent applicables. Ne pas utiliser de VPN pour simuler une autre résidence.
+- AMF (S31) : [encadrement des dérivés au Québec](https://lautorite.qc.ca/professionnels/valeurs-mobilieres-et-derives/encadrement-des-marches-des-derives-au-quebec), liste des personnes agréées sans occurrence OWNIT lors de la consultation. Cette liste vise les dérivés offerts au public ; elle ne qualifie pas à elle seule le service décrit comme purement simulé. Aucun avis propre à OWNIT trouvé. Demander une qualification, pas déposer une plainte.
+- Le [formulaire AMF de demande d'information générale](https://services-en-ligne.public.lautorite.qc.ca/1A/scp?langue=fr) (S32) exige des coordonnées et un code de vérification. Il n'a pas été soumis ; l'utilisateur doit renseigner ses données directement. Si déjà inscrit aux services en ligne, utiliser le dossier client plutôt que le formulaire grand public.
+- Les deux copies de registre (S33) concordent sur IČO 29804892, création le 20-07-2026, capital statutaire 10 000 CZK ; Peníze recoupe FTMO Invest associé à la constitution. Le capital déclaré n'est pas une preuve de fonds disponibles ; ARES direct inaccessible à cette consultation. Aucun rapport indépendant de sécurité ni preuve de réserves trouvés. Le [programme officiel](https://docs.ownit.xyz/appendix/smart-contract) est recoupé ; Solscan direct non exploitable dans cette passe, preuves TX historiques inchangées.
+- Promotion Seeker : 50 % pour première évaluation annoncée le 28-12 et limitée sans date précise dans les publications recoupées. Pas de prix final validé. Une publication miroir du compte OWNIT indique qu'il n'existe pas de jeton OWNIT (S34) ; un jeton homonyme référencé par un tiers ne prouve aucune affiliation. Ne pas acheter de jeton, ne pas signer pour réclamer une offre ou prétendu airdrop.
+- Correction bibliographique S21 : URL /trading/funding désigne la transition en compte funded, non les frais de funding. Sources de funding horaires = Fees, Perps and CFDs, FAQ. Les deux formulations de Fees (résumé durée >= une heure, texte détaillé passage de l'heure) restent à clarifier. Les résultats du rapport V3 restent qualifiés, aucune hypothèse transformée en certitude.
+
+## 16_TODO — registre de démarches
+
+| Démarche | Canal | État | Gaps |
+|---|---|---|---|
+| D01 | support@ownit.xyz | ENVOYÉ le 31-12-2026 après accord explicite de l'utilisateur ; réponse non reçue/vérifiée à ce checkpoint | G01–G09 |
+| D02 | formulaire AMF | PRÊT À SOUMETTRE PAR L'UTILISATEUR ; non envoyé | G02 |
+| D03 | checkout sans obligation | À FOURNIR : captures expurgées du récapitulatif, Risk Disclosure et contrat si visible sans accepter ni soumettre le formulaire de commande | G01, G08 |
+| D04 | preuve indépendante audit/réserves | Recherche sans preuve trouvée ; attendre D01, vérifier documents si reçus | G09 |
+
+Pas de données personnelles ni d'identifiant de messagerie conservés dans Git. D01 a été envoyé sans pièce jointe et sans adresse résidentielle/wallet/donnée financière dans le texte ; Québec est la seule localisation communiquée volontairement. Le compte de messagerie peut transmettre ses métadonnées normales. Pas de relance automatique ; lors de la prochaine reprise, chercher le fil par objet et destinataire, puis documenter la réponse expurgée. Ne pas considérer le silence comme validation.
+
+### D01 — contenu de la demande envoyée (anglais pour le support)
+
+Objet : Pre-purchase due diligence — Quebec eligibility, funded agreement and payout rules
+
+Hello OWNIT Support,
+
+I am considering an OWNIT evaluation from Quebec, Canada, and would like to clarify the terms before making any purchase. Could you please answer the questions below in writing and provide the current dated documents or official links?
+
+1. Funded agreement: Could you share the OWNIT Account Terms and Conditions referenced in section 6 of the Evaluation Terms (dated September 7, 2026), as well as the Risk Disclosure shown at checkout? What conditions may prevent an offer of a funded simulated account even after passing all objectives, and what are the contractual payout, termination and dispute procedures?
+
+2. Quebec: Are residents of Quebec, Canada, eligible to buy an evaluation, complete it, join the funded simulated program and receive USDC rewards? Does any provincial restriction or additional identity verification apply? What is your position on the regulatory classification in Quebec?
+
+3. Refund: Your app and FAQ advertise a full first-payout fee refund, whereas the Rulebook's refund section describes the 14-day refund only. Which policy governs? If the first $10,000 evaluation is discounted from USD 95 to USD 47.50 through Seeker, is the actual paid fee refundable at the first eligible payout? Please confirm eligibility, the separate USDC transfer, restrictions, and the 14-day withdrawal procedure (placed versus filled order, email requirement).
+
+4. Activation and rule changes: How do the 30-day activation requirement in section 5.7.3 and the 90-day inactivity conditions in the Rulebook and section 12.2.3 interact? How are open positions without fills treated? Section 12.2.3 also mentions an extended loss of 8–10%, while the Rulebook has an 8% breach floor; which rule applies? Are purchased account objectives protected against later changes, and under what conditions may they change?
+
+5. Payouts: Please confirm the 90% split, USD 20 minimum available reward, beta USD 10,000 daily cap and its time zone, rounding, forfeiture of excess profit, full withdrawal and review/denial procedures. For a USD 10,000 funded simulated account with USD 10,300 balance and no open positions, what are the balance, equity, daily loss floor and best-day starting point immediately after a payout within the same UTC day? Could an older transfer below USD 20 reflect a different beta policy?
+
+6. Trading conduct: Are there specific maximum risks per trade idea or correlated BTC/ETH/SOL positions, notional exposure limits, thresholds for prohibited risk patterns, or review/appeal procedures for platform errors, account breaches or payout denial? Please identify whether these limits are published and whether they apply to both phases.
+
+7. Execution and fees: Please confirm maker/taker fees, whether funding applies to a position opened less than an hour before an hourly settlement, rounding, the 0.7% non-USD P&L conversion provision, per-market BTC/ETH/SOL notional caps, mark-price triggers, and permitted read-only data access/monitoring while an API is unavailable. No automation or scraping is planned.
+
+8. Price: Is the USD 47.50 first-evaluation Seeker offer for the USD 10,000 tier still valid, and what is the expiry, eligibility and final fee including any taxes, payment-provider or network costs? Can the final order summary be reviewed without placing a binding order?
+
+9. Security and payouts: Is an independent audit of the deployed Solana program available, including version and scope, upgrade authority/governance and applicable controls? Are there independently verifiable payout funding or reserve disclosures, and which entity is responsible for paying rewards?
+
+Thank you for your help. This is an informational request only; I have not made a purchase or placed any order. A written response with the applicable document versions would be appreciated.
+
+Best regards
+
+### D02 — texte français à copier dans le formulaire AMF
+
+Destinataire : Centre d'information de l'AMF. Lien direct ci-dessus. Sujet proposé : Qualification réglementaire — évaluation payante de trading simulé OWNIT.XYZ.
+
+Bonjour,
+
+Je souhaite obtenir une information préventive concernant OWNIT.XYZ s.r.o. (République tchèque, numéro d'identification 29804892), accessible à https://ownit.xyz/ et documentée à https://docs.ownit.xyz/.
+
+Selon ses conditions d'évaluation du 7 septembre 2026, le service propose, contre paiement de frais uniques, une évaluation de trading entièrement simulé sur des marchés de cryptoactifs et autres sous-jacents. En cas de réussite, une convention distincte peut donner accès à un compte simulé financé, avec une rémunération conditionnelle versée en USDC sur Solana en fonction de la performance simulée. Le fournisseur indique que son service n'est pas un service financier réglementé. Les conditions publiques de l'évaluation et le Rulebook sont disponibles aux liens suivants :
+https://docs.ownit.xyz/appendix/terms-of-use
+https://docs.ownit.xyz/resources/rulebook
+https://docs.ownit.xyz/platform/payouts
+
+Avant toute adhésion ou achat, pourriez-vous m'indiquer :
+1. Si ce modèle d'évaluation payante et de rémunération liée à une performance simulée entre dans le champ d'application de la législation québécoise sur les instruments dérivés, les valeurs mobilières ou d'autres règles administrées par l'AMF, indépendamment du fait qu'aucun ordre réel n'est exécuté pour le client.
+2. Si OWNIT.XYZ s.r.o. doit être agréée, inscrite ou autrement autorisée pour offrir ce service à un résident du Québec, et si une telle autorisation est identifiable.
+3. Si le caractère transfrontalier, les versements USDC ou le contrat distinct du compte simulé financé changent cette analyse.
+4. Quelles protections, recommandations et voies de recours sont pertinentes pour un consommateur québécois, et vers quelle autre autorité se tourner si le service ne relève pas de votre mandat.
+
+Il s'agit d'une demande d'information générale, non d'une plainte. Aucun achat ni ordre n'a été effectué. Je peux fournir les documents contractuels complémentaires lorsqu'ils seront disponibles.
+
+Merci de votre aide.
+
+## Critères de réception et de qualification
+
+| Gap | Preuve attendue | État V4 |
+|---|---|---|
+| G01 | Documents complets datés applicables avant achat, clause et durée/droits/refus | ATTENTE OWNIT |
+| G02 | Réponse écrite OWNIT + avis/information AMF contextualisée, sans supposer une approbation | ATTENTE OWNIT + FORMULAIRE AMF NON SOUMIS |
+| G03 | Clause refund remisé + rétractation et procédure | ATTENTE OWNIT |
+| G04 | Articulation 30j/90j, 8/10 %, changements, exceptions | ATTENTE OWNIT |
+| G05 | Exemple de retrait, reset floor, cap et arrondi, refus | ATTENTE OWNIT |
+| G06 | Limites de risque/pratiques, sanctions et revue | ATTENTE OWNIT |
+| G07 | Notionnel, coût, funding, API/monitoring | ATTENTE OWNIT |
+| G08 | Réponse offre/prix + capture checkout non contraignante expurgée | ATTENTE OWNIT + PREUVE UI |
+| G09 | Rapport audit de version déployée et gouvernance / preuve indépendante de trésorerie | ATTENTE OWNIT ; indépendance encore à établir |
+
+Qualification : dater/versionner chaque pièce et enregistrer son type (réponse fournisseur, contrat, document indépendant, preuve UI), identifier les contradictions, actualiser ligne Rxx et Gxx, ne clôturer que la partie effectivement démontrée. Une déclaration du fournisseur ne remplace pas l'avis d'un régulateur ou une preuve indépendante. En cas d'absence persistante ou réponse insuffisante : conserver NO GO ou soumettre un arbitrage explicite documenté sans présumer de la sécurité. Le plan initial n'est pas changé.
+
+## 17_RESUME_POINT
+
+Rester sur GO_OWNIT_CRYPTO_RULES_AUDIT_01. Lire 07_DUE_DILIGENCE_FOLLOWUP.md, puis [gaps](04_REMAINING_GAPS.md). Reprendre à la réponse du support (objet ci-dessus), à la demande AMF à soumettre et aux captures autorisées. NO GO achat ; HOLD playbook. 
