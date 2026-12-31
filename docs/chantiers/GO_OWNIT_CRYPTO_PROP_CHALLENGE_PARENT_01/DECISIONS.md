@@ -1,0 +1,37 @@
+---
+doc_id: GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01_DECISIONS
+doc_type: decisions
+repo: opt-trading
+project: opt-trading
+module:
+go_id: GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01
+status: open
+lifecycle_stage: continuity
+topic_keys:
+  - opt-trading
+  - ownit
+  - prop_trading
+  - solana
+  - parent_continuity
+surface: chantier
+source_kind: canonical
+updated_at: 2026-12-31
+links:
+  - docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/01_cadrage_parent.md
+  - docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md
+  - docs/index/inbox/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.md
+---
+
+# DECISIONS
+
+| Date | Décision | Statut |
+|---|---|---|
+| 2026-12-31 | Parent ouvert avec plan initial ; document initial figé. | ACCEPTÉ |
+| 2026-12-31 | Import GitHub direct sur branche parent, doc-only ; pas de merge ni PR implicite. | ACCEPTÉ |
+| 2026-12-31 | Sources privées retirées uniquement des liens et remplacées par des liens relatifs publics du repo. | APPLIQUÉ |
+| 2026-12-31 | GO_PARENT avec NEXT_ATTACH_TARGET ; rattachement Perf Engine / Trading Lab candidat, non prouvé. | À QUALIFIER |
+| 2026-12-31 | Audit puis simulation puis décision ; aucun achat sans autorisation. | ACCEPTÉ |
+| 2026-12-31 | 5K/10K, BTC/ETH/SOL, 0,25 % de risque et limites proposées. | HYPOTHÈSES À TESTER |
+| 2026-12-31 | Inbox locale ; aucune agrégation globale ni promotion de produit. | DIFFÉRÉ |
+
+Invariants : ne pas confondre plan, hypothèses et performance prouvée ; aucune opération financière ; aucune clé/seed ; pas de martingale ou achat automatique ; ne pas modifier la fiche initiale.
