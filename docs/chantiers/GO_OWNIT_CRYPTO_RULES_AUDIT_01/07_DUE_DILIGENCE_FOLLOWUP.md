@@ -136,6 +136,10 @@ Fil support OWNIT recontrôlé par objet : accusé uniquement, aucune réponse d
 
 V9 : S49–S51, canal technique #api-traders distingué du droit/licence, Terms API courant non vérifié, DQ0 OPEN_PARTIAL_DOC/HOLD. H01 demande juridique préparée et soumission conditionnellement autorisée par l'utilisateur, vérification humaine Cloudflare devant le formulaire, non soumise ; aucun champ renseigné ni ticket. Trading Lab retenu fonctionnellement (scope MPP/contrat consommateur et attache structurelle en attente), Student CLOSED_FINAL exclu comme cible opérationnelle ; machine UNASSIGNED, capacité NOT_RUN. Plan L0–L5 et DQ5 préparé, aucune implémentation, réseau marché, stockage réel, nouveau GO, achat ni déploiement. D01 accusé uniquement recontrôlé, D02 non complète/reportée, G01–G09 ouverts. [DQ0/H01 V9](18_V9_DQ0_RIGHTS_SUBMISSION.md) ; [arbitrage et plan V9](19_V9_ATTACHMENT_CONDITIONAL_IMPLEMENTATION.md).
 
+## Addendum V10 — suivi
+
+V10 : vérification humaine PASS, formulaire Zendesk exige Wallet address* ; H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED, aucun champ saisi, aucun wallet ni compte. S52–S54 : observation formulaire, fiche app officielle liée depuis S50 et contexte AMF/ACVM ; courriel support publié identifié pour orientation juridique, PREPARED_NOT_SENT / AUTORISATION_DISTINCTE_EN_ATTENTE. DQ0 OPEN_PARTIAL_DOC/HOLD, R01–R09 inchangés ; D01 recontrôlé (accusé seulement), D02 non complète/reportée, D03/D04 sans nouvelle preuve, G01–G09 ouverts. Trading Lab fonctionnel, attache structurelle HOLD, Student CLOSED_FINAL exclu, host UNASSIGNED, capacité NOT_RUN ; aucun nouveau GO, collecte, code runtime, déploiement ni achat. [H01 V10](20_V10_DQ0_H01_CHANNEL_VERIFICATION.md).
+
 ## 17_RESUME_POINT
 
 Rester sur GO_OWNIT_CRYPTO_RULES_AUDIT_01. Lire 07_DUE_DILIGENCE_FOLLOWUP.md, puis [gaps](04_REMAINING_GAPS.md). Reprendre à la réponse de fond du support (objet ci-dessus), puis à la demande AMF reportée (si l'utilisateur reprend D02) et aux captures autorisées. Les calculs indépendants V5 sont documentés. NO GO achat ; HOLD playbook. 
