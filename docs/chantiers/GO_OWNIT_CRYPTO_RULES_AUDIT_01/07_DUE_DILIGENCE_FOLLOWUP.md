@@ -124,6 +124,10 @@ La consultation AMF n'est pas abandonnée ni clôturée. Aucun nouvel envoi ou r
 
 Relecture ciblée du fil support le 31-12-2026 : seul accusé de réception, pas de réponse de fond ; aucune relance ni nouvel envoi. D02 NON COMPLET / REPORTÉ. [Sizing/stress V6](09_RISK_SIZING_STRESS_TESTS.md) : 36/36 scénarios et 27/27 contrôles synthétiques, G01–G09 inchangés. Préparer les preuves de coûts/limites accessibles sans achat, ne pas ouvrir le playbook.
 
+## Addendum V7 — qualification exécution/données
+
+Fil support recontrôlé : accusé réception uniquement ; aucune relance ou nouvel envoi. D02 AMF NON COMPLET / REPORTÉ. [Qualification exécution/coûts V7](10_EXECUTION_COST_QUALIFICATION.md) et [Protocole collecte V7](11_MARKET_DATA_COLLECTION_PROTOCOL.md) complètent G06/G07, mais aucune clôture ni collecte live. Les contrôles X08, X10–X13, X15–X18 sont à documenter dans la réponse ou preuves autorisées, sans achat. Préflight DQ0 reste ouvert. 
+
 ## 17_RESUME_POINT
 
 Rester sur GO_OWNIT_CRYPTO_RULES_AUDIT_01. Lire 07_DUE_DILIGENCE_FOLLOWUP.md, puis [gaps](04_REMAINING_GAPS.md). Reprendre à la réponse de fond du support (objet ci-dessus), puis à la demande AMF reportée (si l'utilisateur reprend D02) et aux captures autorisées. Les calculs indépendants V5 sont documentés. NO GO achat ; HOLD playbook. 
