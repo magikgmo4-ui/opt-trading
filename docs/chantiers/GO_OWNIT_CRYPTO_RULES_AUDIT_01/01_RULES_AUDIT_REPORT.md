@@ -94,3 +94,5 @@ Les paramètres de risque, le compte 5K/10K et les setups initiaux ne sont pas v
 
 
 > Addendum V5 (31-12-2026) : accusé de réception du support vérifié, aucune réponse de fond validée. D02 AMF non complet/reporté (G02 P0). [Tests arithmétiques hors ligne](08_RULES_ARITHMETIC_TESTS.md) : 33/33 après correction de précision, six ambiguïtés restantes ; pas de test du moteur réel, ni de backtest, ni de validation du risque. Matrice V3 inchangée sur le fond ; NO GO achat/HOLD playbook.
+
+> Addendum V6 (31-12-2026) : [Sizing/stress V6](09_RISK_SIZING_STRESS_TESTS.md) ; 36/36 cas de sizing sous profils synthétiques, 27/27 contrôles de risque, tous les lots Base dépassent R sous Stress. Ni test de marché, ni paramètres approuvés. Recontrôle du support : seul accusé réception ; D02 AMF non complète/reportée, G01–G09 ouverts. Matrice V3 inchangée, NO GO achat / HOLD playbook.

@@ -42,4 +42,6 @@ links:
 | 2026-12-31 | V4 : demande écrite support expédiée avec accord explicite ; AMF préparée non soumise, aucune commande ni validation contractuelle. | APPLIQUÉ / GATE BLOQUÉ |
 | 2026-12-31 | V5 : à la demande de l'utilisateur, D02 AMF NON COMPLET / REPORTÉ. D01 accusé réception confirmé ; tests arithmétiques indépendants V5 33/33 après correction de précision, six ambiguïtés. Aucun changement de gate. | APPLIQUÉ / GATE BLOQUÉ |
 
+| 2026-12-31 | V6 : modéliser le risque et les coûts en simulation, 36/36 sizing et 27/27 contrôles ; aucun paramètre approuvé ni réponse support de fond. G01–G09 restent ouverts ; gate inchangé. | APPLIQUÉ / GATE BLOQUÉ |
+
 Invariants : ne pas confondre plan, hypothèses et performance prouvée ; aucune opération financière ; aucune clé/seed ; pas de martingale ou achat automatique ; ne pas modifier la fiche initiale.

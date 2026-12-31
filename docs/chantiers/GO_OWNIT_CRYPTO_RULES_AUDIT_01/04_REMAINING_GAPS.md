@@ -22,10 +22,10 @@ links:
   - docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md
 ---
 
-# 15_REMAINING_GAP / 16_TODO — V5
+# 15_REMAINING_GAP / 16_TODO — V6
 
 ## Pièces acquises, portée limitée
-S16 : six captures UI. S17–S28 : Terms publics 07-09-2026, Rulebook, payout, FAQ, Fees, Markets, Funding, admissibilité et exécution ; [lecture détaillée](06_OFFICIAL_DOCS_AUDIT.md). 32 lignes réévaluées, aucune prétention de clôture contractuelle. S27 recoupe le programme de neuf TX. S29 contexte réglementaire ; pas de qualification OWNIT. Aucun achat ni wallet. V4 : recontrôle ciblé S30–S34 ; demande support envoyée après autorisation explicite, AMF préparée non soumise. [Suivi D01–D04](07_DUE_DILIGENCE_FOLLOWUP.md). V5 : accusé de réception obtenu, réponse de fond en attente ; D02 marqué NON COMPLET / REPORTÉ par l'utilisateur. [33 cas arithmétiques et six ambiguïtés](08_RULES_ARITHMETIC_TESTS.md) ; aucun gap contractuel fermé.
+S16 : six captures UI. S17–S28 : Terms publics 07-09-2026, Rulebook, payout, FAQ, Fees, Markets, Funding, admissibilité et exécution ; [lecture détaillée](06_OFFICIAL_DOCS_AUDIT.md). 32 lignes réévaluées, aucune prétention de clôture contractuelle. S27 recoupe le programme de neuf TX. S29 contexte réglementaire ; pas de qualification OWNIT. Aucun achat ni wallet. V4 : recontrôle ciblé S30–S34 ; demande support envoyée après autorisation explicite, AMF préparée non soumise. [Suivi D01–D04](07_DUE_DILIGENCE_FOLLOWUP.md). V5 : accusé de réception obtenu, réponse de fond en attente ; D02 marqué NON COMPLET / REPORTÉ par l'utilisateur. [33 cas arithmétiques et six ambiguïtés](08_RULES_ARITHMETIC_TESTS.md) ; aucun gap contractuel fermé. V6 : [Sizing/stress V6](09_RISK_SIZING_STRESS_TESTS.md) ; 36/36 sizing et 27/27 contrôles synthétiques, 18 tailles Base au-delà du budget sous stress au même lot. G06/G07 restent ouverts (lots/limites/coûts/marge et conditions discrétionnaires) ; aucun gap clôturé. D01 recontrôlé : seulement accusé réception, D02 inchangé.
 
 ## Questions résiduelles par priorité — demande écrite envoyée à support@ownit.xyz le 31-12-2026 ; G01–G09 restent ouverts jusqu'aux preuves
 

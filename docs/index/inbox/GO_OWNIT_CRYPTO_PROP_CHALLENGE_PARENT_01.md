@@ -29,7 +29,7 @@ archive_after_apply: false
 
 # GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01 — entrée atomique
 
-- OPEN — chantier parent documentaire ; child GO_OWNIT_CRYPTO_RULES_AUDIT_01 OPEN/BLOCKED, audit V5 (32 règles réévaluées V3, accusé réception support, AMF non complète/reportée, 33 calculs ; pacte funded/contradictions/Québec en attente).
+- OPEN — chantier parent documentaire ; child GO_OWNIT_CRYPTO_RULES_AUDIT_01 OPEN/BLOCKED, audit V6 (32 règles réévaluées V3, accusé réception support, AMF non complète/reportée, 33 calculs V5, 36 sizing et 27 contrôles V6 ; pacte funded/contradictions/Québec en attente).
 - Branche : `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01` ; base : `sot/mainline`.
 - Cible : audit et préparation d'une méthode de challenge OWNIT, tests avant toute décision financière.
 - NEXT_GO : `GO_OWNIT_CRYPTO_RULES_AUDIT_01` (continuation ; NO GO achat, HOLD playbook).

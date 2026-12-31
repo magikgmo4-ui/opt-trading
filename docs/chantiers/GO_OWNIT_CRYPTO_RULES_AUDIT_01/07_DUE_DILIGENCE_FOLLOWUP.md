@@ -120,6 +120,10 @@ Qualification : dater/versionner chaque pièce et enregistrer son type (réponse
 
 La consultation AMF n'est pas abandonnée ni clôturée. Aucun nouvel envoi ou relance. Les cas arithmétiques indépendants ont été exécutés dans [08_RULES_ARITHMETIC_TESTS.md](08_RULES_ARITHMETIC_TESTS.md) : 33/33 après correction de précision, six ambiguïtés restent ouvertes. Aucun texte du courriel reçu ni identifiant de messagerie n'est conservé dans Git.
 
+## Addendum V6 — recontrôle et simulation
+
+Relecture ciblée du fil support le 31-12-2026 : seul accusé de réception, pas de réponse de fond ; aucune relance ni nouvel envoi. D02 NON COMPLET / REPORTÉ. [Sizing/stress V6](09_RISK_SIZING_STRESS_TESTS.md) : 36/36 scénarios et 27/27 contrôles synthétiques, G01–G09 inchangés. Préparer les preuves de coûts/limites accessibles sans achat, ne pas ouvrir le playbook.
+
 ## 17_RESUME_POINT
 
 Rester sur GO_OWNIT_CRYPTO_RULES_AUDIT_01. Lire 07_DUE_DILIGENCE_FOLLOWUP.md, puis [gaps](04_REMAINING_GAPS.md). Reprendre à la réponse de fond du support (objet ci-dessus), puis à la demande AMF reportée (si l'utilisateur reprend D02) et aux captures autorisées. Les calculs indépendants V5 sont documentés. NO GO achat ; HOLD playbook. 
