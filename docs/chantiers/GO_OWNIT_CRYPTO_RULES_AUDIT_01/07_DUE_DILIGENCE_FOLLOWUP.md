@@ -24,6 +24,8 @@ links:
 
 # Audit V4 — suivi des recommandations et demandes d'éclaircissement
 
+> **État V16 prioritaire :** H01_EMAIL et D01 ACK_VERIFIED recontrôlés V16 (seuls accusés retrouvés, aucun fond), H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED. D02 NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle. Aucune relance ni nouvelle demande d'autorisation pour ces messages. Les démarches V4–V10 ci-dessous sont historiques. [V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md).
+
 Date : 2026-12-31, fuseau Montréal. Périmètre : child GO_OWNIT_CRYPTO_RULES_AUDIT_01 uniquement, phase A. Pas de transaction, d'inscription, de signature, de réachat, de wallet, ni de GO supplémentaire. Le suivi de la réponse externe doit rester dans ce GO. 
 
 ## 13_ESTABLISHED — vérifications ciblées
@@ -140,6 +142,17 @@ V9 : S49–S51, canal technique #api-traders distingué du droit/licence, Terms 
 
 V10 : vérification humaine PASS, formulaire Zendesk exige Wallet address* ; H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED, aucun champ saisi, aucun wallet ni compte. S52–S54 : observation formulaire, fiche app officielle liée depuis S50 et contexte AMF/ACVM ; courriel support publié identifié pour orientation juridique, PREPARED_NOT_SENT / AUTORISATION_DISTINCTE_EN_ATTENTE. DQ0 OPEN_PARTIAL_DOC/HOLD, R01–R09 inchangés ; D01 recontrôlé (accusé seulement), D02 non complète/reportée, D03/D04 sans nouvelle preuve, G01–G09 ouverts. Trading Lab fonctionnel, attache structurelle HOLD, Student CLOSED_FINAL exclu, host UNASSIGNED, capacité NOT_RUN ; aucun nouveau GO, collecte, code runtime, déploiement ni achat. [H01 V10](20_V10_DQ0_H01_CHANNEL_VERIFICATION.md).
 
-## 17_RESUME_POINT
+## V11–V16 — consolidation des démarches
 
-Rester sur GO_OWNIT_CRYPTO_RULES_AUDIT_01. Lire 07_DUE_DILIGENCE_FOLLOWUP.md, puis [gaps](04_REMAINING_GAPS.md). Reprendre à la réponse de fond du support (objet ci-dessus), puis à la demande AMF reportée (si l'utilisateur reprend D02) et aux captures autorisées. Les calculs indépendants V5 sont documentés. NO GO achat ; HOLD playbook. 
+| Démarche | État actuel | Action |
+|---|---|---|
+| D01 OWNIT | ACK_VERIFIED (18:54:48 UTC), réponse de fond non retrouvée V16 | Attendre, lire sans relance |
+| H01_EMAIL Hyperliquid | SENT_VERIFIED V11 ; ACK_VERIFIED V12 à 19:47:20 UTC, recontrôle V16 sans fond | Attendre, lire sans relance |
+| H01_ZENDESK_FORM | BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED | Ne pas soumettre |
+| D02 AMF | NON COMPLET / REPORTÉ | Ne pas soumettre sans décision explicite |
+| D03/D04 | Pas de preuve supplémentaire | Uniquement sur pièces autorisées |
+
+Aucun identifiant privé ni copie de boîte dans Git. G01–G09 et DQ0-R01–DQ0-R09 non levés.
+
+## 17_RESUME_POINT
+[NEXT](NEXT.md) : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V17 (revue documentaire des preuves et qualification des gates ; OPEN/BLOCKED). Aucune relance automatique ni action financière.

@@ -16,6 +16,8 @@ links:
 
 # V8 — DQ0 droits d'utilisation Hyperliquid
 
+> **État V16 prioritaire :** snapshot historique conservé ; ne pas exécuter les anciens points de reprise ni demander un nouvel envoi H01. H01_EMAIL/D01 ACK_VERIFIED, formulaire wallet non soumis, Student CLOSED_FINAL, DQ0 HOLD et attache HOLD. Reprendre [NEXT](NEXT.md), [Rapport V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md).
+
 31 décembre 2026 (Montréal). **PARTIAL_DOC / HOLD — aucune autorisation juridique générale établie.** Ce document n'est ni une licence, ni un avis juridique, ni une acceptation de conditions. Source marché externe, pas le moteur OWNIT.
 
 ## 13_ESTABLISHED — preuves documentaires

@@ -16,6 +16,8 @@ links:
 
 # V8 — Market Data Collector BTC / ETH / SOL : préflight et rattachement Student Lab
 
+> **État V16 prioritaire :** snapshot historique conservé ; ne pas exécuter les anciens points de reprise ni demander un nouvel envoi H01. H01_EMAIL/D01 ACK_VERIFIED, formulaire wallet non soumis, Student CLOSED_FINAL, DQ0 HOLD et attache HOLD. Reprendre [NEXT](NEXT.md), [Rapport V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md).
+
 31 décembre 2026. **DOCUMENT_ONLY_HOLD** ; aucun lancement ni allocation machine. Le collecteur serait indépendant d'OWNIT et incapable de trader. Ce préflight est une spécification candidate, non un service, ni un GO d'implémentation. Référence [V7](11_MARKET_DATA_COLLECTION_PROTOCOL.md), [DQ0](12_HYPERLIQUID_DATA_RIGHTS_DQ0.md).
 
 ## 1_MASTER_TARGET / 6_FINAL_TARGET

@@ -24,6 +24,8 @@ links:
 
 # DECISIONS
 
+> **État V16 prioritaire :** les entrées V1–V15 sont chronologiques, pas des consignes d'envoi. H01/D01 déjà envoyées, accusés recontrôlés ; aucune relance. Voir [PARENT_STATE](PARENT_STATE.md).
+
 | Date | Décision | Statut |
 |---|---|---|
 | 2026-12-31 | Parent ouvert avec plan initial ; document initial figé. | ACCEPTÉ |
@@ -41,11 +43,17 @@ links:
 | 2026-12-31 | Gate V3 : aucun achat, HOLD playbook ; G01–G09 à traiter, audit seul actif. | BLOQUÉ |
 | 2026-12-31 | V4 : demande écrite support expédiée avec accord explicite ; AMF préparée non soumise, aucune commande ni validation contractuelle. | APPLIQUÉ / GATE BLOQUÉ |
 | 2026-12-31 | V5 : à la demande de l'utilisateur, D02 AMF NON COMPLET / REPORTÉ. D01 accusé réception confirmé ; tests arithmétiques indépendants V5 33/33 après correction de précision, six ambiguïtés. Aucun changement de gate. | APPLIQUÉ / GATE BLOQUÉ |
-
 | 2026-12-31 | V6 : modéliser le risque et les coûts en simulation, 36/36 sizing et 27/27 contrôles ; aucun paramètre approuvé ni réponse support de fond. G01–G09 restent ouverts ; gate inchangé. | APPLIQUÉ / GATE BLOQUÉ |
-
 | 2026-12-31 | V7 : examiner les contraintes publiques, séparer Hyperliquid proxy du simulateur OWNIT, 35 fixtures de mesure/qualité ; préparer protocole monitor-only non déployé. DQ0 rights/capacité avant collecte. Aucun gap clôturé ni nouveau GO. | APPLIQUÉ / GATE BLOQUÉ |
-
 | 2026-12-31 | V8 : DQ0 PARTIAL_DOC, MIT logiciel ≠ licence données ; policy réseau false, 86/86 hors ligne ; PF/MT/MPP Trading Lab candidat vérifié, non approuvé, Student CLOSED_FINAL ; G01–G09 ouverts. | APPLIQUÉ DOCUMENTAIRE / GATE BLOQUÉ |
+| 2026-12-31 | V9 : Trading Lab sélection fonctionnelle evidence-only ; Student CLOSED_FINAL exclu, attache/contrat HOLD ; host UNASSIGNED. | APPLIQUÉ DOCUMENTAIRE |
+| 2026-12-31 | V10 : formulaire H01 exige wallet ; non soumis. Canal public email identifié. | BLOQUÉ FORMULAIRE |
+| 2026-12-31 | V11 : autorisation distincte et envoi H01 vérifiés, ne pas renvoyer. | APPLIQUÉ |
+| 2026-12-31 | V12 : H01_EMAIL/D01 accusés vérifiés seulement, D02 reportée. | GATES MAINTENUS |
+| 2026-12-31 | V13 : synthèse rétrospective consommateur evidence-only, pas d'artefact autonome. | DOCUMENTÉ |
+| 2026-12-31 | V14 : candidat 0.1, 32/32 fixtures. | DOCUMENTÉ / NON APPROUVÉ |
+| 2026-12-31 | V15 : candidat 0.2, 42/42 fixtures, quatre JSON préservés ; Data Center candidat. | DOCUMENTÉ / NON APPROUVÉ |
+| 2026-12-31 | V16 : 0.3 candidat, 50/50 cas et 4/4 rejets compatibilité, 160/160 régression ; vérification réelle des octets synthétiques et asof explicite. Aucun runtime/contrat approuvé. | APPLIQUÉ DOCUMENTAIRE / GATES MAINTENUS |
+| 2026-12-31 | V16 : réconciliation documentaire et recontrôle des deux supports ; DQ0-Rxx distinct de Rxx OWNIT, G01–G09/DQ0 inchangés. | APPLIQUÉ / OPEN-BLOCKED |
 
 Invariants : ne pas confondre plan, hypothèses et performance prouvée ; aucune opération financière ; aucune clé/seed ; pas de martingale ou achat automatique ; ne pas modifier la fiche initiale.

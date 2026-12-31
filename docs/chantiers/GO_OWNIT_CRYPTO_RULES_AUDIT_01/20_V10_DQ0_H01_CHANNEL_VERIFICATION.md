@@ -17,6 +17,8 @@ links:
 
 # V10 — H01 : vérification du formulaire et orientation juridique
 
+> **État V16 prioritaire :** snapshot historique conservé ; ne pas exécuter les anciens points de reprise ni demander un nouvel envoi H01. H01_EMAIL/D01 ACK_VERIFIED, formulaire wallet non soumis, Student CLOSED_FINAL, DQ0 HOLD et attache HOLD. Reprendre [NEXT](NEXT.md), [Rapport V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md).
+
 31 décembre 2026 (Montréal). Reprise du commit b739682fa9d3c20c1a119518c9410687e7cce805, parent révision 11. **DQ0 OPEN_PARTIAL_DOC / HOLD**. Aucun appel API de marché, collecte, stockage réel, déploiement, création de compte, wallet, achat ni signature. GO audit seul actif.
 
 ## 13_ESTABLISHED — observation directe

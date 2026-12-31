@@ -1,0 +1,302 @@
+[
+  {
+    "case_id": "valid_btc",
+    "expected": "PASS",
+    "observed": "PASS",
+    "pass": true
+  },
+  {
+    "case_id": "valid_sol",
+    "expected": "PASS",
+    "observed": "PASS",
+    "pass": true
+  },
+  {
+    "case_id": "valid_two_assets",
+    "expected": "PASS",
+    "observed": "PASS",
+    "pass": true
+  },
+  {
+    "case_id": "valid_asof_boundary",
+    "expected": "PASS",
+    "observed": "PASS",
+    "pass": true
+  },
+  {
+    "case_id": "valid_empty_observation",
+    "expected": "PASS",
+    "observed": "PASS",
+    "pass": true
+  },
+  {
+    "case_id": "digest_corrupt_bytes",
+    "expected": "DIGEST",
+    "observed": "DIGEST",
+    "pass": true
+  },
+  {
+    "case_id": "digest_forged_both",
+    "expected": "DIGEST",
+    "observed": "DIGEST",
+    "pass": true
+  },
+  {
+    "case_id": "manifest_aggregate_hash_conflict",
+    "expected": "PAIR",
+    "observed": "PAIR",
+    "pass": true
+  },
+  {
+    "case_id": "manifest_aggregate_count_conflict",
+    "expected": "PAIR",
+    "observed": "PAIR",
+    "pass": true
+  },
+  {
+    "case_id": "manifest_aggregate_id_conflict",
+    "expected": "PAIR",
+    "observed": "PAIR",
+    "pass": true
+  },
+  {
+    "case_id": "manifest_aggregate_symbol_conflict",
+    "expected": "PAIR",
+    "observed": "PAIR",
+    "pass": true
+  },
+  {
+    "case_id": "manifest_aggregate_window_conflict",
+    "expected": "PAIR",
+    "observed": "PAIR",
+    "pass": true
+  },
+  {
+    "case_id": "wrong_kind",
+    "expected": "PAIR",
+    "observed": "PAIR",
+    "pass": true
+  },
+  {
+    "case_id": "no_asof",
+    "expected": "SCHEMA",
+    "observed": "SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "batch_future_observation",
+    "expected": "ASOF",
+    "observed": "ASOF",
+    "pass": true
+  },
+  {
+    "case_id": "future_available_even_with_rehash",
+    "expected": "ASOF",
+    "observed": "ASOF",
+    "pass": true
+  },
+  {
+    "case_id": "false_observed_ms",
+    "expected": "TIME",
+    "observed": "TIME",
+    "pass": true
+  },
+  {
+    "case_id": "wrong_window",
+    "expected": "TIME",
+    "observed": "TIME",
+    "pass": true
+  },
+  {
+    "case_id": "event_at_end",
+    "expected": "TIME",
+    "observed": "TIME",
+    "pass": true
+  },
+  {
+    "case_id": "availability_before_event",
+    "expected": "TIME",
+    "observed": "TIME",
+    "pass": true
+  },
+  {
+    "case_id": "dataset_symbol_not_pair",
+    "expected": "PROVENANCE",
+    "observed": "PROVENANCE",
+    "pass": true
+  },
+  {
+    "case_id": "dataset_id_not_pair",
+    "expected": "PROVENANCE",
+    "observed": "PROVENANCE",
+    "pass": true
+  },
+  {
+    "case_id": "dataset_non_synthetic",
+    "expected": "DATASET_SCHEMA",
+    "observed": "DATASET_SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "actual_count_mismatch",
+    "expected": "COUNT",
+    "observed": "COUNT",
+    "pass": true
+  },
+  {
+    "case_id": "missing_count_mismatch",
+    "expected": "COUNT",
+    "observed": "COUNT",
+    "pass": true
+  },
+  {
+    "case_id": "actual_over_expected",
+    "expected": "COUNT",
+    "observed": "COUNT",
+    "pass": true
+  },
+  {
+    "case_id": "duplicate_observation_id",
+    "expected": "DUP_OBS",
+    "observed": "DUP_OBS",
+    "pass": true
+  },
+  {
+    "case_id": "duplicate_dataset_id",
+    "expected": "DUP_DATASET",
+    "observed": "DUP_DATASET",
+    "pass": true
+  },
+  {
+    "case_id": "same_window_different_id",
+    "expected": "DUP_WINDOW",
+    "observed": "DUP_WINDOW",
+    "pass": true
+  },
+  {
+    "case_id": "mean_mismatch",
+    "expected": "SPREAD",
+    "observed": "SPREAD",
+    "pass": true
+  },
+  {
+    "case_id": "manifest_spread_nonnull",
+    "expected": "SPREAD",
+    "observed": "SPREAD",
+    "pass": true
+  },
+  {
+    "case_id": "aggregate_missing_spread",
+    "expected": "SPREAD",
+    "observed": "SPREAD",
+    "pass": true
+  },
+  {
+    "case_id": "noncanonical_even_rehashed",
+    "expected": "CANONICAL",
+    "observed": "CANONICAL",
+    "pass": true
+  },
+  {
+    "case_id": "malformed_json_rehashed",
+    "expected": "DATASET_PARSE",
+    "observed": "DATASET_PARSE",
+    "pass": true
+  },
+  {
+    "case_id": "duplicate_json_key_rehashed",
+    "expected": "CANONICAL",
+    "observed": "CANONICAL",
+    "pass": true
+  },
+  {
+    "case_id": "unexpected_data_field",
+    "expected": "DATASET_SCHEMA",
+    "observed": "DATASET_SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "rights_not_hold",
+    "expected": "SCHEMA",
+    "observed": "SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "export_true",
+    "expected": "SCHEMA",
+    "observed": "SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "source_mismatch",
+    "expected": "SCHEMA",
+    "observed": "SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "legacy_v15_version",
+    "expected": "SCHEMA",
+    "observed": "SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "legacy_v14_version",
+    "expected": "SCHEMA",
+    "observed": "SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "negative_asof",
+    "expected": "SCHEMA",
+    "observed": "SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "empty_pairs",
+    "expected": "SCHEMA",
+    "observed": "SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "mixed_summary_version",
+    "expected": "SCHEMA",
+    "observed": "SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "duplicate_window_aggregate_changed",
+    "expected": "DUP_WINDOW",
+    "observed": "DUP_WINDOW",
+    "pass": true
+  },
+  {
+    "case_id": "negative_spread",
+    "expected": "DATASET_SCHEMA",
+    "observed": "DATASET_SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "missing_digest",
+    "expected": "SCHEMA",
+    "observed": "SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "digest_wrong_format",
+    "expected": "SCHEMA",
+    "observed": "SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "no_market_credential_field",
+    "expected": "SCHEMA",
+    "observed": "SCHEMA",
+    "pass": true
+  },
+  {
+    "case_id": "future_availability_hidden_by_summary",
+    "expected": "ASOF",
+    "observed": "ASOF",
+    "pass": true
+  }
+]

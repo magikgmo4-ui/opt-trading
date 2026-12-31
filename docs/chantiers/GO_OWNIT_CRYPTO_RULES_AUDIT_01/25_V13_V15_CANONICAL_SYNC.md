@@ -26,6 +26,8 @@ links:
 ---
 
 # V15_SYNC_GIT_CANONICAL_01 — consolidation V13–V15
+
+> **État V16 prioritaire :** snapshot historique conservé ; ne pas exécuter les anciens points de reprise ni demander un nouvel envoi H01. H01_EMAIL/D01 ACK_VERIFIED, formulaire wallet non soumis, Student CLOSED_FINAL, DQ0 HOLD et attache HOLD. Reprendre [NEXT](NEXT.md), [Rapport V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md).
 Date : 2026-12-31 (Montréal). Base distante V12 : `2d76b4042cc4f3f0e2c64f075281a960a3f32a94`. Branche parent uniquement.
 
 ## 13_ESTABLISHED

@@ -17,6 +17,8 @@ links:
 
 # V9 — Arbitrage Trading Lab / Student Lab et plan d'implémentation conditionnel
 
+> **État V16 prioritaire :** snapshot historique conservé ; ne pas exécuter les anciens points de reprise ni demander un nouvel envoi H01. H01_EMAIL/D01 ACK_VERIFIED, formulaire wallet non soumis, Student CLOSED_FINAL, DQ0 HOLD et attache HOLD. Reprendre [NEXT](NEXT.md), [Rapport V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md).
+
 31 décembre 2026. **DOCUMENT_ONLY_HOLD**. Pas de module runtime, aucun nouveau GO ou réservation machine, réseau marché ou stockage réel. Les JSON et 86 preuves V8 demeurent historiques, inchangés et désactivés.
 
 ## 7_CANONICAL_STATE / 11_KEY_DECISIONS

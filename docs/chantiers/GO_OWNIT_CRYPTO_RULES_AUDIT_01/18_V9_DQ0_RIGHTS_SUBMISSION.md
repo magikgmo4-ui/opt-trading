@@ -17,6 +17,8 @@ links:
 
 # V9 — DQ0 : qualification révisée et préparation de la demande officielle
 
+> **État V16 prioritaire :** snapshot historique conservé ; ne pas exécuter les anciens points de reprise ni demander un nouvel envoi H01. H01_EMAIL/D01 ACK_VERIFIED, formulaire wallet non soumis, Student CLOSED_FINAL, DQ0 HOLD et attache HOLD. Reprendre [NEXT](NEXT.md), [Rapport V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md).
+
 31 décembre 2026 (Montréal). Reprise de V8 (commit 0cb1b68f82f45e3e3b8e0661e632d64a1ec85587). **OPEN_PARTIAL_DOC / HOLD**. Aucune licence explicite de données ni admissibilité territoriale établies. Aucun appel REST/WS marché, aucune acceptation de Terms, aucun achat, aucune soumission externe. Ce n'est pas un avis juridique.
 
 ## 13_ESTABLISHED — recontrôle primaire

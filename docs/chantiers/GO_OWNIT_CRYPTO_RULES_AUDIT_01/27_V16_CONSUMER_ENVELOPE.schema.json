@@ -1,0 +1,229 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OWNIT V16 candidate synthetic evidence envelope 0.3 (not an approved contract)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "asof_ms",
+    "pairs"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.3"
+    },
+    "asof_ms": {
+      "$ref": "#/$defs/uint"
+    },
+    "pairs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/pair"
+      }
+    }
+  },
+  "$defs": {
+    "uint": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^[a-z0-9_-]+$(?![\\s\\S])"
+    },
+    "decimal": {
+      "type": "string",
+      "pattern": "^[0-9]{1,12}(\\.[0-9]{1,4})?$(?![\\s\\S])"
+    },
+    "symbol": {
+      "enum": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ]
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "dataset_id",
+        "source",
+        "symbol",
+        "kind",
+        "synthetic",
+        "rights",
+        "export_allowed",
+        "start_ms",
+        "end_ms",
+        "observed_ms",
+        "expected",
+        "valid",
+        "missing",
+        "duplicates",
+        "sha256",
+        "spread_bps",
+        "unit"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "0.3"
+        },
+        "dataset_id": {
+          "$ref": "#/$defs/id"
+        },
+        "source": {
+          "const": "hyperliquid"
+        },
+        "symbol": {
+          "$ref": "#/$defs/symbol"
+        },
+        "kind": {
+          "enum": [
+            "quality_manifest",
+            "cost_aggregate"
+          ]
+        },
+        "synthetic": {
+          "const": true
+        },
+        "rights": {
+          "const": "HOLD"
+        },
+        "export_allowed": {
+          "const": false
+        },
+        "start_ms": {
+          "$ref": "#/$defs/uint"
+        },
+        "end_ms": {
+          "$ref": "#/$defs/uint"
+        },
+        "observed_ms": {
+          "$ref": "#/$defs/uint"
+        },
+        "expected": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "valid": {
+          "$ref": "#/$defs/uint"
+        },
+        "missing": {
+          "$ref": "#/$defs/uint"
+        },
+        "duplicates": {
+          "const": 0
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$(?![\\s\\S])"
+        },
+        "spread_bps": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/decimal"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "const": "bps"
+        }
+      }
+    },
+    "pair": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dataset_utf8",
+        "manifest",
+        "aggregate"
+      ],
+      "properties": {
+        "dataset_utf8": {
+          "type": "string",
+          "minLength": 1
+        },
+        "manifest": {
+          "$ref": "#/$defs/summary"
+        },
+        "aggregate": {
+          "$ref": "#/$defs/summary"
+        }
+      }
+    },
+    "dataset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "dataset_id",
+        "source",
+        "symbol",
+        "synthetic",
+        "start_ms",
+        "end_ms",
+        "observations"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "0.3"
+        },
+        "dataset_id": {
+          "$ref": "#/$defs/id"
+        },
+        "source": {
+          "const": "hyperliquid"
+        },
+        "symbol": {
+          "$ref": "#/$defs/symbol"
+        },
+        "synthetic": {
+          "const": true
+        },
+        "start_ms": {
+          "$ref": "#/$defs/uint"
+        },
+        "end_ms": {
+          "$ref": "#/$defs/uint"
+        },
+        "observations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/observation"
+          }
+        }
+      }
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "observation_id",
+        "event_ms",
+        "available_ms",
+        "spread_bps"
+      ],
+      "properties": {
+        "observation_id": {
+          "$ref": "#/$defs/id"
+        },
+        "event_ms": {
+          "$ref": "#/$defs/uint"
+        },
+        "available_ms": {
+          "$ref": "#/$defs/uint"
+        },
+        "spread_bps": {
+          "$ref": "#/$defs/decimal"
+        }
+      }
+    }
+  }
+}

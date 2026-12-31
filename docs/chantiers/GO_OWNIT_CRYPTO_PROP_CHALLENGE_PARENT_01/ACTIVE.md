@@ -24,16 +24,8 @@ links:
 
 # ACTIVE
 
-- Parent OPEN (documentation ; horizon multi-session).
-- Child actif unique : GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED après audit public V1, preuves in-app V2 lecture officielle V3, suivi V4, tests V5 sizing/stress V6 et qualification V7 et préflight V8 ; aucune clôture.
-- NEXT_GO : `GO_OWNIT_CRYPTO_RULES_AUDIT_01`.
-- Branche dédiée `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01` ; pas d'activité machine/runtime.
-- Le 10K affiché 47,50 $ est candidat, pas de choix définitif ni achat ; stratégie non validée.
-- Support contacté 31-12-2026 avec autorisation explicite ; accusé réception vérifié, attendre réponse de fond ; D02 AMF NON COMPLET / REPORTÉ, formulaire non soumis. [Suivi](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/07_DUE_DILIGENCE_FOLLOWUP.md).
-- V5 : 33 tests arithmétiques synthétiques convergents, six ambiguïtés ; seuls travaux indépendants permis. Aucun backtest ni déblocage de gate.
-- V6 : [Simulation de sizing et stress V6](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/09_RISK_SIZING_STRESS_TESTS.md) ; 36/36 sizing et 27/27 contrôles logiques synthétiques ; 18 tailles Base dépassent R sous stress ; pas de paramètre validé ni nouveau GO. D01 recontrôlé, réponse de fond toujours en attente.
-- V7 : [Qualification exécution/coûts V7](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/10_EXECUTION_COST_QUALIFICATION.md) (18 points examinés), [Protocole collecte V7](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/11_MARKET_DATA_COLLECTION_PROTOCOL.md) (35/35 contrôles synthétiques), S35–S44 ; collecte externe candidate non lancée ; reprendre DQ0. Aucune réponse de fond D01 et D02 reportée.
-- V8 : droits Hyperliquid partiellement documentés (DQ0 OPEN_PARTIAL_DOC, accès géographique et droits de conservation/redistribution non qualifiés) ; préflight documentaire, 86/86 contrôles synthétiques (38 observations, 24 formes/budget, 24 HOLD réseau). Rattachement PF/MT/MPP_PERF_ENGINE_TRADING_LAB candidat vérifié, non approuvé ; Student/Ollama CLOSED_FINAL, aucune allocation, connexion, collecte, déploiement ou achat. D01 accusé uniquement, D02 non complète/reportée ; G01–G09 ouverts. [Droits/DQ0 V8](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/12_HYPERLIQUID_DATA_RIGHTS_DQ0.md) ; [Préflight Student Lab](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/13_COLLECTOR_PREFLIGHT_STUDENT_LAB.md) ; [86 contrôles](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/17_PREFLIGHT_FIXTURE_REPORT.md).
-- Blocage confirmé : pacte funded/Risk Disclosure, divergences refund/activation, Québec, sécurité et détails résiduels ; règles opérationnelles publiques documentées ; NO GO achat, HOLD playbook.
-- [Rapport child](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md) et [gaps](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/04_REMAINING_GAPS.md).
-- Cross-session : [PARENT_STATE.md](PARENT_STATE.md) est l'état évolutif canonique.
+- Parent OPEN, branche dédiée ; unique child actif `GO_OWNIT_CRYPTO_RULES_AUDIT_01` OPEN/BLOCKED. Aucun autre GO ouvert.
+- V16 livrée documentaire : réconciliation canonique, intégrité synthétique 50/50, compatibilité 4/4 (rejets attendus), régression V8/V14/V15 160/160. DQ0 HOLD ; H01_EMAIL/D01 ACK_VERIFIED recontrôlés V16 sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; DQ0-R01–DQ0-R09 et G01–G09 non levés. Trading Lab evidence-only sélection fonctionnelle ; Data Center candidat, contrat 0.3 non approuvé, attache formelle HOLD, GO_PARENT, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, stockage réel, runtime ni déploiement.
+- NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V17 (revue documentaire des preuves et qualification des gates ; OPEN/BLOCKED).
+- V1–V15 : preuves et plans historiques conservés, [V15](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/25_V13_V15_CANONICAL_SYNC.md) ; [V16](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md). L'état courant est [PARENT_STATE.md](PARENT_STATE.md).
+- Le compte 10K reste candidat non acheté, stratégie non qualifiée ; ne pas passer au playbook. Ne pas renvoyer les demandes H01/D01, ne pas réactiver Student.

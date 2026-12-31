@@ -27,9 +27,9 @@ links:
 Statut : préparé, non appliqué aux index globaux.
 - GO_ID : `GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`
 - rôle : GO_PARENT
-- statut : OPEN — documentaire ; child audit OPEN/BLOCKED V15 sync ; DQ0 HOLD, H01/D01 ACK_VERIFIED, G01–G09 ouverts, 74/74 fixtures rejouées.
+- statut : OPEN — child audit OPEN/BLOCKED ; V16 livrée documentaire : réconciliation canonique, intégrité synthétique 50/50, compatibilité 4/4 (rejets attendus), régression V8/V14/V15 160/160. DQ0 HOLD ; H01_EMAIL/D01 ACK_VERIFIED recontrôlés V16 sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; DQ0-R01–DQ0-R09 et G01–G09 non levés. Trading Lab evidence-only sélection fonctionnelle ; Data Center candidat, contrat 0.3 non approuvé, attache formelle HOLD, GO_PARENT, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, stockage réel, runtime ni déploiement.
 - cible : méthode de challenge OWNIT qualifiée en simulation + suivi conditionnel funded/payout
-- NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V16 (continuation documentaire hors ligne, OPEN/BLOCKED) ; gate bloqué.
+- NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V17 (revue documentaire des preuves et qualification des gates ; OPEN/BLOCKED) ; gates bloqués.
 - référence : `docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/01_cadrage_parent.md` et `docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md`
 - branche : `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`
 - NEXT_ATTACH_TARGET : PF/MT/MPP_PERF_ENGINE_TRADING_LAB evidence-only sélection fonctionnelle, attache formelle et contrat HOLD ; Data Center candidat, Student CLOSED_FINAL exclu, host UNASSIGNED, aucune allocation.
