@@ -22,39 +22,38 @@ links:
   - docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md
 ---
 
-# 15_REMAINING_GAP / 16_TODO — pièces et gate
+# 15_REMAINING_GAP / 16_TODO — V3
 
-## Pièces reçues
-- Six captures in-app S16 E01–E06 : [preuves et formules](05_APP_EVALUATION_EVIDENCE.md). Formules 3 %/8 %, cible 10 % sur balance, best day 50 % (gates funded et payout, non éliminatoire), 10K/47,50 $ affiché, refund 100 % au premier payout. Règles d'évaluation identiques par taille.
+## Pièces acquises, portée limitée
+S16 : six captures UI. S17–S28 : Terms publics 07-09-2026, Rulebook, payout, FAQ, Fees, Markets, Funding, admissibilité et exécution ; [lecture détaillée](06_OFFICIAL_DOCS_AUDIT.md). 32 lignes réévaluées, aucune prétention de clôture contractuelle. S27 recoupe le programme de neuf TX. S29 contexte réglementaire ; pas de qualification OWNIT. Aucun achat, wallet ni contact.
 
-## Pièces requises, sans achat ni signature
-- Checkout final (devise, prix total, taxes/frais, conditions remise/remboursement) ; tarif 10K 47,50 $ affiché dans S16, ne pas finaliser. 
-- Terms / Terms of Service / FAQ pour évaluation ET funded ; version et date, annexes, accord du funded si distinct. Règles détaillées évaluation reçues ; écrans funded encore requis.
-- Payouts : split effectif, délai, min brut/net, plafond, best-day et reset, règle après retrait, remboursement frais, traitement des refus ; KYC et restriction de résidence.
-- Fees/Markets : contrats exacts, levier/marge, prix de référence, funding, spread, commissions, slippage/stop, horaires, liquidation, inactivité.
-- Vérifier les captures expurgées : aucune seed, clé, adresse wallet personnelle, identité, UID ou preuve KYC dans GitHub.
+## Questions résiduelles par priorité — demander une réponse écrite à support@ownit.xyz (non envoyé)
 
-## Questions au support (brouillon, non envoyé)
-1. Un résident du Québec (Canada) peut-il légalement acheter l'évaluation, la réussir et recevoir des paiements USDC ? Entité contractante, juridiction, conditions et procédure de litige ? KYC requis et moment ?
-2. Fournir les conditions officielles datées de l'évaluation ET du funded. Confirmer compte simulé, mécanisme de rémunération, éventuelles modifications rétroactives.
-3. Daily loss 3 % : formule in-app 0,97 × balance à 00 UTC, comparée à equity ; confirmer applicabilité au funded, commissions/funding, position ouverte au reset, égalité/franchissement, arrondi, sanction. Confirmer les détails de calcul dans les termes.
-4. Max loss 8 % : statique in-app en évaluation, confirmer périmètre funded, seuil égalité, exemple après gains et retrait ; formule après payout, marge et traitement gross/net.
-5. Best-day 50 % des journées positives combinées, aucun breach, gate claiming funded et payout in-app : préciser fenêtres, PnL net/jour, timezone de journée, reset après retrait et conditions contractuelles.
-6. Règles de retrait : montant minimum brut/net, profit split exact par compte, délai min/max, plafond beta, frais, fréquence, KYC, motif refus/recours, positions à fermer, mécanisme et montant du remboursement initial (dont offre Seeker), autres restrictions.
-7. Marchés BTC/ETH/SOL, levier et calcul marge, commissions, funding, fill/stop/slippage, horaires, week-end/news/overnight, hedging, scalping, API/bots/copy, nombre de comptes, inactivité, résiliation.
-8. Offre première évaluation : 10K 47,50 $ affiché ; confirmer attribution Seeker, autres tailles admissibles, prix final et devise, durée, conditions premier challenge/compte et remboursement après remise.
-9. Programme Solana officiel et mint USDC, périmètre des audits sécurité, garde des fonds et rôle de l'autorité d'upgrade, procédure de paiement et contestation.
- 
-## GATE
+| ID | Priorité | Pièce / question précise | Critère de validation |
+|---|---|---|---|
+| G01 | P0 | Fournir OWNIT Account Terms and Conditions funded et Risk Disclosure mentionnés au checkout, datés, avant achat. Conditions d'offre du pacte, durée, droit à récompense, refus, résiliation, recours et juridiction. | Textes exacts et cohérence avec Terms publics/Rulebook. |
+| G02 | P0 | Éligibilité résident Québec/Canada pour achat, évaluation, funded et USDC. Contrôle KYC, restrictions et droits de recours ; vérifier qualification auprès de l'AMF. | Confirmation officielle et clarification réglementaire indépendante (pas seulement absence sur liste). |
+| G03 | P0 | FAQ/Payouts/Fees/app annoncent premier payout refund ; Rulebook Refunds ne décrit que rétractation. Confirmer existence, base réelle payée (ex. 47,50), conditions first-time, remise Seeker, transfert séparé et preuve contractuelle ; rétractation 14 jours, ordre placé ou rempli, email obligatoire et nombre de refunds. | Clause et procédure datées sans contradiction. |
+| G04 | P0 | 30j activation (§5.7.3) vs 90j inactivité (§12.2.3, Rulebook), exception position ouverte sans fills, définition de trade/fill, réactivation ; perte 8–10 % prolongée vs breach à 8 %. Paramètres figés vs modifications §14 et discrétion §7. | Règles uniformes, convention effective et date de version ; pas de présomption de tolérance. |
+| G05 | P0 | Conditions funded de retrait/net : min 20 disponible, historique 18,04, arrondi, plafond net 10K/jour beta durant vie du compte, fuseau, surplus perdu, retrait intégral, traitement en cours, contrôle et recalcul floor après payout dans une même journée UTC. | Exemple de compte chiffré et réponse contractuelle, motif historique si connu ; pas de droit inféré des TX. |
+| G06 | P0 | Détails des pratiques interdites et seuils de risque par idée corrélée, notionnel, levier, comportements irréalistes, sanctions, voie de revue d'erreur technique/breach/refus, résiliation §12. | Exemples et limites actionnables ; déterminer si compatible avec le plan avant playbook. |
+| G07 | P1 | Confirmation exactitude fees/funding à l'heure (position ouverte <1 h), arrondi, FX 0,7 % sur PnL non USD (et portée funded), détail limites notionnelles BTC/ETH/SOL et modes, symboles et règles fill ; aucune API beta et limites extraction/monitoring. | Pages/écrans datés, coûts et données reproductibles ; aucun nouveau bot. |
+| G08 | P1 | Checkout 10K montré à 47,50 USD : prix final, taxes/frais prestataire, éligibilité/expiration de l'offre et autres tailles, sans confirmer achat ni signer. | Récapitulatif expurgé, tarif exact, contrat applicable. |
+| G09 | P0 | Audit programme Solana, gouvernance et autorité d'upgrade, garde et flux trésorerie, preuve de solvabilité et conditions du paiement. | Preuves indépendantes ou risque résiduel explicitement non démontré soumis à décision ; aucune seed/clé/signature. |
+
+P0 bloque gate formel ; P1 nécessaire avant décision achat et simulation qualifiée selon portée. Aucune obligation de répondre par prise de risque ; absence de réponse = NON VÉRIFIÉ. Ne pas publier de données personnelles, d'UID, wallet, clé, seed ou KYC. Voir [registre](03_SOURCE_REGISTER.md).
+
+## Gate actualisé
 | Contrôle | Statut |
 |---|---|
-| Identité de société repérée | PARTIEL — contrepartie non confirmée |
-| Historique paiements vérifiés | PARTIEL — 9 TX, aucune garantie |
-| Règles commerciales recoupées | PARTIEL — six preuves in-app, pas de contrat |
-| Formules 3 %, 8 %, best-day | APP_CONFIRMED ÉVALUATION — détails techniques/funded à confirmer |
-| Conditions funded, split et payout | BLOQUANT |
-| Québec/Canada, KYC, recours | BLOQUANT |
-| Tarifs checkout et sécurité | PARTIEL — prix 10K affiché ; total checkout, remboursement effectif et sécurité à vérifier avant achat |
-| Décision | NO GO achat, HOLD playbook, audit OPEN/BLOCKED |
+| Identité | Terms évaluation nomment contrepartie, aucun contrat accepted ; pas de garantie FTMO |
+| Paiements historiques | 9 TX confirmées et programme recoupé ; réserves non démontrées |
+| Règles mécaniques évaluation/funded | OFFICIAL_DOC ; précision same-day, arrondi et funding restante |
+| Terms évaluation | PUBLIC, divergence activations/refund, non acceptés |
+| Accord funded/Risk Disclosure | BLOQUANT, non trouvés publiquement |
+| Payout/droit/conditions discrétionnaires | PARTIEL, gate critique |
+| Québec et sécurité | BLOQUANT, preuves insuffisantes |
+| Prix final | PARTIEL, 10K affiché seulement |
+| Décision | NO GO achat, HOLD playbook, OPEN/BLOCKED |
 
-La phase publique est livrée, S16 règle les principales incertitudes d'évaluation, sans prétendre à la validation contractuelle. Après réception des pièces : dater/documenter en paraphrase avec preuve expurgée, corriger les lignes R01–R32, recalculer scénarios, soumettre une décision explicite. Le playbook n'est ouvert qu'après levée des points critiques ; l'achat demeure derrière les gates parent (validation en simulation et décision explicite). 
+Reprise : obtenir les pièces/réponses, documenter date/version et preuve expurgée, actualiser R01–R32, soumettre gate. Tests arithmétiques hors ligne permis dans cet audit uniquement ; aucun child suivant ouvert. Achat reste derrière simulation et autorisation explicite.

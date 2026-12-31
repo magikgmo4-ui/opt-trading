@@ -24,10 +24,10 @@ links:
 
 # NEXT_GO
 
-- NEXT_GO : `GO_OWNIT_CRYPTO_RULES_AUDIT_01` (OPEN/BLOCKED — continuation V2 après preuves in-app).
-- cible : compléter audit V2 (32 points, neuf TX, six captures app), obtenir contrat, funded/payout, fees, checkout final et admissibilité Québec ; formules d'évaluation confirmées in-app.
+- NEXT_GO : `GO_OWNIT_CRYPTO_RULES_AUDIT_01` (OPEN/BLOCKED — continuation V3 après lecture officielle).
+- cible : poursuivre G01–G09 : pacte funded / Risk Disclosure, réponses écrites aux divergences, admissibilité Québec, sécurité, checkout ; 32 points réévalués et docs publiques V3 intégrées.
 - livrable : rapport d'audit daté, décision GO/NO GO, faits distincts des hypothèses et gaps.
-- gate : contrat vérifié ou points critiques explicitement NON VÉRIFIÉS ; blocages critiques empêchent passage au playbook.
+- gate : contrat funded et points critiques vérifiés ; toute absence reste NON VÉRIFIÉE ; blocages critiques empêchent passage au playbook.
 - rattachement : child ouvert sur branche héritée, [NEXT.md child](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md) ; NO GO achat, HOLD playbook.
 - reprendre : [PARENT_STATE.md](PARENT_STATE.md) → [01_cadrage_parent.md](01_cadrage_parent.md) → [00_INITIAL_PROJECT_DOC.md](00_INITIAL_PROJECT_DOC.md) → NEXT child → rapport et gaps.
 - aucun achat, ordre, code runtime ou changement de taille sans décision explicite.

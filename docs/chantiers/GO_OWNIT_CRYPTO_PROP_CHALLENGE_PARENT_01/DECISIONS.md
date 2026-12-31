@@ -35,8 +35,9 @@ links:
 | 2026-12-31 | Inbox locale ; aucune agrégation globale ni promotion de produit. | DIFFÉRÉ |
 | 2026-12-31 | Child GO_OWNIT_CRYPTO_RULES_AUDIT_01 ouvert sur branche parent ; recherche publique V1 livrée, 32 règles/contrôles et neuf TX vérifiées. | APPLIQUÉ |
 | 2026-12-31 | NO GO achat et HOLD passage playbook : contrat, éligibilité, formules et payout non établis. | GATE BLOQUÉ |
-
 | 2026-12-31 | S16 E01–E06 intégrées : formules évaluation/app, best day et tarif affiché 10K ; ne pas les assimiler à un contrat ni à une sélection de compte. | APPLIQUÉ |
 | 2026-12-31 | Gate réévalué : contrat/funded/payout, frais, checkout, Québec restant ; NO GO achat, HOLD playbook maintenus. | BLOQUÉ |
+| 2026-12-31 | Lecture officielle V3 : 32 lignes réévaluées ; remplacer les anciens paramètres secondaires par les spécifications publiques ; conserver les divergences refund/activation et accord funded non obtenu. | APPLIQUÉ |
+| 2026-12-31 | Gate V3 : aucun achat, HOLD playbook ; G01–G09 à traiter, audit seul actif. | BLOQUÉ |
 
 Invariants : ne pas confondre plan, hypothèses et performance prouvée ; aucune opération financière ; aucune clé/seed ; pas de martingale ou achat automatique ; ne pas modifier la fiche initiale.

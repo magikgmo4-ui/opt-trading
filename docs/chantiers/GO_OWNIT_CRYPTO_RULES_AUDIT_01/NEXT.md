@@ -25,7 +25,7 @@ links:
 # 17_RESUME_POINT
 
 - GO_CURRENT et NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — OPEN/BLOCKED, continuation.
-- Lire d'abord [PARENT_STATE](../GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md), [cadrage](../GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/01_cadrage_parent.md), [initial parent](../GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/00_INITIAL_PROJECT_DOC.md), [initial child](00_INITIAL_PROJECT_DOC.md), [rapport](01_RULES_AUDIT_REPORT.md), puis [preuves in-app](05_APP_EVALUATION_EVIDENCE.md) et [gaps](04_REMAINING_GAPS.md).
-- Reprendre sur les conditions officielles, règles funded & payout, prix final checkout, frais de trading et confirmation d'admissibilité. Les six captures S16 ont été intégrées, 10 lignes directement renforcées et principaux modèles d'évaluation établis ; actualiser les lignes restantes. Ne lancer aucun GO suivant avant le gate.
-- Phase publique V1 puis preuves in-app V2 intégrées le 31 décembre ; pas de décision positive de poursuite/achat.
+- Lire d'abord [PARENT_STATE](../GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md), [cadrage](../GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/01_cadrage_parent.md), [initial parent](../GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/00_INITIAL_PROJECT_DOC.md), [initial child](00_INITIAL_PROJECT_DOC.md), [rapport](01_RULES_AUDIT_REPORT.md), puis [preuves in-app](05_APP_EVALUATION_EVIDENCE.md), [lecture officielle V3](06_OFFICIAL_DOCS_AUDIT.md) et [gaps](04_REMAINING_GAPS.md).
+- Reprendre sur G01–G09 : accord funded, Risk Disclosure, réponses écrites aux contradictions refund/activation/résiliation et détails payout, Québec, sécurité et checkout. 32/32 lignes réévaluées, aucune clôture contractuelle. Ne lancer aucun GO suivant avant gate.
+- Phase publique V1, preuves in-app V2 et lecture officielle V3 intégrées le 31 décembre ; pas de décision positive de poursuite/achat.
 - À la prochaine session : mettre à jour le rapport, le registre de preuves, les gaps, le parent et l'inbox ; conserver les initial docs. Aucun changement runtime.

@@ -30,7 +30,7 @@ archive_after_apply: false
 # GO_OWNIT_CRYPTO_RULES_AUDIT_01 — entrée atomique
 
 - GO_CHILD_ATTACHED_TO_PARENT : GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.
-- Branche héritée : go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01. Audit V2 : recherche publique + six captures app, formules d'évaluation et tarif 10K affiché établis ; OPEN/BLOCKED (contrat, admissibilité Québec, funded/payout, frais, checkout).
+- Branche héritée : go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01. Audit V3 : V1/V2 conservées, lecture officielle, 32 lignes réévaluées ; OPEN/BLOCKED (pacte funded, Risk Disclosure, divergences, admissibilité Québec, sécurité, checkout).
 - NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01, continuation. NO GO achat ; playbook en attente.
 - Reprise : [NEXT](../../chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md) puis [rapport](../../chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md).
 - Agrégation globale pending ; aucune promotion implicite.

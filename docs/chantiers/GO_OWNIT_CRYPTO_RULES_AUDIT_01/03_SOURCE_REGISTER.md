@@ -24,7 +24,7 @@ links:
 
 # Sources et portée de preuve
 
-Consultées le 31 décembre 2026. Les liens et synthèses sont datés ; pas de copie de contrat accessible. Le registre est une piste de vérification, pas une attestation juridique.
+Consultées le 31 décembre 2026. Les liens et synthèses sont datés ; Terms publics (S17) ouverts le 31 décembre ; pacte funded et Risk Disclosure non obtenus. Le registre est une piste de vérification, pas une attestation juridique.
 
 | ID | Source | Nature et constat | Limite |
 |---|---|---|---|
@@ -33,16 +33,29 @@ Consultées le 31 décembre 2026. Les liens et synthèses sont datés ; pas de c
 | S03 | Capture app fournie dans session initiale ; parent 00_INITIAL_PROJECT_DOC.md | Marketing : simulé, 10/3/8, aucun délai/minimum annoncé, frais dès 49, split jusqu'à 90, refund premier payout | Pas de termes signés ; capture non publiée pour protéger données |
 | S04 | [Compte OWNIT via miroir](https://nitter.cf/ownit_xyz/status/2128098102569570392) ; [fil daté](https://www.xitter.cf/ownit_xyz?cursor=DAAHCgABHZcOo3x__-sLAAIAAAATMjEzMTM0OTY5NDg5NDk3NzEwNQgAAwAAAAIAAA) | Règles annoncées, reset 00 UTC, PnL réalisé/latent | Miroir, ne vaut pas conditions officielles |
 | S05 | [Airdrops.io](https://airdrops.io/ownit/) ; [Airdropalert](https://airdropalert.com/airdrops/ownit-prop-trading-firm/) | Consistance, drawdown statique, restrictions beta ; divergence PnL fermé seul | Tiers promotionnels, versions non garanties |
-| S06 | [Fundedlytics Rules](https://fundedlytics.com/firms/ownit/rules) | Tarifs, leviers, commissions, marchés, conditions funded rapportés | Tiers affilié ; confirmer dans-app et contrat |
+| S06 | [Fundedlytics Rules](https://fundedlytics.com/firms/ownit/rules) | Tarifs, leviers, commissions, marchés, conditions funded rapportés | Tiers affilié ; historique, levier remplacé par S23 et frais par S22 |
 | S07 | [Fundedlytics Payouts](https://fundedlytics.com/firms/ownit/payouts) | 9 transferts attribués ; 5 destinataires | Couverture partielle ; motif économique non établi |
 | S08 | [Fundedlytics Health](https://fundedlytics.com/firms/ownit/health) | Données incomplètes et faibles effectifs | Pas de preuve de solvabilité |
 | S09 | [Solscan programme](https://solscan.io/account/ownitRR2j8bSNAXdgsMFSzjCe2g1V5ECDHg6ZmkYY2E) ; voir 02_PAYOUT_EVIDENCE.md | Programme upgradable, neuf TX vérifiées | Pas d'audit code, autorité juridique ou réserves |
-| S10 | [Site](https://ownit.xyz), [docs](https://docs.ownit.xyz), [app](https://app.ownit.xyz) et routes Terms/FAQ/appendix/who-can-join/platform/payouts/resources/markets | Accès direct aux conditions officielles non obtenu pendant la recherche | GATE bloqué ; document de checkout daté à obtenir |
+| S10 | [Site](https://ownit.xyz), [docs](https://docs.ownit.xyz), [app](https://app.ownit.xyz) et routes Terms/FAQ/appendix/who-can-join/platform/payouts/resources/markets | Accès direct aux conditions officielles non obtenu pendant la recherche | État historique V1 ; accès public rétabli en V3 (S17–S28), checkout daté et pacte funded manquants |
 | S11 | [AMF — plateformes crypto](https://lautorite.qc.ca/grand-public/registres/plateformes-de-negociation-de-cryptoactifs) | Pas d'OWNIT identifié sur cette liste | Ne préjuge pas de classification d'un compte simulé |
 | S12 | [AMF — dérivés Québec](https://lautorite.qc.ca/en/professionals/securities-and-derivatives/regulation-of-derivatives-markets-in-quebec) ; [registre](https://lautorite.qc.ca/en/general-public/registers/register-of-firms-and-individuals-authorized-to-practise/) | Contexte de contrôle réglementaire | Pas d'avis spécifique OWNIT |
 | S13 | [CIRO — CTP](https://www.ciro.ca/firms/becoming-crypto-asset-trading-platform) | Processus des plateformes crypto | Applicabilité au service simulé à clarifier |
 | S14 | [Publications OWNIT via miroir](https://teapawt.org/ownit_xyz) | Promotion Seeker première évaluation annoncée 28–30 décembre | Code, expiration, taille, remboursement réels à confirmer |
 | S15 | [Solana — sécurité](https://solana.com/learn/staying-safe-on-solana) | Bonnes pratiques portefeuille et signatures | Pas d'attestation de sécurité OWNIT |
 | S16 | [Six captures app OWNIT, synthèse E01–E06](05_APP_EVALUATION_EVIDENCE.md) | Évaluation one-step 10K, tarif 95/47,50 affiché, règles 10/3/8, reset, balance/equity, best day 50 % et gate non éliminatoire, remboursement 100 % premier payout | Preuve UI reçue le 31 décembre, version app/date de capture inconnues ; pas de contrat signé, checkout final ou détails funded |
+| S17 | [Terms of Use (07-09-2026)](https://docs.ownit.xyz/appendix/terms-of-use) | Primaire, contrat public évaluation, §1–19 | Non accepté ; pacte funded distinct, conditions checkout inconnues ; conflit §§5,12,14 |
+| S18 | [Rulebook](https://docs.ownit.xyz/resources/rulebook) | Primaire, règles des deux phases, floors, ratio, reset, payout/full, inactivité | Refund et certains mécanismes divergents des Terms/FAQ |
+| S19 | [FAQ](https://docs.ownit.xyz/faq) | Primaire, accès, KYC, pratiques, beta, refund et API | Pas de pacte funded ; conduite discrétionnaire |
+| S20 | [Payouts](https://docs.ownit.xyz/platform/payouts) | Primaire, 90 %, min net, plafond, reset, USDC, refund annoncé | Aucun SLA/droit garanti ; arrondi et reset même jour à clarifier |
+| S21 | [Funding](https://docs.ownit.xyz/trading/funding) | Primaire, heures UTC, taux et notionnel | Moment exact/position ouverte moins d'une heure à confirmer |
+| S22 | [Fees](https://docs.ownit.xyz/resources/fees) | Primaire, types de fees, maker/taker, funding, remboursement annoncé | Coûts paiement/FX et incohérence refund |
+| S23 | [Markets](https://docs.ownit.xyz/resources/markets) ; [Leverage](https://docs.ownit.xyz/trading/leverage) | Primaire, symboles, plafonds publics et modes | Limites notionnelles/compte effectives à vérifier |
+| S24 | [Who Can Join](https://docs.ownit.xyz/appendix/who-can-join) | Primaire, liste restrictions ; Canada/Québec non nommés | Pas de qualification juridique ni garantie d'accès |
+| S25 | [Trading conduct](https://docs.ownit.xyz/appendix/trading-conduct) | Primaire, comportements interdits et surveillance | Seuils discrétionnaires à préciser |
+| S26 | [Margin](https://docs.ownit.xyz/trading/margining) ; [PnL](https://docs.ownit.xyz/trading/entry-price-and-pnl) ; [Order types](https://docs.ownit.xyz/trading/order-types) ; [Risk management](https://docs.ownit.xyz/trading/challenge-risk-management) ; [Venues](https://docs.ownit.xyz/platform/switchable-markets) | Primaire, exécution simulée, mark, carnet, marge, venues | Conditions exactes compte et données historiques à qualifier |
+| S27 | [Smart contract](https://docs.ownit.xyz/appendix/smart-contract) ; [Verification](https://docs.ownit.xyz/platform/verification) | Primaire, programme officiel recoupé S09 et vérification Solana | Pas d'audit du code, gouvernance upgrade, réserves |
+| S28 | [Set up](https://docs.ownit.xyz/getting-started/account-set-up) ; [Choose an evaluation](https://docs.ownit.xyz/getting-started/choosing-a-challenge) | Primaire, remboursement annoncé, moyen de paiement, Risk Disclosure au checkout | Pas de checkout final, document séparé ni signature |
+| S29 | [AMF — cryptoactifs](https://lautorite.qc.ca/grand-public/investissements/les-cryptos) ; S11–S13 | Autorité locale, contexte protection et inscription | Pas d'avis spécifique OWNIT ni décision d'applicabilité |
 
 Les sources secondaires ne sont pas garanties indépendantes économiquement. Le registre ne stocke aucun identifiant privé, coordonnées de résident, wallet personnel ou secret.

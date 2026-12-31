@@ -27,19 +27,17 @@ point_de_reprise: docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/NEXT.m
 
 # GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01 — CANONICAL STATE
 
-Date : 2026-12-31 (Montréal) | Révision : 4 | Statut parent : OUVERT
-État : AUDIT V2 : RÈGLES ÉVALUATION IN-APP CONFIRMÉES — child ouvert/bloqué, NO GO achat, pas d'ordre.
+Date : 2026-12-31 (Montréal) | Révision : 5 | Statut parent : OUVERT
+État : AUDIT V3 : DOCUMENTATION OFFICIELLE LUE — 32 points réévalués, conflits et pacte funded à clarifier ; child ouvert/bloqué, NO GO achat, HOLD playbook.
 
 ## 7_CANONICAL_STATE
 - Parent : GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01
-- Cadrage V1.0 : `01_cadrage_parent.md`
-- Document initial (source figée) : [00_INITIAL_PROJECT_DOC.md](00_INITIAL_PROJECT_DOC.md), snapshot historique V0.1.
-- Mode : documentation et monitor-only ; support Git dédié `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01` ; aucune opération financière, wallet, PR, merge ou code runtime engagé.
-- GO courant : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — OPEN/BLOCKED, audit public V1 et preuves in-app V2 intégrés ; validation contractuelle/funded en attente. [Rapport](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md).
-- NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 (continuation ; aucun autre child ouvert).
-- Décision d’ouverture : utilisateur a demandé de créer le parent avec le plan de la session pour assurer la continuité.
-- Six captures in-app S16 reçues ; formules de l'évaluation et tarif affiché 10K/47,50 $ confirmés dans l'app. [Preuves](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/05_APP_EVALUATION_EVIDENCE.md). Contrat et détails funded/payout demeurent non vérifiés.
-- Les paramètres de trading proposés sont à valider sur données, pas des résultats.
+- Cadrage V1.0 : `01_cadrage_parent.md` ; document initial figé : [00_INITIAL_PROJECT_DOC.md](00_INITIAL_PROJECT_DOC.md), snapshot historique V0.1.
+- Mode : documentation et monitor-only ; branche `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01` ; aucune opération financière, wallet, PR, merge ni code runtime.
+- GO courant et NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — OPEN/BLOCKED, audit V1, preuves app V2, documentation officielle V3 intégrées. [Rapport](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md) ; [lecture détaillée](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/06_OFFICIAL_DOCS_AUDIT.md).
+- S17 Terms publics datés du 7 septembre 2026 trouvés ; S18–S28 documentent mécanique deux phases, coûts, exécution, payout et restrictions. S29 contexte réglementaire. 32/32 lignes réévaluées, pas toutes clôturées. Contrat funded séparé et Risk Disclosure non obtenus, divergences refund et activation/résiliation, Québec, sécurité et précisions restantes.
+- Six captures in-app S16 préservées : règles et tarif 10K/47,50 $ affiché ; neuf TX V1 préservées, adresse programme recoupée officielle. Aucun choix de compte ni achat.
+- L'utilisateur a demandé un parent pour continuité intersession. Paramètres de trading proposés, non validés.
 
 ## 1_MASTER_TARGET
 Préparer, tester et qualifier une méthode de challenge OWNIT puis éventuellement préserver un compte financé simulé jusqu'au premier retrait USDC vérifié, sans compromettre la discipline et les limites de risque.
@@ -53,14 +51,14 @@ A. Audit contractuel, sécurité et fiabilité. B. Playbook/risk. C. Backtest/fo
 ## 5_GO_PLAN
 | GO | Statut | Dépendance |
 |---|---|---|
-| GO_OWNIT_CRYPTO_RULES_AUDIT_01 | OPEN/BLOCKED — V2 évaluation confirmée in-app, contrat/funded manquants | aucune |
+| GO_OWNIT_CRYPTO_RULES_AUDIT_01 | OPEN/BLOCKED — V3 lecture officielle, contrat funded/contradictions en attente | aucune |
 | GO_OWNIT_CRYPTO_RISK_PLAYBOOK_01 | EN ATTENTE | audit |
 | GO_OWNIT_CRYPTO_BACKTEST_VALIDATION_01 | EN ATTENTE | playbook |
 | GO_OWNIT_CRYPTO_EVALUATION_EXECUTION_01 | BLOQUÉ PAR GATE | tests et autorisation |
 | GO_OWNIT_CRYPTO_FUNDED_PAYOUT_01 | BLOQUÉ PAR GATE | challenge réussi |
 
 ## 6_FINAL_TARGET
-Phase A : matrice 32 points V2, neuf TX et six captures in-app intégrées ; formules d'évaluation confirmées ; compléter conditions contractuelles/funded, payout, prix final, frais et admissibilité Québec avant décision de poursuite. NO GO achat, HOLD playbook.
+Phase A : matrice 32 points V3, neuf TX et six captures app conservées, Terms évaluation et documentation officielle deux phases lus. Compléter accord funded, Risk Disclosure, divergences contractuelles/refund, admissibilité Québec, sécurité, détails résiduels payout/exécution et checkout. NO GO achat, HOLD playbook.
 
 ## 8_VALIDATED_PLAN
 Cadrage et ordre des phases validés au niveau du projet par la demande d'ouverture ; le passage aux phases suivantes est conditionnel. Compte, risque, univers, seuils de performance et achat ne sont pas encore validés.
@@ -72,47 +70,43 @@ Stratégie intraday H4/H1 → M15/M5, 2 setups à qualifier : sweep et retournem
 Base de simulation proposée : compte 5K ou 10K (10K désormais candidat documenté, non choisi) ; risque 0,25 % tout compris par trade et cumulé ; stop jour -0,5 % ou 2 pertes, max 3 trades ; stop semaine -1,5 % ; suspension -3 % (sommet equity ou capital initial, premier seuil atteint) ; ratio net cible ≥2R ; réduire risque à proximité de l'objectif. Ce ne sont pas des paramètres autorisés pour achat/trading réel.
 
 ## 11_KEY_DECISIONS
-- Ouverture du parent documentaire et maintien d'un état évolutif.
-- Priorité à l'audit et à la simulation ; aucune action financière sans décision explicite.
-- Les phases futures ne sont pas engagées ; pas de montée de taille ni intégration d'exécution.
-- Fiche initiale conservée intacte.
-- Audit V2 : utiliser formules d'évaluation confirmées in-app pour cadrer les modèles, sans valider les paramètres de risque. NO GO achat, gate playbook bloqué jusqu'à levée des points critiques.
+- Parent documentaire, état évolutif, document initial figé.
+- Priorité audit/simulation ; aucune action financière sans décision explicite, pas de montée de taille ni intégration d'exécution.
+- V2 formules UI conservées ; V3 les règles publiques mécaniques sont exploitables en calcul/tests hors ligne seulement. Ne pas prendre un doc opérationnel pour garantie contractuelle ; départager les contradictions via texte daté et réponse écrite.
+- NO GO achat, HOLD playbook, seul l'enfant d'audit reste ouvert. Le 10K affiché demeure un candidat, le risque interne n'est pas validé.
 
 ## 12_INVARIANTS
 Pas de martingale, pas de rattrapage de pertes, pas de réachat automatique, aucune obligation quotidienne de trader ; ne jamais partager la seed phrase ; portefeuille dédié si nécessaire ; vérification du contrat et des preuves ; discipline des gates.
 
 ## 13_ESTABLISHED
-- Capture utilisateur : compte simulé, cible annoncée +10 %, max daily loss 3 %, max loss 8 %, absence de délai/minimum de jours annoncée, frais dès 49 USD, partage jusqu'à 90 %, remboursement annoncé au premier retrait admissible.
-- Annonces secondaires recensées dans le document initial (tarifs, promotion Seeker et reset UTC). Leur existence est établie, pas leur applicabilité contractuelle actuelle.
-- Parent ouvert le 31 décembre 2026. Aucune donnée de trading personnelle mesurée dans le projet à cette date.
-
-- Identité historique : OWNIT.XYZ s.r.o., IČO 29804892, immatriculée en juillet 2026, FTMO Invest associé à 100 % à la constitution ; pas de garantie ni identification contractuelle prouvée.
-- Neuf transactions réussies/finalisées sur Solana attribuées à OWNIT, total 6 634,07 USDC, 5 destinataires rapportés ; pas de preuve de réserves ni de droit au paiement. [Preuves](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/02_PAYOUT_EVIDENCE.md).
-
-- S16 : cible +10 % mesurée sur balance clôturée ; daily floor = 97 % balance à 00 UTC, contrôle equity ; total floor = 92 % initial, statique, contrôle equity ; best day ≤ 50 % des jours positifs combinés, gate claiming funded et payout, jamais breach ; aucun délai et refund 100 % premier payout affichés. 10K one-step 47,50 $ (95 $ hors remise), première évaluation -50 %, règles identiques pour chaque taille. [Détails et preuves](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/05_APP_EVALUATION_EVIDENCE.md). Aucun purchase ; pas de validation du contrat.
+- Parent ouvert le 31 décembre 2026. Aucune donnée de performance personnelle mesurée.
+- Identité historique : OWNIT.XYZ s.r.o., IČO 29804892, immatriculée juillet 2026 ; FTMO Invest associé à 100 % à la constitution. Terms publics nomment la contrepartie évaluation ; ni garantie FTMO ni preuve de solvabilité.
+- Neuf transferts attribués à OWNIT, finalisés sur Solana ; 6 634,07 USDC, 5 destinataires rapportés, programme recoupé officiel. [Preuves](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/02_PAYOUT_EVIDENCE.md). Pas de droit au paiement ni réserves prouvés.
+- S16 : objectif 10 %, 3 % daily balance 00 UTC/équité, 8 % initial fixe/équité, best day 50 % sur jours positifs, non breach, gate funded/retrait, refund annoncé ; 10K one-step affiché 47,50 (95 prix de référence). [Preuves UI](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/05_APP_EVALUATION_EVIDENCE.md).
+- S17–S28 lecture officielle : deux phases simulées, breach à égalité avec floor, mark et commissions, no target funded, consistency UTC/reset claim et payout, payout intégral 90 % net et min disponible 20 USD, cap beta net 10K/jour, reset balance/equity, frais maker/taker et leviers documentés, activation 30j/inactivité 90j sous formulations divergentes. Limites notionnelles et timing exact du reset post-payout inconnus. Pas d'API beta selon FAQ. Contrat funded séparé requis mais non trouvé ; refund contradictoire. [Détails](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/06_OFFICIAL_DOCS_AUDIT.md).
+- Canada/Québec non listés parmi exclusions publiques ; droit local exigé, non validation de l'admissibilité. L'AMF n'a pas confirmé la qualification.
 
 ## 14_HYPOTHESIS
-- Détails techniques (égalité, arrondi, fees/funding), application funded du DD et fenêtre/reset best day après payout à confirmer.
-- Prix final checkout, durée/attribution de promotion Seeker et remboursement effectif ; éligibilité, disponibilité des marchés, flux Hyperliquid, commissions, levier, KYC et délais de paiement. Prix 10K uniquement observé.
-- Compte 5K/10K et paramètres de risque du playbook à éprouver ; aucune estimation de probabilité de réussite validée.
+- Remboursement réel de la fee remisée, qualification locale, droit au payout et protections du pacte funded, sécurité, arrondis, funding frontière horaire et recalcul du floor post-payout le même jour UTC non prouvés.
+- Compte 5K/10K, BTC/ETH/SOL et paramètres de risque à éprouver ; prix checkout/limites spécifiques non vérifiés. Aucune probabilité de réussite validée.
 
 ## 15_REMAINING_GAP
-- Contrat officiel actuel et détail des règles funded, payout, modalités techniques d'évaluation restantes. Formules principales d'évaluation confirmées in-app.
-- Admissibilité Québec/Canada, identité/entité et statut réglementaire applicable, conditions de litige.
-- Prix final checkout (10K 47,50 $ affiché), sécurité du programme upgradable, solvabilité et financement des retraits, frais, marges et conditions d'exécution ; neuf preuves de transferts publics déjà recensées.
-- Choix utilisateur du compte, sessions disponibles et données de performance.
-- Journal, backtest et forward test à construire lors des GO dédiés.
+- Pacte funded et Risk Disclosure ; cohérence Terms/Rulebook/FAQ sur remboursements, activation/inactivité/résiliation, conditions modifiables, sanctions et retrait.
+- Admissibilité écrite Québec et qualification indépendante, sécurité et solvabilité ; historique TX insuffisant comme garantie.
+- Checkout final, conditions offre/remboursement, limites notionnelles, détails coûts et reset intraday, règles discrétionnaires.
+- Choix de compte, disponibilité utilisateur, journal, backtest et forward test restent du ressort des GO ultérieurs.
+- [Gaps P0/P1 et questions](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/04_REMAINING_GAPS.md).
 
 ## 16_TODO — continuation du NEXT_GO
-1. Obtenir Terms/FAQ, règles funded et Payouts, Fees/Markets, checkout final et confirmation écrite d'éligibilité Québec, sans achat ni signature. Six captures S16 déjà intégrées.
-2. Utiliser [gaps et questions support](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/04_REMAINING_GAPS.md) ; distinguer preuve officielle, secondaire, conflit et inconnu.
-3. Actualiser les lignes de la matrice V2 encore non confirmées et dater les sources.
-4. Revoir gate et décision ; ne pas ouvrir le playbook si blocage critique.
+1. Obtenir pacte funded et Risk Disclosure, réponse écrite support sur G01–G09, qualification AMF et checkout sans achat ni signature.
+2. Comparer textes datés et preuve ; ne pas effacer les contradictions non résolues.
+3. Actualiser R01–R32, gaps et parent ; tests arithmétiques hors ligne uniquement dans l'audit.
+4. Réévaluer gate ; aucun nouveau GO tant que critères critiques non levés, aucune opération financière.
 
 ## 17_RESUME_POINT
 NEXT_GO = GO_OWNIT_CRYPTO_RULES_AUDIT_01 (continuation)
 
-Point opérationnel : [NEXT child](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md) → rapport → gaps. Les preuves publiques et six captures in-app déjà recensées ; obtenir les pièces contractuelles/funded manquantes, voir gaps.
+Point opérationnel : [NEXT child](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md) → rapport → gaps. Les preuves V1/V2 et la lecture officielle V3 sont intégrées. Reprendre sur les G01–G09 et le [dossier officiel](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/06_OFFICIAL_DOCS_AUDIT.md), en priorité pacte funded, Risk Disclosure, réponses écrites et admissibilité.
 
 Commande de reprise à utiliser dans n'importe quelle nouvelle conversation :
 "Reprendre GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01. Retrouve et lis `docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md` sur GitHub dans `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`, puis `01_cadrage_parent.md` et `00_INITIAL_PROJECT_DOC.md`. Repars de 7_CANONICAL_STATE, puis 1/2/4 et 5/6. Exécute uniquement le NEXT_GO ; distingue ESTABLISHED, HYPOTHESIS et TODO. À la clôture, mets à jour l'état canonique et le point de reprise. Ne modifie pas le plan initial sans décision explicite."
@@ -131,6 +125,7 @@ Bloc de continuité : ID parent + chemins Git + NEXT_GO + invariants. Git est la
 | 2026-12-31 | Import direct GitHub demandé | Lot documentaire sur branche dédiée ; indexation locale/inbox ; aucun PR/merge | GO_OWNIT_CRYPTO_RULES_AUDIT_01 |
 | 2026-12-31 | Ouverture et audit public GO_OWNIT_CRYPTO_RULES_AUDIT_01 | Matrice 32 points, 9 TX, identité, sources, gaps ; NO GO achat / HOLD playbook | GO_OWNIT_CRYPTO_RULES_AUDIT_01 continuation |
 | 2026-12-31 | Réception six captures app OWNIT | V2 : 10 lignes renforcées, formule evaluation et tarif 10K confirmés in-app ; contrat/funded, frais, Québec restent bloquants | GO_OWNIT_CRYPTO_RULES_AUDIT_01 continuation |
+| 2026-12-31 | Lecture détaillée Terms et documentation officielle | V3 : 32 lignes réévaluées, S17–S29, contradictions et pièces manquantes priorisées ; gate toujours bloqué | GO_OWNIT_CRYPTO_RULES_AUDIT_01 continuation |
 
 ## Rattachement et reprise Git
 - GO_STRUCTURAL_ROLE: GO_PARENT ; NEXT_ATTACH_TARGET : qualifier la surface et le MPP existant ou proposer une surface dédiée, sans rattachement inventé.

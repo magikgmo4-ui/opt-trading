@@ -25,10 +25,10 @@ links:
 # ACTIVE
 
 - Parent OPEN (documentation ; horizon multi-session).
-- Child actif unique : GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED après audit public V1 et preuves in-app V2 ; aucune clôture.
+- Child actif unique : GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED après audit public V1, preuves in-app V2 et lecture officielle V3 ; aucune clôture.
 - NEXT_GO : `GO_OWNIT_CRYPTO_RULES_AUDIT_01`.
 - Branche dédiée `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01` ; pas d'activité machine/runtime.
 - Le 10K affiché 47,50 $ est candidat, pas de choix définitif ni achat ; stratégie non validée.
-- Blocage confirmé : accès au contrat, éligibilité Québec, détails funded/payout et frais ; formules d'évaluation établies in-app ; NO GO achat, HOLD playbook.
+- Blocage confirmé : pacte funded/Risk Disclosure, divergences refund/activation, Québec, sécurité et détails résiduels ; règles opérationnelles publiques documentées ; NO GO achat, HOLD playbook.
 - [Rapport child](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md) et [gaps](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/04_REMAINING_GAPS.md).
 - Cross-session : [PARENT_STATE.md](PARENT_STATE.md) est l'état évolutif canonique.
