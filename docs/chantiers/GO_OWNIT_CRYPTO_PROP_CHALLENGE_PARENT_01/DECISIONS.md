@@ -46,4 +46,6 @@ links:
 
 | 2026-12-31 | V7 : examiner les contraintes publiques, séparer Hyperliquid proxy du simulateur OWNIT, 35 fixtures de mesure/qualité ; préparer protocole monitor-only non déployé. DQ0 rights/capacité avant collecte. Aucun gap clôturé ni nouveau GO. | APPLIQUÉ / GATE BLOQUÉ |
 
+| 2026-12-31 | V8 : DQ0 PARTIAL_DOC, MIT logiciel ≠ licence données ; policy réseau false, 86/86 hors ligne ; PF/MT/MPP Trading Lab candidat vérifié, non approuvé, Student CLOSED_FINAL ; G01–G09 ouverts. | APPLIQUÉ DOCUMENTAIRE / GATE BLOQUÉ |
+
 Invariants : ne pas confondre plan, hypothèses et performance prouvée ; aucune opération financière ; aucune clé/seed ; pas de martingale ou achat automatique ; ne pas modifier la fiche initiale.

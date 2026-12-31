@@ -1,0 +1,1630 @@
+{
+  "schema_version": "ownit_market_preflight_fixtures.v0.1",
+  "disclaimer": "Synthetic only, not live values or actual Hyperliquid specification. Request cases are structure tests only; every actual network intent remains HOLD.",
+  "records": [
+    {
+      "id": "S01",
+      "desc": "Valid synthetic BTC book",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "book_snapshot",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "99.9",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "99.8",
+              "sz": "3",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "PASS"
+    },
+    {
+      "id": "S02",
+      "desc": "Valid synthetic ETH trade",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "ETH",
+        "origin": "SYNTHETIC",
+        "event_type": "trade_print",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "tid": "123",
+          "side": "B",
+          "px": "100.1",
+          "sz": "1.25"
+        }
+      },
+      "expected": "PASS"
+    },
+    {
+      "id": "S03",
+      "desc": "Receive-only SOL context",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "SOL",
+        "origin": "SYNTHETIC",
+        "event_type": "market_context",
+        "source_ts_ms": null,
+        "receive_ts_ms": 1100,
+        "source_clock": "receive_only",
+        "payload": {
+          "mark_px": "100.3",
+          "oracle_px": "100.1",
+          "mid_px": null,
+          "open_interest": "500",
+          "funding_rate": "-0.0001"
+        }
+      },
+      "expected": "PASS"
+    },
+    {
+      "id": "S04",
+      "desc": "Observed funding zero legitimate",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "SOL",
+        "origin": "SYNTHETIC",
+        "event_type": "funding_rate_hist",
+        "source_ts_ms": 3600000,
+        "receive_ts_ms": 3601000,
+        "source_clock": "source_event",
+        "payload": {
+          "rate_signed": "0",
+          "premium": null
+        }
+      },
+      "expected": "PASS"
+    },
+    {
+      "id": "S05",
+      "desc": "Valid closed bar",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "ohlcv",
+        "source_ts_ms": 59999,
+        "receive_ts_ms": 60100,
+        "source_clock": "source_event",
+        "payload": {
+          "interval": "1m",
+          "open_ts_ms": 0,
+          "close_ts_ms": 59999,
+          "o": "100",
+          "h": "102",
+          "l": "99",
+          "c": "101",
+          "volume_base": "15.0",
+          "trade_count": 5,
+          "final": true
+        }
+      },
+      "expected": "PASS"
+    },
+    {
+      "id": "S06",
+      "desc": "Unknown units preserved in synthetic metadata",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "ETH",
+        "origin": "SYNTHETIC",
+        "event_type": "instrument_metadata",
+        "source_ts_ms": null,
+        "receive_ts_ms": 1100,
+        "source_clock": "receive_only",
+        "payload": {
+          "sz_decimals": 3,
+          "max_leverage_source": 10,
+          "quote_unit": "UNKNOWN",
+          "collateral_unit": "UNKNOWN",
+          "metadata_version": "fixture-v1"
+        }
+      },
+      "expected": "PASS"
+    },
+    {
+      "id": "S07",
+      "desc": "Valid BBO",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "bbo",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bid": {
+            "px": "99.9",
+            "sz": "2",
+            "n": 1
+          },
+          "ask": {
+            "px": "100.1",
+            "sz": "2",
+            "n": 1
+          }
+        }
+      },
+      "expected": "PASS"
+    },
+    {
+      "id": "S08",
+      "desc": "Asset outside allowlist",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "HYPE",
+        "origin": "SYNTHETIC",
+        "event_type": "book_snapshot",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "99.9",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "99.8",
+              "sz": "3",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S09",
+      "desc": "Spot not perp",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "spot",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "book_snapshot",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "99.9",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "99.8",
+              "sz": "3",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S10",
+      "desc": "Testnet not mainnet",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "testnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "book_snapshot",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "99.9",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "99.8",
+              "sz": "3",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S11",
+      "desc": "Different dex",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "other",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "book_snapshot",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "99.9",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "99.8",
+              "sz": "3",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S12",
+      "desc": "User field not allowed",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "ETH",
+        "origin": "SYNTHETIC",
+        "event_type": "trade_print",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "tid": "123",
+          "side": "B",
+          "px": "100.1",
+          "sz": "1.25",
+          "user": "SYNTHETIC_USER_FOR_TEST"
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S13",
+      "desc": "Hash field not allowed",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "ETH",
+        "origin": "SYNTHETIC",
+        "event_type": "trade_print",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "tid": "123",
+          "side": "B",
+          "px": "100.1",
+          "sz": "1.25",
+          "hash": "SYNTHETIC_HASH"
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S14",
+      "desc": "Price numeric not decimal string",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "ETH",
+        "origin": "SYNTHETIC",
+        "event_type": "trade_print",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "tid": "123",
+          "side": "B",
+          "px": 100,
+          "sz": "1.25"
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S15",
+      "desc": "Decimal exponent rejected",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "ETH",
+        "origin": "SYNTHETIC",
+        "event_type": "trade_print",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "tid": "123",
+          "side": "B",
+          "px": "1e2",
+          "sz": "1.25"
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S16",
+      "desc": "Negative price rejected",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "ETH",
+        "origin": "SYNTHETIC",
+        "event_type": "trade_print",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "tid": "123",
+          "side": "B",
+          "px": "-100",
+          "sz": "1.25"
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S17",
+      "desc": "Missing funding key",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "SOL",
+        "origin": "SYNTHETIC",
+        "event_type": "funding_rate_hist",
+        "source_ts_ms": 3600000,
+        "receive_ts_ms": 3601000,
+        "source_clock": "source_event",
+        "payload": {
+          "premium": null
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S18",
+      "desc": "Missing rate historical",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "SOL",
+        "origin": "SYNTHETIC",
+        "event_type": "funding_rate_hist",
+        "source_ts_ms": 3600000,
+        "receive_ts_ms": 3601000,
+        "source_clock": "source_event",
+        "payload": {
+          "rate_signed": null,
+          "premium": null
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S19",
+      "desc": "Null source clock event",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "book_snapshot",
+        "source_ts_ms": null,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "99.9",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "99.8",
+              "sz": "3",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S20",
+      "desc": "Context receive-only falsely populated timestamp",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "SOL",
+        "origin": "SYNTHETIC",
+        "event_type": "market_context",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "receive_only",
+        "payload": {
+          "mark_px": "100.3",
+          "oracle_px": "100.1",
+          "mid_px": null,
+          "open_interest": "500",
+          "funding_rate": "-0.0001"
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S21",
+      "desc": "Malformed channel switch",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "trade_print",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "99.9",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "99.8",
+              "sz": "3",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S22",
+      "desc": "Empty bids",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "book_snapshot",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S23",
+      "desc": "Unrecognized top-level property",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "ETH",
+        "origin": "SYNTHETIC",
+        "event_type": "trade_print",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "tid": "123",
+          "side": "B",
+          "px": "100.1",
+          "sz": "1.25"
+        },
+        "wallet": "SYNTHETIC_WALLET"
+      },
+      "expected": "SCHEMA_REJECT"
+    },
+    {
+      "id": "S24",
+      "desc": "Crossed book",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "book_snapshot",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "100.3",
+              "sz": "2",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "SEMANTIC_REJECT"
+    },
+    {
+      "id": "S25",
+      "desc": "Unsorted book",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "book_snapshot",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "99.9",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "99.8",
+              "sz": "3",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            },
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "SEMANTIC_REJECT"
+    },
+    {
+      "id": "S26",
+      "desc": "Zero trade quantity",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "ETH",
+        "origin": "SYNTHETIC",
+        "event_type": "trade_print",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "tid": "123",
+          "side": "B",
+          "px": "100.1",
+          "sz": "0"
+        }
+      },
+      "expected": "SEMANTIC_REJECT"
+    },
+    {
+      "id": "S27",
+      "desc": "Zero level quantity",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "book_snapshot",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "99.9",
+              "sz": "0",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "SEMANTIC_REJECT"
+    },
+    {
+      "id": "S28",
+      "desc": "Future timestamp",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "book_snapshot",
+        "source_ts_ms": 1200,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "99.9",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "99.8",
+              "sz": "3",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "SEMANTIC_REJECT"
+    },
+    {
+      "id": "S29",
+      "desc": "Stale book (2001ms)",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "book_snapshot",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 3001,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "99.9",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "99.8",
+              "sz": "3",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "SEMANTIC_REJECT"
+    },
+    {
+      "id": "S30",
+      "desc": "Book threshold (2000ms)",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "book_snapshot",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 3000,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "99.9",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "99.8",
+              "sz": "3",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "PASS"
+    },
+    {
+      "id": "S31",
+      "desc": "OHLC high lower than open",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "ohlcv",
+        "source_ts_ms": 59999,
+        "receive_ts_ms": 60100,
+        "source_clock": "source_event",
+        "payload": {
+          "interval": "1m",
+          "open_ts_ms": 0,
+          "close_ts_ms": 59999,
+          "o": "100",
+          "h": "99",
+          "l": "99",
+          "c": "101",
+          "volume_base": "15.0",
+          "trade_count": 5,
+          "final": true
+        }
+      },
+      "expected": "SEMANTIC_REJECT"
+    },
+    {
+      "id": "S32",
+      "desc": "Wrong candle length",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "ohlcv",
+        "source_ts_ms": 59999,
+        "receive_ts_ms": 60100,
+        "source_clock": "source_event",
+        "payload": {
+          "interval": "1m",
+          "open_ts_ms": 0,
+          "close_ts_ms": 59000,
+          "o": "100",
+          "h": "102",
+          "l": "99",
+          "c": "101",
+          "volume_base": "15.0",
+          "trade_count": 5,
+          "final": true
+        }
+      },
+      "expected": "SEMANTIC_REJECT"
+    },
+    {
+      "id": "S33",
+      "desc": "Open candle withheld",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "ohlcv",
+        "source_ts_ms": 59999,
+        "receive_ts_ms": 60100,
+        "source_clock": "source_event",
+        "payload": {
+          "interval": "1m",
+          "open_ts_ms": 0,
+          "close_ts_ms": 59999,
+          "o": "100",
+          "h": "102",
+          "l": "99",
+          "c": "101",
+          "volume_base": "15.0",
+          "trade_count": 5,
+          "final": false
+        }
+      },
+      "expected": "SEMANTIC_REJECT"
+    },
+    {
+      "id": "S34",
+      "desc": "BBO crossed",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "SYNTHETIC",
+        "event_type": "bbo",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bid": {
+            "px": "100.2",
+            "sz": "1",
+            "n": 1
+          },
+          "ask": {
+            "px": "100.1",
+            "sz": "1",
+            "n": 1
+          }
+        }
+      },
+      "expected": "SEMANTIC_REJECT"
+    },
+    {
+      "id": "S35",
+      "desc": "Context funding not yet observed",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "SOL",
+        "origin": "SYNTHETIC",
+        "event_type": "market_context",
+        "source_ts_ms": null,
+        "receive_ts_ms": 1100,
+        "source_clock": "receive_only",
+        "payload": {
+          "mark_px": "100.3",
+          "oracle_px": "100.1",
+          "mid_px": null,
+          "open_interest": "500",
+          "funding_rate": null
+        }
+      },
+      "expected": "PASS"
+    },
+    {
+      "id": "S36",
+      "desc": "Live-origin refused in offline suite",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "BTC",
+        "origin": "PUBLIC_MARKET",
+        "event_type": "book_snapshot",
+        "source_ts_ms": 1000,
+        "receive_ts_ms": 1100,
+        "source_clock": "source_event",
+        "payload": {
+          "bids": [
+            {
+              "px": "99.9",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "99.8",
+              "sz": "3",
+              "n": 1
+            }
+          ],
+          "asks": [
+            {
+              "px": "100.1",
+              "sz": "2",
+              "n": 1
+            },
+            {
+              "px": "100.2",
+              "sz": "3",
+              "n": 1
+            }
+          ]
+        }
+      },
+      "expected": "MODE_REJECT"
+    },
+    {
+      "id": "S37",
+      "desc": "Nonpositive mark",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "SOL",
+        "origin": "SYNTHETIC",
+        "event_type": "market_context",
+        "source_ts_ms": null,
+        "receive_ts_ms": 1100,
+        "source_clock": "receive_only",
+        "payload": {
+          "mark_px": "0",
+          "oracle_px": "100.1",
+          "mid_px": null,
+          "open_interest": "500",
+          "funding_rate": "-0.0001"
+        }
+      },
+      "expected": "SEMANTIC_REJECT"
+    },
+    {
+      "id": "S38",
+      "desc": "Funding source timestamp +1ms after UTC hour; preserve raw timestamp",
+      "record": {
+        "schema_version": "ownit_market_observation.v0.1",
+        "source": "hyperliquid",
+        "network": "mainnet",
+        "dex": "default",
+        "instrument_type": "perp",
+        "coin": "SOL",
+        "origin": "SYNTHETIC",
+        "event_type": "funding_rate_hist",
+        "source_ts_ms": 3600001,
+        "receive_ts_ms": 3601000,
+        "source_clock": "source_event",
+        "payload": {
+          "rate_signed": "0",
+          "premium": null
+        }
+      },
+      "expected": "PASS"
+    }
+  ],
+  "requests": [
+    {
+      "id": "P01",
+      "desc": "meta scope",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "meta"
+      },
+      "expected": "SHAPE_ONLY_OK",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P02",
+      "desc": "BTC L2 book",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "l2Book",
+        "coin": "BTC"
+      },
+      "expected": "SHAPE_ONLY_OK",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P03",
+      "desc": "Wrong host",
+      "protocol": "HTTP",
+      "url": "https://example.invalid/info",
+      "method": "POST",
+      "body": {
+        "type": "meta"
+      },
+      "expected": "DENY_SHAPE",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P04",
+      "desc": "Wrong endpoint",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/exchange",
+      "method": "POST",
+      "body": {
+        "type": "meta"
+      },
+      "expected": "DENY_SHAPE",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P05",
+      "desc": "User-specific type",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "userFills",
+        "user": "SYNTHETIC"
+      },
+      "expected": "DENY_SHAPE",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P06",
+      "desc": "Metadata extra dex",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "meta",
+        "dex": "other"
+      },
+      "expected": "DENY_SHAPE",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P07",
+      "desc": "Coin not approved",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "l2Book",
+        "coin": "HYPE"
+      },
+      "expected": "DENY_SHAPE",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P08",
+      "desc": "Unsupported key",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "l2Book",
+        "coin": "BTC",
+        "signature": "SYNTHETIC"
+      },
+      "expected": "DENY_SHAPE",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P09",
+      "desc": "Funding: reserve documented cap of 500 items (45 weight)",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 0,
+        "endTime": 86400000
+      },
+      "expected": "SHAPE_ONLY_OK",
+      "max_items": 500,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P10",
+      "desc": "Funding missing upper bound",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 0,
+        "endTime": 86400000
+      },
+      "expected": "DENY_BUDGET",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P11",
+      "desc": "Candle: full cap reserve 104 > 103 available",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "SOL",
+          "interval": "1m",
+          "startTime": 0,
+          "endTime": 3599999
+        }
+      },
+      "expected": "DENY_BUDGET",
+      "max_items": 5000,
+      "remaining": 103,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P12",
+      "desc": "Candle: full cap reserve 104 exactly available",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "SOL",
+          "interval": "1m",
+          "startTime": 0,
+          "endTime": 3599999
+        }
+      },
+      "expected": "SHAPE_ONLY_OK",
+      "max_items": 5000,
+      "remaining": 104,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P13",
+      "desc": "IP shared quota not verified",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "meta"
+      },
+      "expected": "DENY_BUDGET",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": false
+    },
+    {
+      "id": "P14",
+      "desc": "WS public market channel",
+      "protocol": "WS",
+      "url": "wss://api.hyperliquid.xyz/ws",
+      "method": null,
+      "body": {
+        "method": "subscribe",
+        "subscription": {
+          "type": "trades",
+          "coin": "BTC"
+        }
+      },
+      "expected": "SHAPE_ONLY_OK",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P15",
+      "desc": "WS user channel",
+      "protocol": "WS",
+      "url": "wss://api.hyperliquid.xyz/ws",
+      "method": null,
+      "body": {
+        "method": "subscribe",
+        "subscription": {
+          "type": "userFills",
+          "user": "SYNTHETIC"
+        }
+      },
+      "expected": "DENY_SHAPE",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P16",
+      "desc": "WS prohibited post",
+      "protocol": "WS",
+      "url": "wss://api.hyperliquid.xyz/ws",
+      "method": null,
+      "body": {
+        "method": "post",
+        "subscription": {
+          "type": "trades",
+          "coin": "BTC"
+        }
+      },
+      "expected": "DENY_SHAPE",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P17",
+      "desc": "WS ping",
+      "protocol": "WS",
+      "url": "wss://api.hyperliquid.xyz/ws",
+      "method": null,
+      "body": {
+        "method": "ping"
+      },
+      "expected": "SHAPE_ONLY_OK",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P18",
+      "desc": "WS unsupported host/testnet",
+      "protocol": "WS",
+      "url": "wss://api.hyperliquid-testnet.xyz/ws",
+      "method": null,
+      "body": {
+        "method": "subscribe",
+        "subscription": {
+          "type": "bbo",
+          "coin": "BTC"
+        }
+      },
+      "expected": "DENY_SHAPE",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P19",
+      "desc": "Invalid time window",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 900,
+        "endTime": 100
+      },
+      "expected": "DENY_SHAPE",
+      "max_items": 1,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P20",
+      "desc": "Funding caller-supplied bound below documented max",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "fundingHistory",
+        "coin": "ETH",
+        "startTime": 0,
+        "endTime": 86400000
+      },
+      "expected": "DENY_BUDGET",
+      "max_items": 1,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P21",
+      "desc": "Candle caller-supplied bound below documented max",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "body": {
+        "type": "candleSnapshot",
+        "req": {
+          "coin": "SOL",
+          "interval": "1m",
+          "startTime": 0,
+          "endTime": 3599999
+        }
+      },
+      "expected": "DENY_BUDGET",
+      "max_items": 59,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P22",
+      "desc": "HTTP GET rejected",
+      "protocol": "HTTP",
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "GET",
+      "body": {
+        "type": "meta"
+      },
+      "expected": "DENY_SHAPE",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P23",
+      "desc": "WS unsubscribe public",
+      "protocol": "WS",
+      "url": "wss://api.hyperliquid.xyz/ws",
+      "method": null,
+      "body": {
+        "method": "unsubscribe",
+        "subscription": {
+          "type": "bbo",
+          "coin": "ETH"
+        }
+      },
+      "expected": "SHAPE_ONLY_OK",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": true
+    },
+    {
+      "id": "P24",
+      "desc": "IP budget not verified WS",
+      "protocol": "WS",
+      "url": "wss://api.hyperliquid.xyz/ws",
+      "method": null,
+      "body": {
+        "method": "subscribe",
+        "subscription": {
+          "type": "bbo",
+          "coin": "ETH"
+        }
+      },
+      "expected": "DENY_BUDGET",
+      "max_items": null,
+      "remaining": 120,
+      "ip_budget_confirmed": false
+    }
+  ]
+}

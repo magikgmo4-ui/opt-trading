@@ -22,7 +22,7 @@ links:
   - docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md
 ---
 
-# 15_REMAINING_GAP / 16_TODO — V7
+# 15_REMAINING_GAP / 16_TODO — V8
 
 ## Pièces acquises, portée limitée
 S16 : six captures UI. S17–S28 : Terms publics 07-09-2026, Rulebook, payout, FAQ, Fees, Markets, Funding, admissibilité et exécution ; [lecture détaillée](06_OFFICIAL_DOCS_AUDIT.md). 32 lignes réévaluées, aucune prétention de clôture contractuelle. S27 recoupe le programme de neuf TX. S29 contexte réglementaire ; pas de qualification OWNIT. Aucun achat ni wallet. V4 : recontrôle ciblé S30–S34 ; demande support envoyée après autorisation explicite, AMF préparée non soumise. [Suivi D01–D04](07_DUE_DILIGENCE_FOLLOWUP.md). V5 : accusé de réception obtenu, réponse de fond en attente ; D02 marqué NON COMPLET / REPORTÉ par l'utilisateur. [33 cas arithmétiques et six ambiguïtés](08_RULES_ARITHMETIC_TESTS.md) ; aucun gap contractuel fermé. V6 : [Sizing/stress V6](09_RISK_SIZING_STRESS_TESTS.md) ; 36/36 sizing et 27/27 contrôles synthétiques, 18 tailles Base au-delà du budget sous stress au même lot. G06/G07 restent ouverts (lots/limites/coûts/marge et conditions discrétionnaires) ; aucun gap clôturé. D01 recontrôlé : seulement accusé réception, D02 inchangé. V7 : [Qualification exécution/coûts V7](10_EXECUTION_COST_QUALIFICATION.md) (18 points examinés) et [Protocole collecte V7](11_MARKET_DATA_COLLECTION_PROTOCOL.md) (35/35 fixtures). S35–S44 enregistrés. Minimum/pas/cap/maintenance OWNIT non chiffrés ; funding/FX/arrondi et discrétion ouverts ; données Hyperliquid ne sont pas données du simulateur. DQ0 qualification droits d'usage externe, périmètre et capacité avant collecte ; aucune mesure ni collecte lancée.
@@ -42,6 +42,10 @@ S16 : six captures UI. S17–S28 : Terms publics 07-09-2026, Rulebook, payout, F
 | G09 | P0 | Audit programme Solana, gouvernance et autorité d'upgrade, garde et flux trésorerie, preuve de solvabilité et conditions du paiement. | Preuves indépendantes ou risque résiduel explicitement non démontré soumis à décision ; aucune seed/clé/signature. |
 
 Aucune réponse de fond n'est validée à ce checkpoint. D02/G02 reste un P0 non complet ; l'utilisateur a demandé de poursuivre les points indépendants, sans lever le gate. P0 bloque gate formel ; P1 nécessaire avant décision achat et simulation qualifiée selon portée. Aucune obligation de répondre par prise de risque ; absence de réponse = NON VÉRIFIÉ. Ne pas publier de données personnelles, d'UID, wallet, clé, seed ou KYC. Voir [registre](03_SOURCE_REGISTER.md).
+
+## Addendum V8 — DQ0 séparé des neuf gaps contractuels
+
+V8 : droits Hyperliquid partiellement documentés (DQ0 OPEN_PARTIAL_DOC, accès géographique et droits de conservation/redistribution non qualifiés) ; préflight documentaire, 86/86 contrôles synthétiques (38 observations, 24 formes/budget, 24 HOLD réseau). Rattachement PF/MT/MPP_PERF_ENGINE_TRADING_LAB candidat vérifié, non approuvé ; Student/Ollama CLOSED_FINAL, aucune allocation, connexion, collecte, déploiement ou achat. D01 accusé uniquement, D02 non complète/reportée ; G01–G09 ouverts. [Droits](12_HYPERLIQUID_DATA_RIGHTS_DQ0.md) ; [préflight](13_COLLECTOR_PREFLIGHT_STUDENT_LAB.md). DQ0 ne ferme aucun Gxx, pas de mesure OWNIT. V9 : demander l'autorisation spécifique de soumettre la question droits à Hyperliquid (préparée, non envoyée), obtenir conditions datées et arbitrage rattachement/Student CLOSED_FINAL, sans réactiver Student ; garder collecte, réseau et stockage réels HOLD, poursuivre D01–D04 indépendamment. Aucun nouveau GO, déploiement, achat ou backtest.
 
 ## Gate actualisé
 | Contrôle | Statut |

@@ -29,10 +29,10 @@ archive_after_apply: false
 
 # GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01 — entrée atomique
 
-- OPEN — chantier parent documentaire ; child GO_OWNIT_CRYPTO_RULES_AUDIT_01 OPEN/BLOCKED, audit V7 (32 règles réévaluées V3, accusé réception support, AMF non complète/reportée, 33 calculs V5, 36 sizing et 27 contrôles V6, 18 points et 35 fixtures V7, protocole collecte non déployé ; pacte funded/contradictions/Québec en attente).
+- OPEN — chantier parent documentaire ; child GO_OWNIT_CRYPTO_RULES_AUDIT_01 OPEN/BLOCKED, audit V8, 86/86 offline, DQ0 partiel/HOLD et Student CLOSED_FINAL (32 règles réévaluées V3, accusé réception support, AMF non complète/reportée, 33 calculs V5, 36 sizing et 27 contrôles V6, 18 points et 35 fixtures V7, protocole collecte non déployé ; pacte funded/contradictions/Québec en attente).
 - Branche : `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01` ; base : `sot/mainline`.
 - Cible : audit et préparation d'une méthode de challenge OWNIT, tests avant toute décision financière.
 - NEXT_GO : `GO_OWNIT_CRYPTO_RULES_AUDIT_01` (continuation ; NO GO achat, HOLD playbook).
-- NEXT_ATTACH_TARGET : qualifier le rattachement au Trading Lab/Perf Engine ou à une surface dédiée.
+- NEXT_ATTACH_TARGET : candidat PF/MT/MPP_PERF_ENGINE_TRADING_LAB vérifié, non approuvé ; Student CLOSED_FINAL, aucune allocation.
 - Reprise : [PARENT_STATE.md](../../chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md).
 - Agrégation globale : pending ; pas de modification implicite, pas de flux produit global actif.

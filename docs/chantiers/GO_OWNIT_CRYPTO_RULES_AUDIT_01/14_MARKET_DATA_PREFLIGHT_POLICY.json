@@ -1,0 +1,122 @@
+{
+  "schema_version": "ownit_collector_preflight.v0.1",
+  "state": "DOCUMENT_ONLY_HOLD",
+  "network_enabled": false,
+  "permissions": {
+    "collect_live": false,
+    "write_market_data": false,
+    "deploy": false,
+    "send_orders": false,
+    "pay": false,
+    "submit_support_ticket": false
+  },
+  "gates": {
+    "data_rights": "OPEN_PARTIAL_DOC",
+    "source_geography": "UNVERIFIED",
+    "student_allocation": "HOLD_CLOSED_FINAL",
+    "repo_attachment": "CANDIDATE_VERIFIED_NOT_APPROVED",
+    "operator_approval": "ABSENT",
+    "capacity_check": "NOT_RUN",
+    "contract_gate": "BLOCKED"
+  },
+  "source": {
+    "name": "hyperliquid",
+    "network": "mainnet",
+    "dex": "default",
+    "type": "perp",
+    "symbols": [
+      "BTC",
+      "ETH",
+      "SOL"
+    ],
+    "http": {
+      "url": "https://api.hyperliquid.xyz/info",
+      "method": "POST",
+      "redirects": false,
+      "types": [
+        "meta",
+        "metaAndAssetCtxs",
+        "l2Book",
+        "candleSnapshot",
+        "fundingHistory"
+      ]
+    },
+    "ws": {
+      "url": "wss://api.hyperliquid.xyz/ws",
+      "messages": [
+        "subscribe",
+        "unsubscribe",
+        "ping"
+      ],
+      "channels": [
+        "l2Book",
+        "trades",
+        "bbo",
+        "activeAssetCtx"
+      ],
+      "max_connections": 1,
+      "max_subscriptions": 12,
+      "heartbeat_seconds": 30,
+      "max_new_connections_per_minute": 3
+    },
+    "forbidden": [
+      "/exchange",
+      "private/user endpoints",
+      "account/wallet keys and addresses",
+      "hidden endpoints",
+      "OWNIT automation",
+      "testnet as mainnet substitute",
+      "VPN/proxy restriction bypass",
+      "S3 requester pays",
+      "automatic failover to other venues"
+    ]
+  },
+  "budget": {
+    "rest_weight_per_minute": 120,
+    "public_rest_weight_per_minute_reference": 1200,
+    "rest_weight_algo": "WINDOW_60S_RESERVE_DOCUMENTED_MAX_RESPONSE_ITEMS_ROUND_UP",
+    "rest_max_inflight": 1,
+    "meta_weight": 20,
+    "metaAndAssetCtxs_weight": 20,
+    "l2Book_weight": 2,
+    "fundingHistory_base_weight": 20,
+    "fundingHistory_additional_items_per_weight": 20,
+    "candleSnapshot_base_weight": 20,
+    "candleSnapshot_additional_items_per_weight": 60,
+    "require_confirmed_IP_budget": true,
+    "unknown_response_count": "DENY_IF_DOCUMENTED_UPPER_BOUND_NOT_RESERVED",
+    "on_http_429": "PAUSE_BACKOFF_RESPECT_RETRY_AFTER_NO_FANOUT",
+    "fundingHistory_max_response_items": 500,
+    "candleSnapshot_max_response_items": 5000
+  },
+  "local": {
+    "mode": "offline_fixture_only",
+    "candidate_host": "student",
+    "candidate_product": "PF_PERF_ENGINE_TRADING_LAB",
+    "candidate_mpp": "MPP_PERF_ENGINE_TRADING_LAB",
+    "candidate_master_target": "MT_PERF_ENGINE_TRADING_LAB",
+    "machine_actual_state": "UNKNOWN_LIVE_REPO_CLOSED_FINAL",
+    "path_policy": "PROPOSED_ONLY_LOCAL_PRIVATE_NON_REPO_NON_SHARED_NON_PROD",
+    "allocation_approved": false,
+    "raw_payload_persistence": false,
+    "allowed_persistence_now": "SYNTHETIC_FIXTURES_IN_GO_DOCS_ONLY",
+    "data_format_candidate": "decimal strings JSONL.gz with daily manifest; parquet later if licensed",
+    "candidate_sample_seconds": 2,
+    "candidate_pilot_hours": 24,
+    "candidate_observation_days": 7,
+    "candidate_disk_cap_bytes": 2000000000,
+    "candidate_min_free_bytes": 5000000000,
+    "retention_days_detail_candidate": 7,
+    "retention_days_aggregate_candidate": 30
+  },
+  "error_policy": {
+    "unknown_fields": "REJECT_NORMALIZED_SCHEMA_OR_PROJECT_ALLOWLIST_BEFORE_PERSISTENCE",
+    "missing_or_invalid": "REJECT_OR_MARK_MISSING_NEVER_IMPUTE",
+    "book_stale_ms_candidate": 2000,
+    "context_receive_stale_ms_candidate": 10000,
+    "clock_offset_ms_candidate": 250,
+    "network_request_intent": "HOLD_ALWAYS_V8",
+    "fail_closed": true,
+    "funding_timestamp": "PRESERVE_RAW_MS_NO_EXACT_HOUR_ASSUMPTION"
+  }
+}

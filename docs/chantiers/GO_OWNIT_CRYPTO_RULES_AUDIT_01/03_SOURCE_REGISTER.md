@@ -73,6 +73,13 @@ Consultées le 31 décembre 2026. Les liens et synthèses sont datés ; Terms pu
 | S43 | [Robust price indices](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/robust-price-indices) | Primaire externe, mark/oracle distincts du carnet et dernier trade | Pas de mesure d'écart ni rapprochement du flux OWNIT |
 | S44 | [Hyperliquid Terms](https://app.hyperliquid.xyz/terms) | Page consultée, aucun texte lisible | DQ0 : droits usage/stockage/redistribution restent NON QUALIFIÉS, pas de collecte |
 
+| S45 | [Hyperliquid API servers](https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/api-servers) ; [catalogue docs](https://hyperliquid.gitbook.io/hyperliquid-docs) | Primaire, interfaces REST/WS publiques documentées | Pas une licence données ni autorisation régionale |
+| S46 | [SDK officiel licence MIT](https://github.com/hyperliquid-dex/hyperliquid-python-sdk/blob/master/LICENSE.md) | Licence du code SDK | Aucun droit général établi sur flux de données |
+| S47 | [Support officiel](https://hyperliquid.gitbook.io/hyperliquid-docs/support) ; [formulaire](https://hyperliquid.zendesk.com/hc/en-us/requests/new) | Canal de clarification | Brouillon V8 non envoyé, permission spécifique nécessaire |
+| S48 | [Foundation non-validating node](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/nodes/foundation-non-validating-node) | Conditions particulières accès node | Ne pas extrapoler à API directe ni contourner restrictions |
+
+Recontrôle V8 : S39 documente l'enregistrement API pour autres historiques ; S44 toujours illisible, S36 plafond 500/range et timestamp funding non exactement heure, S37 champs trades utilisateur/hash exclus avant persistance, S38 quotas. V8 aucune connexion marché et DQ0 toujours ouvert. [Droits](12_HYPERLIQUID_DATA_RIGHTS_DQ0.md).
+
 Recontrôle V7 du 31-12-2026 : S17/S19/S21–S23/S26 et S35–S44 ; les liens OWNIT directs initialement non accessibles ont été rouverts via références V6. Les sources externes documentent des interfaces, pas leur exercice ni une licence générale sur les données. Pas de closure de G06/G07.
 
 Les sources secondaires ne sont pas garanties indépendantes économiquement. Le registre ne stocke aucun identifiant privé, coordonnées de résident, wallet personnel ou secret.

@@ -1,0 +1,546 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OWNIT external-market normalized observation — candidate v0.1 (not deployed)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "source",
+    "network",
+    "dex",
+    "instrument_type",
+    "coin",
+    "origin",
+    "event_type",
+    "source_ts_ms",
+    "receive_ts_ms",
+    "source_clock",
+    "payload"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "ownit_market_observation.v0.1"
+    },
+    "source": {
+      "const": "hyperliquid"
+    },
+    "network": {
+      "const": "mainnet"
+    },
+    "dex": {
+      "const": "default"
+    },
+    "instrument_type": {
+      "const": "perp"
+    },
+    "coin": {
+      "enum": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ]
+    },
+    "origin": {
+      "enum": [
+        "SYNTHETIC",
+        "PUBLIC_MARKET"
+      ]
+    },
+    "event_type": {
+      "enum": [
+        "instrument_metadata",
+        "book_snapshot",
+        "bbo",
+        "trade_print",
+        "market_context",
+        "funding_rate_hist",
+        "ohlcv"
+      ]
+    },
+    "source_ts_ms": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "receive_ts_ms": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "source_clock": {
+      "enum": [
+        "source_event",
+        "receive_only"
+      ]
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "unsigned_decimal": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$",
+      "maxLength": 48
+    },
+    "signed_decimal": {
+      "type": "string",
+      "pattern": "^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$",
+      "maxLength": 48
+    },
+    "level": {
+      "type": "object",
+      "required": [
+        "px",
+        "sz",
+        "n"
+      ],
+      "properties": {
+        "px": {
+          "$ref": "#/$defs/unsigned_decimal"
+        },
+        "sz": {
+          "$ref": "#/$defs/unsigned_decimal"
+        },
+        "n": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "additionalProperties": false
+    },
+    "instrument_metadata": {
+      "type": "object",
+      "required": [
+        "sz_decimals",
+        "max_leverage_source",
+        "quote_unit",
+        "collateral_unit",
+        "metadata_version"
+      ],
+      "properties": {
+        "sz_decimals": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 18
+        },
+        "max_leverage_source": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "quote_unit": {
+          "enum": [
+            "USD",
+            "USDC",
+            "USDT",
+            "UNKNOWN"
+          ]
+        },
+        "collateral_unit": {
+          "enum": [
+            "USD",
+            "USDC",
+            "USDT",
+            "UNKNOWN"
+          ]
+        },
+        "metadata_version": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9._-]{1,64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "book_snapshot": {
+      "type": "object",
+      "required": [
+        "bids",
+        "asks"
+      ],
+      "properties": {
+        "bids": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/level"
+          }
+        },
+        "asks": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/level"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "bbo": {
+      "type": "object",
+      "required": [
+        "bid",
+        "ask"
+      ],
+      "properties": {
+        "bid": {
+          "$ref": "#/$defs/level"
+        },
+        "ask": {
+          "$ref": "#/$defs/level"
+        }
+      },
+      "additionalProperties": false
+    },
+    "trade_print": {
+      "type": "object",
+      "required": [
+        "tid",
+        "side",
+        "px",
+        "sz"
+      ],
+      "properties": {
+        "tid": {
+          "type": "string",
+          "pattern": "^[0-9]{1,20}$"
+        },
+        "side": {
+          "enum": [
+            "B",
+            "A"
+          ]
+        },
+        "px": {
+          "$ref": "#/$defs/unsigned_decimal"
+        },
+        "sz": {
+          "$ref": "#/$defs/unsigned_decimal"
+        }
+      },
+      "additionalProperties": false
+    },
+    "market_context": {
+      "type": "object",
+      "required": [
+        "mark_px",
+        "oracle_px",
+        "mid_px",
+        "open_interest",
+        "funding_rate"
+      ],
+      "properties": {
+        "mark_px": {
+          "$ref": "#/$defs/unsigned_decimal"
+        },
+        "oracle_px": {
+          "$ref": "#/$defs/unsigned_decimal"
+        },
+        "mid_px": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/unsigned_decimal"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "open_interest": {
+          "$ref": "#/$defs/unsigned_decimal"
+        },
+        "funding_rate": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/signed_decimal"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "funding_rate_hist": {
+      "type": "object",
+      "required": [
+        "rate_signed",
+        "premium"
+      ],
+      "properties": {
+        "rate_signed": {
+          "$ref": "#/$defs/signed_decimal"
+        },
+        "premium": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/signed_decimal"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "ohlcv": {
+      "type": "object",
+      "required": [
+        "interval",
+        "open_ts_ms",
+        "close_ts_ms",
+        "o",
+        "h",
+        "l",
+        "c",
+        "volume_base",
+        "trade_count",
+        "final"
+      ],
+      "properties": {
+        "interval": {
+          "enum": [
+            "1m",
+            "5m",
+            "15m",
+            "1h",
+            "4h"
+          ]
+        },
+        "open_ts_ms": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "close_ts_ms": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "o": {
+          "$ref": "#/$defs/unsigned_decimal"
+        },
+        "h": {
+          "$ref": "#/$defs/unsigned_decimal"
+        },
+        "l": {
+          "$ref": "#/$defs/unsigned_decimal"
+        },
+        "c": {
+          "$ref": "#/$defs/unsigned_decimal"
+        },
+        "volume_base": {
+          "$ref": "#/$defs/unsigned_decimal"
+        },
+        "trade_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "final": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "instrument_metadata"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/instrument_metadata"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "book_snapshot"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/book_snapshot"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "bbo"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/bbo"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "trade_print"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/trade_print"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "market_context"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/market_context"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "funding_rate_hist"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/funding_rate_hist"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "ohlcv"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/ohlcv"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "source_clock": {
+            "const": "receive_only"
+          }
+        },
+        "required": [
+          "source_clock"
+        ]
+      },
+      "then": {
+        "properties": {
+          "source_ts_ms": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "source_ts_ms": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "enum": [
+              "book_snapshot",
+              "bbo",
+              "trade_print",
+              "funding_rate_hist",
+              "ohlcv"
+            ]
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "source_clock": {
+            "const": "source_event"
+          }
+        }
+      }
+    }
+  ]
+}
