@@ -25,9 +25,10 @@ links:
 # ACTIVE
 
 - Parent OPEN (documentation ; horizon multi-session).
-- Aucun child actif ou livré.
+- Child actif unique : GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED après audit public V1 ; aucune clôture.
 - NEXT_GO : `GO_OWNIT_CRYPTO_RULES_AUDIT_01`.
 - Branche dédiée `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01` ; pas d'activité machine/runtime.
 - Le compte n'est ni choisi ni acheté ; stratégie non validée.
-- Blocage potentiel audit : accès aux conditions contractuelles officielles à obtenir.
+- Blocage confirmé : accès au contrat, éligibilité Québec et règles critiques ; NO GO achat, HOLD playbook.
+- [Rapport child](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md) et [gaps](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/04_REMAINING_GAPS.md).
 - Cross-session : [PARENT_STATE.md](PARENT_STATE.md) est l'état évolutif canonique.
