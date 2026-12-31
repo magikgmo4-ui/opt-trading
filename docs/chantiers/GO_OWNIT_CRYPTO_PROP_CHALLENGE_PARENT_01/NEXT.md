@@ -33,3 +33,6 @@ links:
 - rattachement : child ouvert sur branche héritée, [NEXT.md child](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md) ; NO GO achat, HOLD playbook.
 - reprendre : [PARENT_STATE.md](PARENT_STATE.md) → [01_cadrage_parent.md](01_cadrage_parent.md) → [00_INITIAL_PROJECT_DOC.md](00_INITIAL_PROJECT_DOC.md) → NEXT child → rapport et gaps.
 - aucun achat, ordre, code runtime ou changement de taille sans décision explicite.
+
+## Priorité de reprise V11 — 31-12-2026
+H01_EMAIL SENT_VERIFIED : autorisation acquise, envoi vérifié à 19:47 UTC, aucune réponse correspondante retrouvée. Ne pas renvoyer ; attendre et qualifier la réponse. Cette instruction prévaut sur les demandes historiques d'autorisation/envoi. Formulaire wallet toujours bloqué ; DQ0 HOLD et G01–G09 maintenus.
