@@ -24,7 +24,9 @@ links:
 
 # Sources et portée de preuve
 
-> **État V22 prioritaire :** D04 partiellement établi, S60–S69 : programme/autorité/rotation et statut non vérifié, registre primaire et actes ; audit indépendant, garde et solvabilité non démontrés, G09 P0 OPEN, 18 non levés. DQ0 HOLD, D02 reportée, D03 en attente ; pas de relance/runtime. [V22](45_V22_D04_INDEPENDENT_SECURITY_AUDIT.md), [état JSON](46_V22_D04_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V22 D04 preuves spécifiques partielles enregistrées, G09 P0 maintenu, D03 capture expurgée préconfirmation recommandée, D02 reste reportée ; aucun V23 automatique.
+> **État V23 prioritaire :** D03 partiel, S70 quatre captures opérateur : 5K nouveau prix affiché 24,50/49 $, 10K/règles corroborés ; G01/G03/G04/G08 ouverts, 18 non levés. D04 V22 partiel G09 P0, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V23](47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](48_V23_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V23 D03 preuves UI partielles enregistrées, attendre checkout préconfirmation expurgé et conditions, D04 partiel, D02 reportée ; aucun V24 automatique.
+
+> **État V22 historique :** D04 partiellement établi, S60–S69 : programme/autorité/rotation et statut non vérifié, registre primaire et actes ; audit indépendant, garde et solvabilité non démontrés, G09 P0 OPEN, 18 non levés. DQ0 HOLD, D02 reportée, D03 en attente ; pas de relance/runtime. [V22](45_V22_D04_INDEPENDENT_SECURITY_AUDIT.md), [état JSON](46_V22_D04_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V22 D04 preuves spécifiques partielles enregistrées, G09 P0 maintenu, D03 capture expurgée préconfirmation recommandée, D02 reste reportée ; aucun V23 automatique.
 
 > **État V21 historique :** 9/9 gates OWNIT revus, 0 levé, 18 non levés ; S55 CNB contexte étranger, prix final et audit/solvabilité non qualifiés. DQ0 HOLD ; D01/H01 dernier contrôle post-V20, pas de nouvel accès boîte. D02 reportée, D03 capture préconfirmation recommandée, D04 preuves insuffisantes. [V21](43_V21_INDEPENDENT_OWNIT_GATE_REVIEW.md), [registre JSON](44_V21_INDEPENDENT_GATE_REVIEW.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V21 revue documentaire livrée, D03 capture expurgée préconfirmation recommandée (fournie par l'opérateur), D02 reste reportée ; aucun V22 automatique.
 
@@ -144,3 +146,8 @@ S11/S31 reconsultées : OWNIT/FTMO non identifiés dans les deux listes ; pas de
 | S69 | [Solscan — documentation vérification et Security.txt](https://info.solscan.io/program-verification-and-security-txt-on-solscan/) | Définit indicateurs de correspondance du hash code/bytecode et déclaration de contact sécurité. | Source méthodologique seulement ; S57/S58 toujours applicables. |
 
 S07 reconsultée : mêmes neuf paiements historiques. S60/S65 ne sont pas deux audits indépendants. Voir [V22](45_V22_D04_INDEPENDENT_SECURITY_AUDIT.md), [état JSON](46_V22_D04_EVIDENCE_STATE.json).
+
+## Actualisation V23 D03 (31-12-2026 Montréal)
+| ID | Source | Qualification | Limite |
+|---|---|---|---|
+| S70 | [Quatre captures opérateur E07–E10](47_V23_D03_PRE_PURCHASE_AUDIT.md) ; [registre app](05_APP_EVALUATION_EVIDENCE.md) | UI : 5K nouvel affichage 24,50 $/49 $, 10K 47,50 $/95 $, remise première évaluation 50 %, règles 10/3/8, durée pour passer illimitée, best day 50 %, remboursement annoncé 100 % premier payout | Ne prouve pas prix final, devise, taxes, frais, expiration, contrat funded, Risk Disclosure, rétractation, activation/inactivité ; date/version de production inconnues. Originaux hors Git. |

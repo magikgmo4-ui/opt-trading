@@ -64,3 +64,15 @@ B0 = balance initiale ; Bd = balance observée à minuit UTC ; B = balance (trad
 
 ## 15_REMAINING_GAP
 S16 résout les formules d'évaluation (base, reset, type de drawdown et equity, cible sur balance) et confirme le mécanisme best day. Ne couvre pas le contrat, le détail des règles funded et des retraits, l'éligibilité, les frais de trading, ni le checkout final. Compte 10K observé et candidat de simulation, pas acheté ni sélection définitive. Maintenir NO GO achat et HOLD playbook jusqu'au gate.
+
+## S70 — complément V23 D03
+Date de réception : 2026-12-31 (Montréal) ; production/version inconnues. Original hors Git. Quatre captures :
+
+| Réf. | Écran | Constat | Limite |
+|---|---|---|---|
+| E07 | Choose evaluation size | EVAL / ONE STEP, 5 000 $, prix de référence 49 $, prix affiché 24,50 $, remise première évaluation 50 %, fee unique indiquée remboursable ; règles identiques toutes tailles. | Sélection, pas checkout ; devise non explicitée, pas taxes/frais, expiration ni preuve d'achat. |
+| E08 | Evaluation rules | 10 % profit target, 3 % max daily loss, 8 % max loss (equity sous le départ), durée illimitée pour passer, best day 50 %, refund 100 % au premier payout. | Résumé évaluation, aucun texte funded/Risk Disclosure, aucune clause de rétractation ou reset détaillée. |
+| E09 | Choose evaluation size | EVAL / ONE STEP, 10 000 $, prix de référence 95 $, prix affiché 47,50 $, remise première évaluation 50 %, fee unique indiquée remboursable ; règles identiques toutes tailles. | Confirme l'affichage déjà vu E01 ; pas prix final, devise/frais/taxes/expiration non visibles. |
+| E10 | Evaluation rules | Même résumé visible qu'E08 : 10/3/8, unlimited, best day 50 %, refund 100 % au premier payout. | Corroboration visuelle, pas quatrième jeu de règles distinct, pas d'égalité binaire présumée. |
+
+5K candidat d'affichage, non choisi ; 10K reconfirmé. Les valeurs de départ calculées par S16 (pas un nouveau recalcul contractuel) : cible 5500/11000, floor daily initial 4850/9700, floor global 4600/9200. Formules précédentes inchangées. Voir [V23](47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](48_V23_D03_EVIDENCE_STATE.json). Aucun checkout ni achat, 18 gates non levés.

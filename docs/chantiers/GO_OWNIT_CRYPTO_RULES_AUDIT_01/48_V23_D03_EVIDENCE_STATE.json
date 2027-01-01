@@ -1,0 +1,705 @@
+{
+  "schema_version": "ownit_d03_prepurchase_review.v23",
+  "date": "2026-12-31",
+  "base_commit": "a298022b56a60324bfabdb8d81a4eefbcb5c3e54",
+  "go_id": "GO_OWNIT_CRYPTO_RULES_AUDIT_01",
+  "scope": "DOCUMENTATION_ONLY",
+  "gate_status": "OPEN_BLOCKED",
+  "operator_mandate": "Quatre captures opérateur consécutives à la recommandation V23 D03 ; preuves UI uniquement ; maintien 18 gates et restrictions.",
+  "governance_baseline": "42_V20_DECISION_STATE.json",
+  "operator_decision": "SCOPE_AND_STEWARDSHIP_PAPER_APPROVED",
+  "contract": {
+    "class": "market_cost_evidence.v0",
+    "view_version": "0.1",
+    "input_envelope_version": "0.3",
+    "formal": false
+  },
+  "structure": {
+    "current_role": "GO_PARENT",
+    "parent_autonomous": true,
+    "parent_id": "GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01",
+    "parent_pf_id": null,
+    "parent_master_target_id": null,
+    "parent_master_project_plan_id": null,
+    "child_role": "GO_CHILD_ATTACHED_TO_PARENT",
+    "child_go_id": "GO_OWNIT_CRYPTO_RULES_AUDIT_01",
+    "child_parent_id": "GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01",
+    "branch": "go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01",
+    "primary_functional": {
+      "pf": "PF_PERF_ENGINE_TRADING_LAB",
+      "mt": "MT_PERF_ENGINE_TRADING_LAB",
+      "mpp": "MPP_PERF_ENGINE_TRADING_LAB",
+      "parent": "GO_OPT_TRADING_PERF_ENGINE_TRADING_LAB_PARENT_OPEN_01",
+      "scope": "evidence-only",
+      "status": "OPERATOR_PAPER_APPROVED_NOT_ATTACHED",
+      "structural_attachment": false
+    },
+    "secondary_steward": {
+      "pf": "PF_DATA_CENTER",
+      "mt": "MT_DATA_CENTER_NORMALIZED_REGISTRY",
+      "mpp": "MPP_DATA_CENTER_NORMALIZED_REGISTRY",
+      "parent": "GO_OPT_TRADING_DATA_CENTER_PARENT_OPEN_01",
+      "role": "contract steward and neutral producer/consumer view",
+      "structural_attachment": false,
+      "status": "OPERATOR_PAPER_APPROVED_NOT_ATTACHED",
+      "operational_steward_activation": false
+    },
+    "attachment": "HOLD",
+    "full_parent_scope_fit": false,
+    "global_index_discrepancy": "OPEN_DEDICATED_BATCH_ONLY",
+    "global_index_modified": false
+  },
+  "permissions": {
+    "market_network": false,
+    "real_storage": false,
+    "export": false,
+    "runtime": false,
+    "attach": false,
+    "mpp_or_registry_write": false,
+    "financial_action": false,
+    "support_resend": false,
+    "contract_adoption": false,
+    "global_index_write": false,
+    "implementation": false,
+    "playbook": false,
+    "real_data_consume": false,
+    "structural_attachment": false,
+    "operational_steward_activation": false,
+    "new_go": false,
+    "merge": false,
+    "pr": false,
+    "backtest": false,
+    "deploy": false,
+    "allocation": false,
+    "wallet": false
+  },
+  "policy_decisions": {
+    "REVIEW": true,
+    "ATTACH": false,
+    "IMPLEMENT": false,
+    "COLLECT": false,
+    "CONSUME": false,
+    "EXPORT": false,
+    "FINANCIAL": false
+  },
+  "host": "UNASSIGNED",
+  "capacity": "NOT_RUN",
+  "student": "CLOSED_FINAL",
+  "gates": {
+    "last_review": "V23_G01_G03_G04_G08",
+    "total": 18,
+    "cleared": 0,
+    "register": "31_V17_GATE_REGISTER.json",
+    "status_by_id": {
+      "G01": "OPEN",
+      "G02": "OPEN",
+      "G03": "OPEN",
+      "G04": "OPEN",
+      "G05": "OPEN",
+      "G06": "OPEN",
+      "G07": "OPEN",
+      "G08": "OPEN",
+      "G09": "OPEN",
+      "DQ0-R01": "OPEN",
+      "DQ0-R02": "UNVERIFIED",
+      "DQ0-R03": "DOC_SUPPORTED_ONLY",
+      "DQ0-R04": "RIGHTS_UNVERIFIED",
+      "DQ0-R05": "RIGHTS_UNVERIFIED",
+      "DQ0-R06": "RIGHTS_UNVERIFIED",
+      "DQ0-R07": "RIGHTS_UNVERIFIED",
+      "DQ0-R08": "OPEN",
+      "DQ0-R09": "DOC_SUPPORTED_CAPACITY_NOT_RUN"
+    },
+    "dq0": "HOLD",
+    "no_go_purchase": true,
+    "hold_playbook": true,
+    "dq0_last_review": "V17",
+    "ownit_reviewed": 4,
+    "dq0_reviewed": 0,
+    "criteria_register": "31_V17_GATE_REGISTER.json",
+    "details": [
+      {
+        "id": "G01",
+        "priority": "P0",
+        "subject": "Pacte funded et Risk Disclosure",
+        "status": "OPEN",
+        "evidence": "S17/S30 historiques ; accès primaire OWNIT non rétabli V17 ; D01 accusé seul",
+        "required": "Texte daté des deux documents applicables au checkout, clauses droit/refus de récompense, recours, durée, résiliation, juridiction et cohérence avec Terms/Rulebook.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "DOCUMENTARY_PUBLIC_CONTEXT",
+          "finding": "Pas de nouvel accès aux Terms/Rulebook/accord funded/Risk Disclosure. Historique S17/S30 préservé.",
+          "next_action": "Capturer documents versionnés disponibles avant confirmation D03 ; sinon réponse D01. Ne pas accepter d'accord."
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "USER_PROVIDED_UI_EVIDENCE",
+          "finding": "Aucun pacte funded ni Risk Disclosure visible ; résumé des règles évaluation uniquement.",
+          "next_action": "Obtenir textes datés applicables préconfirmation ; aucun achat pour révéler contrat."
+        }
+      },
+      {
+        "id": "G02",
+        "priority": "P0",
+        "subject": "Québec/Canada, AML/KYC, recours",
+        "status": "OPEN",
+        "evidence": "S29/S31/S54 historiques de contexte ; D01 accusé ; D02 reportée",
+        "required": "Confirmation écrite officielle de l'éligibilité aux quatre étapes et clarification indépendante applicable au modèle simulé. Aucune conclusion juridique déduite d'une liste.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "DOCUMENTARY_PUBLIC_CONTEXT",
+          "finding": "S11/S31 relues : OWNIT/FTMO non identifiés dans ces deux listes. S55 note 3 et S56 apportent un contexte étranger indépendant sur qualification du modèle ; aucune conclusion Québec.",
+          "next_action": "D01 confirmation écrite des quatre étapes ; D02 avis indépendant adapté au modèle (réouverture seulement sur décision explicite, aucune soumission)."
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      },
+      {
+        "id": "G03",
+        "priority": "P0",
+        "subject": "Refund et rétractation",
+        "status": "OPEN",
+        "evidence": "S16/S18–S22 historiques contradictoires ; D01 accusé",
+        "required": "Clause datée réconciliant refund premier payout (base réellement payée, remise et éligibilité) et rétractation, conditions ordre/fill, procédure et montant.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "DOCUMENTARY_PUBLIC_CONTEXT",
+          "finding": "Pas de nouvelle clause opposable ; annonces promotionnelles non suffisantes pour trancher remboursement de fee remisée et droit de rétractation.",
+          "next_action": "D03 conditions du prix/remise, clause refund et procédure si affichées ; D01 résoudre les contradictions."
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "USER_PROVIDED_UI_EVIDENCE",
+          "finding": "Fee unique décrite remboursable, refund 100 % au premier payout réaffirmé sur E08/E10 ; aucune clause ne précise si la base est la fee remisée, droits de rétractation, exclusions, procédure ou premier payout admissible. Contradictions S17–S22 historiques non résolues.",
+          "next_action": "Obtenir clauses datées reconciliant refund, remise, éligibilité, ordre/fill et rétractation ; ne pas compter refund dans le budget."
+        }
+      },
+      {
+        "id": "G04",
+        "priority": "P0",
+        "subject": "Activation, inactivité, résiliation, modifications",
+        "status": "OPEN",
+        "evidence": "S17/S18/S19 historiques divergents ; D01 accusé",
+        "required": "Règles versionnées et exemples conciliant 30/90 jours, 8 % et autres formulations, événement qualifiant, réactivation, pouvoirs discrétionnaires et modifications.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "DOCUMENTARY_PUBLIC_CONTEXT",
+          "finding": "30/90 jours et 8 % / autres formulations historiquement relevés ; évènements/portée différents possibles, non établis. Pas de texte actuel accessible.",
+          "next_action": "Comparer dates/version/événement qualifiant des règles accessibles ; D01 pour ambiguïtés et pouvoirs de modification."
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "USER_PROVIDED_UI_EVIDENCE",
+          "finding": "Évaluation sans date limite pour passer, max loss 8 % reconfirmées ; ne traitent ni activation initiale 30j, ni inactivité 90j, suspension/résiliation/réactivation, modifications ou 8–10 % historique.",
+          "next_action": "Obtenir règles datées et distinguer délai de réussite, activation et inactivité ; pas de durée illimitée contractuelle déduite."
+        }
+      },
+      {
+        "id": "G05",
+        "priority": "P0",
+        "subject": "Payout et recalcul intraday",
+        "status": "OPEN",
+        "evidence": "S18–S20 et 9 TX historiques, sans droit garanti ; D01 accusé",
+        "required": "Contrat et exemples de payout net, seuil, plafonds, fuseau, surplus, arrondi, retrait intégral et recalcul du floor le jour même.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "DOCUMENTARY_PUBLIC_CONTEXT",
+          "finding": "Neuf TX historiques, 6 634,07 USDC au total, ne démontrent ni droit de retrait ni règles exactes. Aucun nouveau contrôle TX.",
+          "next_action": "Accord funded versionné, exemples exacts payout net, seuil/plafond, arrondi et floor intraday via D01 ou pièces autorisées."
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      },
+      {
+        "id": "G06",
+        "priority": "P0",
+        "subject": "Pratiques interdites, limites et sanctions",
+        "status": "OPEN",
+        "evidence": "S25/S17 historiques ; V6 synthétique uniquement ; D01 accusé",
+        "required": "Seuils/exemples opposables du risque corrélé, notionnel, levier, conduite, sanctions et procédure de revue d'erreur/breach/refus.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "DOCUMENTARY_PUBLIC_CONTEXT",
+          "finding": "Pas de seuil opposable nouveau ; simulations V6 ne prouvent pas sanctions ni limite de risque corrélé.",
+          "next_action": "Règles et exemples datés, procédure de contestation et sanctions ; aucune transaction test."
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      },
+      {
+        "id": "G07",
+        "priority": "P1",
+        "subject": "Coûts, fills, données et précision OWNIT",
+        "status": "OPEN",
+        "evidence": "V7 X01–X18 et S21/S23/S26 historiques ; HL proxy indépendant seulement",
+        "required": "Pages/écrans datés, tailles minimum/step/max, maintenance, règles fill et coût/funding/FX/arrondi, règles de données puis rapprochement OWNIT/externe autorisé.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "DOCUMENTARY_PUBLIC_CONTEXT",
+          "finding": "Minimum/step/cap/maintenance et coût/fill OWNIT non revalidés ; Hyperliquid reste proxy indépendant et DQ0 HOLD.",
+          "next_action": "Pages instrument datées si accessibles sans marché, connexion ou achat ; D01 sur précision et coûts. Pas de rapprochement avec données réelles tant que non autorisé."
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      },
+      {
+        "id": "G08",
+        "priority": "P1",
+        "subject": "Checkout et prix final",
+        "status": "OPEN",
+        "evidence": "S16 historique : tarif affiché candidat ; pas reçu/contrat signé",
+        "required": "Récapitulatif expurgé sans achat ni signature, devise, frais, taxes, éligibilité et expiration de l'offre, conditions applicables.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "DOCUMENTARY_PUBLIC_CONTEXT",
+          "finding": "Site/app/docs directs non accessibles au recontrôle public ; tarif historique S16 10K 47,50 $ non revalidé. Aucun checkout, compte ni acceptation tentés.",
+          "next_action": "D03 capture expurgée éligibilité/durée, devise, prix net, taxes/frais, conditions de l'offre et liens contractuels avant confirmation ; arrêt si login/wallet/signature/paiement requis."
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "USER_PROVIDED_UI_EVIDENCE",
+          "finding": "Nouveau prix 5K affiché 24,50 $ contre 49 $, 10K affiché 47,50 $ contre 95 $ reconfirmé, remise 50 % première évaluation sur les deux ; capture avant Continue seulement. Devise, taxes, conversion/frais, conditions promotionnelles/expiration, total effectivement payable inconnus.",
+          "next_action": "Attendre récapitulatif expurgé préconfirmation et liens vers clauses datées, uniquement si accessible sans compte/login, wallet, acceptation, signature ou paiement."
+        }
+      },
+      {
+        "id": "G09",
+        "priority": "P0",
+        "subject": "Sécurité et solvabilité",
+        "status": "OPEN",
+        "evidence": "9 TX historiques et programme recoupé ; aucun audit indépendant nouveau",
+        "required": "Audit indépendant, gouvernance/upgrade/garde/flux et preuves de capacité de paiement, ou risque résiduel soumis explicitement à décision ; pas de preuve inférée des TX.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "DOCUMENTARY_PUBLIC_CONTEXT",
+          "finding": "S33 copie registre de décembre 2026, identité et capital légal 10 000 CZK cohérents ; pas d'extrait primaire actuel lisible, ni garantie FTMO. S57–S58 définissent les critères techniques ; explorer/build spécifique non lisible au recontrôle ; audit et capacité de paiement non établis.",
+          "next_action": "D04 : obtenir Program ID/ProgramData et slot, upgrade authority et gouvernance/multisig (ou absence), correspondance build/commit, audit indépendant version exacte et corrections ; preuve réserves ET engagements, financement payouts et garde, ou arbitrage explicite risque résiduel selon V17."
+        },
+        "review_v22": {
+          "scope": "DOCUMENTARY_SPECIFIC_PUBLIC_EVIDENCE",
+          "finding": "S60–S69 nouveaux faits programme, autorité, historique, build non vérifié, registre primaire, actes ; audit, garde et solvabilité non établis",
+          "next_action": "Audit/version/build, contrôle et garde autorité, divulgation sécurité, réserves et engagements, garantie éventuelle. Aucun arbitrage de risque résiduel ni levée."
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      },
+      {
+        "id": "DQ0-R01",
+        "priority": "DQ0",
+        "subject": "Texte actuel et autorité de licence",
+        "status": "OPEN",
+        "evidence": "S44 V17 page sans texte lisible ; H01 accusé seul",
+        "required": "Texte applicable daté/versionné, entité compétente et articulation Terms/licence de l'API publique.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      },
+      {
+        "id": "DQ0-R02",
+        "priority": "DQ0",
+        "subject": "Territoire Québec/Canada et lieu/IP réel d'accès",
+        "status": "UNVERIFIED",
+        "evidence": "H01 accusé seul ; host UNASSIGNED",
+        "required": "Clarification documentée de l'accès depuis le territoire de l'utilisateur et du futur hôte, sans contournement.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      },
+      {
+        "id": "DQ0-R03",
+        "priority": "DQ0",
+        "subject": "Lecture seule historique et recherche",
+        "status": "DOC_SUPPORTED_ONLY",
+        "evidence": "S39 reconsultée V17 : possibilité technique d'enregistrer des historiques via API ; aucune licence explicite portée privée",
+        "required": "Conditions et confirmation applicables à la lecture seule, enregistrement et contexte recherche ; l'accès technique ne signifie pas permission de conservation.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      },
+      {
+        "id": "DQ0-R04",
+        "priority": "DQ0",
+        "subject": "Projection et normalisation",
+        "status": "RIGHTS_UNVERIFIED",
+        "evidence": "S39 technique ; H01 accusé ; V16 synthétique",
+        "required": "Droit et contraintes de projection book/bbo/trades/ohlcv/context/funding sans données privées, exactitude et attribution.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      },
+      {
+        "id": "DQ0-R05",
+        "priority": "DQ0",
+        "subject": "Conservation, compression, sauvegarde et purge",
+        "status": "RIGHTS_UNVERIFIED",
+        "evidence": "S39 accès historique ne définit pas la durée de stockage ni les droits ; 7j/30j seulement hypothèses",
+        "required": "Conditions explicites de conservation privée, rétention et purge des copies pour le périmètre voulu.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      },
+      {
+        "id": "DQ0-R06",
+        "priority": "DQ0",
+        "subject": "Dérivés statistiques et usage privé/pro",
+        "status": "RIGHTS_UNVERIFIED",
+        "evidence": "H01 accusé ; V16 moyenne synthétique illustrative",
+        "required": "Conditions explicites d'analyse, d'indicateurs, agrégats, attribution et usages professionnel/privé.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      },
+      {
+        "id": "DQ0-R07",
+        "priority": "DQ0",
+        "subject": "Transfert entre hôtes et consommation Trading Lab",
+        "status": "RIGHTS_UNVERIFIED",
+        "evidence": "H01 accusé ; contrat candidat ; export_allowed=false",
+        "required": "Permission explicite de partage interne, destinataires, transfert, stockage et consommation ; aucun droit inféré du registry.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      },
+      {
+        "id": "DQ0-R08",
+        "priority": "DQ0",
+        "subject": "Publication, redistribution, termes évolutifs",
+        "status": "OPEN",
+        "evidence": "S44 illisible ; H01 accusé ; interdiction projet maintenue",
+        "required": "Clauses attribution, redistribution/revente, publication/GitHub, modification des termes, révocation et arrêt de source.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      },
+      {
+        "id": "DQ0-R09",
+        "priority": "DQ0",
+        "subject": "Quotas, capacité et horloge",
+        "status": "DOC_SUPPORTED_CAPACITY_NOT_RUN",
+        "evidence": "S38 reconsultée V17 : REST 1200 poids/min/IP, maximal 10 connexions WS ; pas de test marché",
+        "required": "Quota partagé et limites applicables requalifiés, capacité/horloge/egress réellement prouvés uniquement sur host attribué et autorisé.",
+        "cleared": false,
+        "review_v21": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v22": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        },
+        "review_v23": {
+          "scope": "NOT_REVIEWED_STATUS_CARRIED_FORWARD"
+        }
+      }
+    ],
+    "other_ownit_last_review": "V21_G02_G05_G06_G07;V22_G09"
+  },
+  "support_last_review": "CHECK_POST_V20_SUPPORT_01",
+  "support_rechecked": false,
+  "support": {
+    "H01_EMAIL": "ACK_VERIFIED",
+    "D01": "ACK_VERIFIED",
+    "H01_ZENDESK_FORM": "BLOCKED_REQUIRED_WALLET_NOT_SUBMITTED",
+    "D02": "REPORTÉ_NON_COMPLET",
+    "D03": "PARTIAL_APP_EVIDENCE_NO_CHECKOUT",
+    "D04": "PARTIAL_SUBSTANTIVE_EVIDENCE_NO_CLOSURE"
+  },
+  "followup": {
+    "D02": "REPORTÉ_NON_COMPLET_NOT_SUBMITTED",
+    "D03": "PARTIAL_APP_EVIDENCE_NO_CHECKOUT",
+    "D04": "PARTIAL_SUBSTANTIVE_EVIDENCE_NO_CLOSURE"
+  },
+  "sources": [
+    {
+      "id": "S70",
+      "source": "operator supplied four visible captures E07–E10; original images retained outside repository",
+      "received_date": "2026-12-31",
+      "capture_date": null,
+      "app_version": null
+    }
+  ],
+  "resume": {
+    "status": "WAIT_SUBSTANTIVE_EVIDENCE",
+    "same_child": true,
+    "open_new_go": false,
+    "triggers": [
+      "SUBSTANTIVE_H01_OR_D01_RESPONSE",
+      "AUTHORIZED_INDEPENDENT_PRIMARY_EVIDENCE",
+      "OPERATOR_PROVIDED_D03_REDACTED_CAPTURE"
+    ],
+    "separate_decision_required": [
+      "D02_AMF_SUBMISSION",
+      "FORMAL_CONTRACT_ADOPTION_AND_PRODUCT_OWNER_SIGNOFF",
+      "ANY_STRUCTURAL_CHANGE",
+      "ANY_IMPLEMENTATION_OR_RUNTIME",
+      "GLOBAL_INDEX_RECONCILIATION"
+    ],
+    "non_triggers": [
+      "ACK_ONLY",
+      "TIME_ELAPSED",
+      "REPEAT_WITHOUT_NEW_EVIDENCE",
+      "SCOPE_PAPER_APPROVAL_ALREADY_RECORDED"
+    ],
+    "automatic_v24": false
+  },
+  "file_scope_incremental": [
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/ACTIVE.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/BRANCH_STATE.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/DECISIONS.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/INDEX_PATCH.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/NEXT.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/03_SOURCE_REGISTER.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/04_REMAINING_GAPS.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/05_APP_EVALUATION_EVIDENCE.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/07_DUE_DILIGENCE_FOLLOWUP.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/47_V23_D03_PRE_PURCHASE_AUDIT.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/48_V23_D03_EVIDENCE_STATE.json",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/FILE_SCOPE.txt",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md",
+    "docs/index/inbox/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.md",
+    "docs/index/inbox/GO_OWNIT_CRYPTO_RULES_AUDIT_01.md"
+  ],
+  "cumulative_file_scope_count": 63,
+  "prior_review": "46_V22_D04_EVIDENCE_STATE.json",
+  "evidence": {
+    "program_id": "ownitRR2j8bSNAXdgsMFSzjCe2g1V5ECDHg6ZmkYY2E",
+    "program_data": "3WATT4h4z6fR5csTrcCJPjhtkEEdXJKWbheQ4xj8nhS3",
+    "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+    "executable": true,
+    "upgradeable": true,
+    "upgrade_authority": "HA8Kj67hpUpv12YWewKfUZSEcqr1CN1TnCHMQQAzaNDe",
+    "authority_owner": "System Program",
+    "authority_on_curve": true,
+    "authority_custody": "UNVERIFIED",
+    "data_bytes": 207688,
+    "allocated_program_data_bytes": 207733,
+    "last_deployed_slot": 460032579,
+    "upgrade": {
+      "signature": "4SQhacjozJbMrPnYvW5a3A9cyLuPJKuxa7nLDcxWc1f7pugUofhpBTZ2YoTvmgwM4ZRy6HGsLuEuBnRySNjei2hV",
+      "status": "SUCCESS_FINALIZED",
+      "slot": 460032579,
+      "utc": "2026-10-22T12:18:34Z",
+      "authority": "4m4DtTWCQVxQ1KwTG3hQrcsaUoPk7UxUJStbdVTTrQyF"
+    },
+    "authority_rotation": {
+      "signature": "GFT6ZVPaDjudpQHN7RukYmzszBgJodTdvx2tcQxRKJRhV4gze6CP2oaqjAp2BjVqY4wVq7PxKfnRbjv7xmaWMe6",
+      "status": "SUCCESS_FINALIZED",
+      "slot": 460044666,
+      "utc": "2026-10-22T13:01:23Z",
+      "previous": "4m4DtTWCQVxQ1KwTG3hQrcsaUoPk7UxUJStbdVTTrQyF",
+      "current": "HA8Kj67hpUpv12YWewKfUZSEcqr1CN1TnCHMQQAzaNDe",
+      "instruction": "SetAuthorityChecked"
+    },
+    "solscan": {
+      "verified": false,
+      "security_txt": false,
+      "security_tab": "No data"
+    },
+    "ottersec": {
+      "is_verified": false,
+      "message": "On chain program not verified",
+      "on_chain_hash": "",
+      "executable_hash": "",
+      "repo_url": "",
+      "commit": "",
+      "last_verified_at": null,
+      "is_frozen": false,
+      "is_closed": false
+    },
+    "company": {
+      "name": "OWNIT.XYZ s.r.o.",
+      "ico": "29804892",
+      "court_file": "C 452716/MSPH",
+      "registry_subject_id": "1327028",
+      "registered": "2026-07-20",
+      "owner": "FTMO Invest s.r.o.",
+      "owner_ico": "10778896",
+      "ownership_percent": 100,
+      "registered_capital_czk": 10000,
+      "paid_percent": 100,
+      "representation": "Two managing directors jointly",
+      "register_valid_as_displayed": "2026-12-31 03:55",
+      "extract_as_displayed": "2027-01-01 03:45",
+      "listed_documents": 1,
+      "listed_document": "C 452716/SL1/MSPH",
+      "listed_document_type": "Constitutive document notarial deed NZ 924/2026",
+      "financial_statements_listed": false,
+      "solvency": "NOT_ESTABLISHED",
+      "guarantee": "NOT_ESTABLISHED"
+    },
+    "payouts": {
+      "historical_count": 9,
+      "historical_net_usdc": 6634.07,
+      "new_payout_entries_observed": 0
+    }
+  },
+  "d03_evidence": {
+    "capture_count": 4,
+    "distinct_informative_views": 3,
+    "observations": [
+      {
+        "id": "E07",
+        "file": "4980.png",
+        "screen": "Choose evaluation size",
+        "facts": "EVAL / ONE STEP, 5 000 $, prix de référence 49 $, prix affiché 24,50 $, remise première évaluation 50 %, fee unique indiquée remboursable ; règles identiques toutes tailles.",
+        "limit": "Sélection, pas checkout ; devise non explicitée, pas taxes/frais, expiration ni preuve d'achat."
+      },
+      {
+        "id": "E08",
+        "file": "4981.png",
+        "screen": "Evaluation rules",
+        "facts": "10 % profit target, 3 % max daily loss, 8 % max loss (equity sous le départ), durée illimitée pour passer, best day 50 %, refund 100 % au premier payout.",
+        "limit": "Résumé évaluation, aucun texte funded/Risk Disclosure, aucune clause de rétractation ou reset détaillée."
+      },
+      {
+        "id": "E09",
+        "file": "4982.png",
+        "screen": "Choose evaluation size",
+        "facts": "EVAL / ONE STEP, 10 000 $, prix de référence 95 $, prix affiché 47,50 $, remise première évaluation 50 %, fee unique indiquée remboursable ; règles identiques toutes tailles.",
+        "limit": "Confirme l'affichage déjà vu E01 ; pas prix final, devise/frais/taxes/expiration non visibles."
+      },
+      {
+        "id": "E10",
+        "file": "4983.png",
+        "screen": "Evaluation rules",
+        "facts": "Même résumé visible qu'E08 : 10/3/8, unlimited, best day 50 %, refund 100 % au premier payout.",
+        "limit": "Corroboration visuelle, pas quatrième jeu de règles distinct, pas d'égalité binaire présumée."
+      }
+    ],
+    "account_offers": [
+      {
+        "account_displayed": 5000,
+        "fee_reference_displayed": 49,
+        "fee_promotional_displayed": 24.5,
+        "first_evaluation_discount_percent": 50
+      },
+      {
+        "account_displayed": 10000,
+        "fee_reference_displayed": 95,
+        "fee_promotional_displayed": 47.5,
+        "first_evaluation_discount_percent": 50
+      }
+    ],
+    "currency_symbol": "$",
+    "payment_currency_verified": false,
+    "checkout_total_verified": false,
+    "taxes_verified": false,
+    "fees_verified": false,
+    "promotion_expiry_verified": false,
+    "eligibility_verified": false,
+    "refund_displayed_percent": 100,
+    "refund_trigger_displayed": "first payout",
+    "refund_contract_verified": false,
+    "contract_funded_present": false,
+    "risk_disclosure_present": false,
+    "evaluation_rules_ui": {
+      "profit_target_pct": 10,
+      "max_daily_loss_pct": 3,
+      "max_loss_pct": 8,
+      "trading_days": "UNLIMITED_TO_PASS",
+      "best_day_pct": 50
+    },
+    "synthetic_start_calculations": [
+      {
+        "account": 5000,
+        "target_balance": 5500,
+        "daily_loss": 150,
+        "daily_floor": 4850,
+        "max_loss": 400,
+        "global_floor": 4600
+      },
+      {
+        "account": 10000,
+        "target_balance": 11000,
+        "daily_loss": 300,
+        "daily_floor": 9700,
+        "max_loss": 800,
+        "global_floor": 9200
+      }
+    ],
+    "selected_account": null,
+    "operator_purchase_confirmed": null,
+    "images_in_git": false
+  }
+}
