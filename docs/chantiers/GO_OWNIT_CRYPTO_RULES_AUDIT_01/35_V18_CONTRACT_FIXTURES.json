@@ -1,0 +1,557 @@
+{
+  "description": "All V18 cases use only V16 synthetic fixture mutations. Independent cutoff supplied from test harness; separate receipt is an in-memory trust assumption, not a signature. rehash test receipt only isolates semantic checks; not production authenticity.",
+  "cases": [
+    {
+      "case_id": "baseline",
+      "input_case": "valid_btc",
+      "expected": "PASS",
+      "mutations": [],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "two_assets",
+      "input_case": "valid_two_assets",
+      "expected": "PASS",
+      "mutations": [],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "empty_observations_preserve_null",
+      "input_case": "valid_empty_observation",
+      "expected": "PASS",
+      "mutations": [],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "explicit_asof_boundary",
+      "input_case": "valid_asof_boundary",
+      "expected": "PASS",
+      "mutations": [],
+      "fixture_cutoff_ms": 1100
+    },
+    {
+      "case_id": "valid_sol",
+      "input_case": "valid_sol",
+      "expected": "PASS",
+      "mutations": [],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "producer_reject_corrupted",
+      "input_case": "digest_corrupt_bytes",
+      "expected": "UPSTREAM_DIGEST",
+      "mutations": [],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "producer_reject_pair_mismatch",
+      "input_case": "manifest_aggregate_hash_conflict",
+      "expected": "UPSTREAM_PAIR",
+      "mutations": [],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "producer_requires_independent_cutoff",
+      "input_case": "valid_btc",
+      "expected": "PRODUCER_CUTOFF",
+      "mutations": [
+        [
+          "cutoff",
+          null
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "producer_reject_cutoff_mismatch",
+      "input_case": "valid_btc",
+      "expected": "PRODUCER_CUTOFF",
+      "mutations": [
+        [
+          "cutoff",
+          1199
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "producer_rejects_false_cutoff_from_batch",
+      "input_case": "batch_future_observation",
+      "expected": "UPSTREAM_ASOF",
+      "mutations": [],
+      "fixture_cutoff_ms": 1099
+    },
+    {
+      "case_id": "producer_hidden_future_availability",
+      "input_case": "future_availability_hidden_by_summary",
+      "expected": "UPSTREAM_ASOF",
+      "mutations": [],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "producer_duplicate_window",
+      "input_case": "same_window_different_id",
+      "expected": "UPSTREAM_DUP_WINDOW",
+      "mutations": [],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "producer_legacy_0_2",
+      "input_case": "legacy_v15_version",
+      "expected": "UPSTREAM_SCHEMA",
+      "mutations": [],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_no_receipt",
+      "input_case": "valid_btc",
+      "expected": "RECEIPT_REQUIRED",
+      "mutations": [
+        [
+          "receipt_replace",
+          null
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_no_independent_cutoff",
+      "input_case": "valid_btc",
+      "expected": "CONSUMER_CUTOFF",
+      "mutations": [
+        [
+          "consumer_cutoff",
+          null
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_different_cutoff",
+      "input_case": "valid_btc",
+      "expected": "CONSUMER_CUTOFF",
+      "mutations": [
+        [
+          "consumer_cutoff",
+          1199
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_wrong_class",
+      "input_case": "valid_btc",
+      "expected": "VIEW_SCHEMA",
+      "mutations": [
+        [
+          "view",
+          "input_class",
+          "market_metrics.v1"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_wrong_version",
+      "input_case": "valid_btc",
+      "expected": "VIEW_SCHEMA",
+      "mutations": [
+        [
+          "view",
+          "view_schema_version",
+          "0.2"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_rights_not_hold",
+      "input_case": "valid_btc",
+      "expected": "VIEW_SCHEMA",
+      "mutations": [
+        [
+          "view",
+          "rights",
+          "ALLOW"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_export_allowed",
+      "input_case": "valid_btc",
+      "expected": "VIEW_SCHEMA",
+      "mutations": [
+        [
+          "view",
+          "export_allowed",
+          true
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_real_flag",
+      "input_case": "valid_btc",
+      "expected": "VIEW_SCHEMA",
+      "mutations": [
+        [
+          "view",
+          "synthetic",
+          false
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_unknown_price",
+      "input_case": "valid_btc",
+      "expected": "VIEW_SCHEMA",
+      "mutations": [
+        [
+          "record",
+          0,
+          "price",
+          1
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_raw_leak",
+      "input_case": "valid_btc",
+      "expected": "VIEW_SCHEMA",
+      "mutations": [
+        [
+          "view",
+          "dataset_utf8",
+          "fixture only"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_injected_metrics",
+      "input_case": "valid_btc",
+      "expected": "VIEW_SCHEMA",
+      "mutations": [
+        [
+          "view",
+          "metrics",
+          {
+            "price": 1
+          }
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_source_mislabelled",
+      "input_case": "valid_btc",
+      "expected": "VIEW_SCHEMA",
+      "mutations": [
+        [
+          "record",
+          0,
+          "source",
+          "ownit"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_invalid_receipt",
+      "input_case": "valid_btc",
+      "expected": "RECEIPT_SCHEMA",
+      "mutations": [
+        [
+          "receipt",
+          "producer_check",
+          "FAIL"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_receipt_digest_mismatch",
+      "input_case": "valid_btc",
+      "expected": "RECEIPT_MISMATCH",
+      "mutations": [
+        [
+          "receipt",
+          "view_sha256",
+          "0000000000000000000000000000000000000000000000000000000000000000"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_record_digest_modified",
+      "input_case": "valid_btc",
+      "expected": "RECEIPT_MISMATCH",
+      "mutations": [
+        [
+          "record",
+          0,
+          "dataset_sha256",
+          "0000000000000000000000000000000000000000000000000000000000000000"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_batch_digest_modified",
+      "input_case": "valid_btc",
+      "expected": "RECEIPT_MISMATCH",
+      "mutations": [
+        [
+          "view",
+          "batch_sha256",
+          "0000000000000000000000000000000000000000000000000000000000000000"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_spread_modified",
+      "input_case": "valid_btc",
+      "expected": "RECEIPT_MISMATCH",
+      "mutations": [
+        [
+          "record",
+          0,
+          "spread_bps",
+          "9.0000"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_false_asof",
+      "input_case": "valid_btc",
+      "expected": "CONSUMER_CUTOFF",
+      "mutations": [
+        [
+          "view",
+          "asof_ms",
+          1201
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "consumer_receipt_count",
+      "input_case": "valid_btc",
+      "expected": "RECEIPT_MISMATCH",
+      "mutations": [
+        [
+          "receipt",
+          "record_count",
+          2
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "semantic_count_if_receipt_matches",
+      "input_case": "valid_btc",
+      "expected": "VIEW_COUNT",
+      "mutations": [
+        [
+          "record",
+          0,
+          "valid",
+          1
+        ],
+        [
+          "recompute_test_receipt"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "semantic_missing_if_receipt_matches",
+      "input_case": "valid_btc",
+      "expected": "VIEW_COUNT",
+      "mutations": [
+        [
+          "record",
+          0,
+          "missing",
+          2
+        ],
+        [
+          "recompute_test_receipt"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "semantic_future_if_receipt_matches",
+      "input_case": "valid_btc",
+      "expected": "VIEW_TIME",
+      "mutations": [
+        [
+          "record",
+          0,
+          "observed_ms",
+          1201
+        ],
+        [
+          "recompute_test_receipt"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "semantic_invalid_window",
+      "input_case": "valid_btc",
+      "expected": "VIEW_TIME",
+      "mutations": [
+        [
+          "record",
+          0,
+          "start_ms",
+          1001
+        ],
+        [
+          "recompute_test_receipt"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "semantic_duplicate_id",
+      "input_case": "valid_two_assets",
+      "expected": "VIEW_DUPLICATE",
+      "mutations": [
+        [
+          "record",
+          1,
+          "dataset_id",
+          "fixture_btc"
+        ],
+        [
+          "recompute_test_receipt"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "semantic_duplicate_window",
+      "input_case": "valid_two_assets",
+      "expected": "VIEW_DUPLICATE",
+      "mutations": [
+        [
+          "record",
+          1,
+          "symbol",
+          "BTC"
+        ],
+        [
+          "recompute_test_receipt"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "semantic_missing_spread",
+      "input_case": "valid_btc",
+      "expected": "VIEW_SPREAD",
+      "mutations": [
+        [
+          "record",
+          0,
+          "spread_bps",
+          null
+        ],
+        [
+          "recompute_test_receipt"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "semantic_zero_not_missing",
+      "input_case": "valid_empty_observation",
+      "expected": "VIEW_SPREAD",
+      "mutations": [
+        [
+          "record",
+          0,
+          "spread_bps",
+          "0.0000"
+        ],
+        [
+          "recompute_test_receipt"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "semantic_missing_count_receipt",
+      "input_case": "valid_btc",
+      "expected": "VIEW_SCHEMA",
+      "mutations": [
+        [
+          "remove_record",
+          0,
+          "missing"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "receipt_class_mismatch",
+      "input_case": "valid_btc",
+      "expected": "RECEIPT_SCHEMA",
+      "mutations": [
+        [
+          "receipt",
+          "input_class",
+          "market_metrics.v1"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "receipt_asof_mismatch",
+      "input_case": "valid_btc",
+      "expected": "RECEIPT_MISMATCH",
+      "mutations": [
+        [
+          "receipt",
+          "asof_ms",
+          1199
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "view_empty",
+      "input_case": "valid_btc",
+      "expected": "VIEW_SCHEMA",
+      "mutations": [
+        [
+          "view",
+          "records",
+          []
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    },
+    {
+      "case_id": "view_metadata_private_field",
+      "input_case": "valid_btc",
+      "expected": "VIEW_SCHEMA",
+      "mutations": [
+        [
+          "view",
+          "wallet",
+          "synthetic_not_allowed"
+        ]
+      ],
+      "fixture_cutoff_ms": 1200
+    }
+  ]
+}

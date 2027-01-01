@@ -24,6 +24,8 @@ links:
 
 # DECISIONS
 
+> **État V18 prioritaire :** Option B_DESIGN_ONLY_APPROVED par l'opérateur en V18. [Rapport](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/33_V18_EVIDENCE_CONTRACT_DESIGN.md), [état de décision](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/37_V18_DECISION_STATE.json). Aucune approbation de contrat formel/attache/droits ; gates inchangés.
+
 > **État V17 prioritaire :** V17 : choix effectif A attente ; option B de conception proposée, NON APPROUVÉE. [Fiche de décision](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/32_V17_CONTRACT_DECISION_CARD.md). H01/D01 accusés seuls, aucune relance.
 
 > **État V16 prioritaire :** les entrées V1–V15 sont chronologiques, pas des consignes d'envoi. H01/D01 déjà envoyées, accusés recontrôlés ; aucune relance. Voir [PARENT_STATE](PARENT_STATE.md).
@@ -58,5 +60,6 @@ links:
 | 2026-12-31 | V16 : 0.3 candidat, 50/50 cas et 4/4 rejets compatibilité, 160/160 régression ; vérification réelle des octets synthétiques et asof explicite. Aucun runtime/contrat approuvé. | APPLIQUÉ DOCUMENTAIRE / GATES MAINTENUS |
 | 2026-12-31 | V16 : réconciliation documentaire et recontrôle des deux supports ; DQ0-Rxx distinct de Rxx OWNIT, G01–G09/DQ0 inchangés. | APPLIQUÉ / OPEN-BLOCKED |
 | 2026-12-31 | V17 : relecture 18 gates, zéro levé ; 50/50 V16 rejoués à l'identique. A attente effective ; B conception seule soumise à arbitrage ; pause conditionnelle sur nouvelle preuve/décision. | DOCUMENTÉ / OPEN-BLOCKED / DÉCISION EN ATTENTE |
+| 2026-12-31 | V18 : option B conception documentaire approuvée explicitement ; vue evidence-only 0.1 et reçu de test sur V16 0.3, 45/45 + 7/7, régression 50/50. Aucun registre, MPP, attache ou machine modifié ; pause jusqu'à preuve ou revue formelle autorisée. | CONCEPTION APPROUVÉE / CONTRAT FORMEL HOLD |
 
 Invariants : ne pas confondre plan, hypothèses et performance prouvée ; aucune opération financière ; aucune clé/seed ; pas de martingale ou achat automatique ; ne pas modifier la fiche initiale.

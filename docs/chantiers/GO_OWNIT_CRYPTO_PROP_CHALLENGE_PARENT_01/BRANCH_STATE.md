@@ -22,11 +22,11 @@ links:
   - docs/index/inbox/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.md
 ---
 
-# BRANCH_STATE — état distant V17
+# BRANCH_STATE — état distant V18
 
 - Repo : `magikgmo4-ui/opt-trading`
-- Branche parent : `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`
+- Branche : `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`
 - Base : `sot/mainline` au commit `4b974100b0703cec743023dfa665ae50ddd9813d`.
-- Checkpoint V16 avant V17 : `3e47e53b8e863876a1586db013e7fc34afe2802a` ; 19 commits en avance, aucun retard, 44 fichiers cumulés. Le commit portant ce document est le checkpoint V17 (lire ref distante pour SHA, pas d'auto-référence).
+- Checkpoint V17 précédant V18 : `c271d855ef4e08dfd93139696127230d76e6c00e`, 20 commits d'avance, aucun retard, 47 fichiers. Le commit portant ce document constitue le checkpoint V18 ; lire la ref distante pour connaître SHA.
 - Parent documentaire, enfant hérite branche ; aucun merge, PR, runtime, MPP/registry ou index global modifié.
-- NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_DESIGN_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V17 livrée, aucun V18 automatique.
+- NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_FORMAL_GOVERNANCE_REVIEW — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V18 livrée, aucun V19 automatique.

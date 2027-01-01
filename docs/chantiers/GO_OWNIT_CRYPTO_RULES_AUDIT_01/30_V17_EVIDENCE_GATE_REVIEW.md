@@ -19,6 +19,8 @@ links:
 
 # V17 — revue de preuves, décision proposée et pause conditionnelle
 
+> **État V18 prioritaire :** snapshot historique V17 ; déclencheur décision explicite B reçu, conception livrée dans [V18](33_V18_EVIDENCE_CONTRACT_DESIGN.md). Le registre V17 reste la photo des gates au point de revue V17 ; aucune preuve nouvelle de droit ou changement de statut de gate en V18.
+
 Date : 2026-12-31, Montréal. HEAD d'entrée : `3e47e53b8e863876a1586db013e7fc34afe2802a` (V16). L'autorisation « Next go » ouvre la continuation documentaire V17 du même enfant, pas une autorisation de collecte, achat, relance, contrat formel ou réorganisation structurelle.
 
 ## 7_CANONICAL_STATE / 13_ESTABLISHED

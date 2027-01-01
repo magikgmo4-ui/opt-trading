@@ -24,6 +24,8 @@ links:
 
 # Sources et portée de preuve
 
+> **État V18 :** direction B approuvée pour conception seulement ; aucune nouvelle source externe ni relecture des supports en V18. Le checkpoint V17 reste le dernier contrôle de droits et de documents publics ; [V18](33_V18_EVIDENCE_CONTRACT_DESIGN.md).
+
 > **État V17 prioritaire :** V17 revue documentaire livrée, 18 gates non levés, [rapport](30_V17_EVIDENCE_GATE_REVIEW.md), [registre](31_V17_GATE_REGISTER.json), [fiche décision](32_V17_CONTRACT_DECISION_CARD.md). Le recontrôle public S17/S18/S30 n'a pas rétabli l'accès OWNIT ; S44 illisible, S38/S39 techniques relues ; H01/D01 accusés seuls.
 
 > **État V16 prioritaire :** V16 livrée documentaire : réconciliation canonique, intégrité synthétique 50/50, compatibilité 4/4 (rejets attendus), régression V8/V14/V15 160/160. DQ0 HOLD ; H01_EMAIL/D01 ACK_VERIFIED recontrôlés V16 sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; DQ0-R01–DQ0-R09 et G01–G09 non levés. Trading Lab evidence-only sélection fonctionnelle ; Data Center candidat, contrat 0.3 non approuvé, attache formelle HOLD, GO_PARENT, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, stockage réel, runtime ni déploiement. [Rapport V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md). Les entrées historiques V1–V15 ne constituent pas des instructions courantes.
@@ -105,3 +107,5 @@ Revue des sources internes dépôt au HEAD V15, notamment registry producers/con
 
 ## Actualisation V17
 S38/S39 reconsultées : documentation technique uniquement ; S44 sans texte lisible. S17/S18/S30 n'ont pas été accessibles au recontrôle, preuves historiques conservées sans prétendre les avoir nouvellement vérifiées. H01/D01 accusés seuls au dernier contrôle. Aucun nouveau droit ni règle contractuelle établi. 18 gates non levés ; [registre V17](31_V17_GATE_REGISTER.json). Option B de conception proposée, A attente effective ; NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_DESIGN_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V17 livrée, aucun V18 automatique.
+
+Actualisation V18 : schéma existant market_metrics.v1, registry et reader relus sur le HEAD V17 pour la conception evidence-only, sans mutation. Aucun droit ni contrat OWNIT nouveau établi. NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_FORMAL_GOVERNANCE_REVIEW — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V18 livrée, aucun V19 automatique.

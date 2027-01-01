@@ -24,6 +24,8 @@ links:
 
 # 15_REMAINING_GAP / 16_TODO — V17 (registre Gxx historique conservé)
 
+> **État V18 prioritaire :** 18 gates non levés au dernier contrôle V17. V18 = option B conception seule approuvée, nouveau contrat formel non approuvé ; [V18](33_V18_EVIDENCE_CONTRACT_DESIGN.md). Aucune requalification juridique à V18.
+
 > **État V17 prioritaire :** 18 gates (9 Gxx, 9 DQ0-Rxx) non levés ; [registre V17](31_V17_GATE_REGISTER.json) et [rapport V17](30_V17_EVIDENCE_GATE_REVIEW.md). Pas de nouvelle demande ni traitement automatique ; [fiche décision](32_V17_CONTRACT_DECISION_CARD.md). État historique V1–V16 conservé.
 
 > **État V16 prioritaire :** V16 livrée documentaire : réconciliation canonique, intégrité synthétique 50/50, compatibilité 4/4 (rejets attendus), régression V8/V14/V15 160/160. DQ0 HOLD ; H01_EMAIL/D01 ACK_VERIFIED recontrôlés V16 sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; DQ0-R01–DQ0-R09 et G01–G09 non levés. Trading Lab evidence-only sélection fonctionnelle ; Data Center candidat, contrat 0.3 non approuvé, attache formelle HOLD, GO_PARENT, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, stockage réel, runtime ni déploiement. Les G01–G09 de la matrice ci-dessous restent ouverts. Les DQ0-R01–DQ0-R09 de [V9](18_V9_DQ0_RIGHTS_SUBMISSION.md) sont distincts des R01–R32 OWNIT. Aucun envoi ni nouvelle autorisation à demander pour H01 ; [V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md). Les addenda V8–V10 conservent l'historique uniquement.
@@ -72,4 +74,4 @@ V10 : vérification humaine PASS, formulaire Zendesk exige Wallet address* ; H01
 | Prix final | PARTIEL, 10K affiché seulement |
 | Décision | NO GO achat, HOLD playbook, OPEN/BLOCKED |
 
-Reprise : [NEXT](NEXT.md) — WAIT_EVIDENCE_OR_EXPLICIT_DESIGN_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V17 livrée, aucun V18 automatique. G01–G09 et DQ0-R01–DQ0-R09 inchangés ; D02 reportée.
+Reprise : [NEXT](NEXT.md) — WAIT_EVIDENCE_OR_EXPLICIT_FORMAL_GOVERNANCE_REVIEW — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V18 livrée, aucun V19 automatique. Registre V17 conservé, 18 gates non levés.

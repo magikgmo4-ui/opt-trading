@@ -1,0 +1,331 @@
+{
+  "case_results": [
+    {
+      "case_id": "baseline",
+      "expected": "PASS",
+      "observed": "PASS",
+      "pass": true
+    },
+    {
+      "case_id": "two_assets",
+      "expected": "PASS",
+      "observed": "PASS",
+      "pass": true
+    },
+    {
+      "case_id": "empty_observations_preserve_null",
+      "expected": "PASS",
+      "observed": "PASS",
+      "pass": true
+    },
+    {
+      "case_id": "explicit_asof_boundary",
+      "expected": "PASS",
+      "observed": "PASS",
+      "pass": true
+    },
+    {
+      "case_id": "valid_sol",
+      "expected": "PASS",
+      "observed": "PASS",
+      "pass": true
+    },
+    {
+      "case_id": "producer_reject_corrupted",
+      "expected": "UPSTREAM_DIGEST",
+      "observed": "UPSTREAM_DIGEST",
+      "pass": true
+    },
+    {
+      "case_id": "producer_reject_pair_mismatch",
+      "expected": "UPSTREAM_PAIR",
+      "observed": "UPSTREAM_PAIR",
+      "pass": true
+    },
+    {
+      "case_id": "producer_requires_independent_cutoff",
+      "expected": "PRODUCER_CUTOFF",
+      "observed": "PRODUCER_CUTOFF",
+      "pass": true
+    },
+    {
+      "case_id": "producer_reject_cutoff_mismatch",
+      "expected": "PRODUCER_CUTOFF",
+      "observed": "PRODUCER_CUTOFF",
+      "pass": true
+    },
+    {
+      "case_id": "producer_rejects_false_cutoff_from_batch",
+      "expected": "UPSTREAM_ASOF",
+      "observed": "UPSTREAM_ASOF",
+      "pass": true
+    },
+    {
+      "case_id": "producer_hidden_future_availability",
+      "expected": "UPSTREAM_ASOF",
+      "observed": "UPSTREAM_ASOF",
+      "pass": true
+    },
+    {
+      "case_id": "producer_duplicate_window",
+      "expected": "UPSTREAM_DUP_WINDOW",
+      "observed": "UPSTREAM_DUP_WINDOW",
+      "pass": true
+    },
+    {
+      "case_id": "producer_legacy_0_2",
+      "expected": "UPSTREAM_SCHEMA",
+      "observed": "UPSTREAM_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_no_receipt",
+      "expected": "RECEIPT_REQUIRED",
+      "observed": "RECEIPT_REQUIRED",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_no_independent_cutoff",
+      "expected": "CONSUMER_CUTOFF",
+      "observed": "CONSUMER_CUTOFF",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_different_cutoff",
+      "expected": "CONSUMER_CUTOFF",
+      "observed": "CONSUMER_CUTOFF",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_wrong_class",
+      "expected": "VIEW_SCHEMA",
+      "observed": "VIEW_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_wrong_version",
+      "expected": "VIEW_SCHEMA",
+      "observed": "VIEW_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_rights_not_hold",
+      "expected": "VIEW_SCHEMA",
+      "observed": "VIEW_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_export_allowed",
+      "expected": "VIEW_SCHEMA",
+      "observed": "VIEW_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_real_flag",
+      "expected": "VIEW_SCHEMA",
+      "observed": "VIEW_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_unknown_price",
+      "expected": "VIEW_SCHEMA",
+      "observed": "VIEW_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_raw_leak",
+      "expected": "VIEW_SCHEMA",
+      "observed": "VIEW_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_injected_metrics",
+      "expected": "VIEW_SCHEMA",
+      "observed": "VIEW_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_source_mislabelled",
+      "expected": "VIEW_SCHEMA",
+      "observed": "VIEW_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_invalid_receipt",
+      "expected": "RECEIPT_SCHEMA",
+      "observed": "RECEIPT_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_receipt_digest_mismatch",
+      "expected": "RECEIPT_MISMATCH",
+      "observed": "RECEIPT_MISMATCH",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_record_digest_modified",
+      "expected": "RECEIPT_MISMATCH",
+      "observed": "RECEIPT_MISMATCH",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_batch_digest_modified",
+      "expected": "RECEIPT_MISMATCH",
+      "observed": "RECEIPT_MISMATCH",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_spread_modified",
+      "expected": "RECEIPT_MISMATCH",
+      "observed": "RECEIPT_MISMATCH",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_false_asof",
+      "expected": "CONSUMER_CUTOFF",
+      "observed": "CONSUMER_CUTOFF",
+      "pass": true
+    },
+    {
+      "case_id": "consumer_receipt_count",
+      "expected": "RECEIPT_MISMATCH",
+      "observed": "RECEIPT_MISMATCH",
+      "pass": true
+    },
+    {
+      "case_id": "semantic_count_if_receipt_matches",
+      "expected": "VIEW_COUNT",
+      "observed": "VIEW_COUNT",
+      "pass": true
+    },
+    {
+      "case_id": "semantic_missing_if_receipt_matches",
+      "expected": "VIEW_COUNT",
+      "observed": "VIEW_COUNT",
+      "pass": true
+    },
+    {
+      "case_id": "semantic_future_if_receipt_matches",
+      "expected": "VIEW_TIME",
+      "observed": "VIEW_TIME",
+      "pass": true
+    },
+    {
+      "case_id": "semantic_invalid_window",
+      "expected": "VIEW_TIME",
+      "observed": "VIEW_TIME",
+      "pass": true
+    },
+    {
+      "case_id": "semantic_duplicate_id",
+      "expected": "VIEW_DUPLICATE",
+      "observed": "VIEW_DUPLICATE",
+      "pass": true
+    },
+    {
+      "case_id": "semantic_duplicate_window",
+      "expected": "VIEW_DUPLICATE",
+      "observed": "VIEW_DUPLICATE",
+      "pass": true
+    },
+    {
+      "case_id": "semantic_missing_spread",
+      "expected": "VIEW_SPREAD",
+      "observed": "VIEW_SPREAD",
+      "pass": true
+    },
+    {
+      "case_id": "semantic_zero_not_missing",
+      "expected": "VIEW_SPREAD",
+      "observed": "VIEW_SPREAD",
+      "pass": true
+    },
+    {
+      "case_id": "semantic_missing_count_receipt",
+      "expected": "VIEW_SCHEMA",
+      "observed": "VIEW_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "receipt_class_mismatch",
+      "expected": "RECEIPT_SCHEMA",
+      "observed": "RECEIPT_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "receipt_asof_mismatch",
+      "expected": "RECEIPT_MISMATCH",
+      "observed": "RECEIPT_MISMATCH",
+      "pass": true
+    },
+    {
+      "case_id": "view_empty",
+      "expected": "VIEW_SCHEMA",
+      "observed": "VIEW_SCHEMA",
+      "pass": true
+    },
+    {
+      "case_id": "view_metadata_private_field",
+      "expected": "VIEW_SCHEMA",
+      "observed": "VIEW_SCHEMA",
+      "pass": true
+    }
+  ],
+  "compatibility_checks": {
+    "legacy_v14_rejected": true,
+    "legacy_v15_rejected": true,
+    "raw_v16_not_a_consumer_view": true,
+    "v18_view_not_market_metrics": true,
+    "old_market_metrics_not_v18_view": true,
+    "view_and_receipt_no_raw_price_or_accounts": true,
+    "projection_deterministic": true
+  },
+  "v16_regression": {
+    "passed": 50,
+    "total": 50,
+    "identical_to_versioned_results": true
+  },
+  "synthetic_example": {
+    "independent_fixture_cutoff_ms": 1200,
+    "view": {
+      "input_class": "market_cost_evidence.v0",
+      "view_schema_version": "0.1",
+      "input_envelope_version": "0.3",
+      "purpose": "SYNTHETIC_RESEARCH_ONLY",
+      "synthetic": true,
+      "rights": "HOLD",
+      "export_allowed": false,
+      "asof_ms": 1200,
+      "batch_sha256": "5ba882eec92f08140acff01219230be474bc1f5b508786a198608d9e7ee0abac",
+      "records": [
+        {
+          "dataset_id": "fixture_btc",
+          "source": "hyperliquid",
+          "symbol": "BTC",
+          "start_ms": 0,
+          "end_ms": 1000,
+          "observed_ms": 1100,
+          "expected": 3,
+          "valid": 2,
+          "missing": 1,
+          "duplicates": 0,
+          "unit": "bps",
+          "dataset_sha256": "1ae14b40edb11d065f41cfbe7e69be3b1086e12d7dbe84e415ab21e5415e62ac",
+          "spread_bps": "1.5000"
+        }
+      ]
+    },
+    "separate_fixture_receipt": {
+      "receipt_version": "0.1",
+      "producer_check": "PASS",
+      "fixture_only": true,
+      "input_class": "market_cost_evidence.v0",
+      "view_schema_version": "0.1",
+      "input_envelope_version": "0.3",
+      "asof_ms": 1200,
+      "batch_sha256": "5ba882eec92f08140acff01219230be474bc1f5b508786a198608d9e7ee0abac",
+      "view_sha256": "c61df6f94f03a6b6dc2ff6858dd58a62ef79a72f19a1caecf9de22978d4c4ab2",
+      "record_count": 1
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "ownit_contract_design_decision.v18",
+  "date": "2026-12-31",
+  "base_commit": "c271d855ef4e08dfd93139696127230d76e6c00e",
+  "go_id": "GO_OWNIT_CRYPTO_RULES_AUDIT_01",
+  "operator_decision": "B_DESIGN_ONLY_APPROVED",
+  "decision_evidence": "Explicit user selection Option b in response to V17 decision card",
+  "candidate_contract": "market_cost_evidence.v0",
+  "candidate_view_schema_version": "0.1",
+  "input_envelope_reference": "0.3",
+  "formal_contract": false,
+  "design_status": "DOCUMENTARY_DESIGN_PASS",
+  "go_parent": "OPEN",
+  "child": "OPEN_BLOCKED",
+  "gate_register_ref": "31_V17_GATE_REGISTER.json",
+  "gates_last_review": "V17",
+  "gates_total": 18,
+  "gates_cleared": 0,
+  "dq0": "HOLD",
+  "support_last_review": "V17",
+  "support": {
+    "H01_EMAIL": "ACK_VERIFIED",
+    "D01": "ACK_VERIFIED",
+    "H01_ZENDESK_FORM": "BLOCKED_REQUIRED_WALLET_NOT_SUBMITTED",
+    "D02": "REPORTÉ_NON_COMPLET"
+  },
+  "attachment": "HOLD",
+  "host": "UNASSIGNED",
+  "capacity": "NOT_RUN",
+  "permissions": {
+    "market_network": false,
+    "real_storage": false,
+    "export": false,
+    "runtime": false,
+    "attach": false,
+    "mpp_or_registry_write": false,
+    "financial_action": false,
+    "support_resend": false
+  },
+  "validation": {
+    "v18_fixture_pass": 45,
+    "v18_fixture_total": 45,
+    "v18_compatibility_pass": 7,
+    "v18_compatibility_total": 7,
+    "v16_regression_pass": 50,
+    "v16_regression_total": 50
+  },
+  "resume": {
+    "status": "WAIT_EVIDENCE_OR_EXPLICIT_FORMAL_GOVERNANCE_REVIEW",
+    "same_child": true,
+    "open_new_go": false,
+    "triggers": [
+      "SUBSTANTIVE_H01_OR_D01_RESPONSE",
+      "AUTHORIZED_INDEPENDENT_PRIMARY_EVIDENCE",
+      "EXPLICIT_OPERATOR_AUTHORIZATION_OF_FORMAL_GOVERNANCE_REVIEW_ON_PAPER"
+    ],
+    "non_triggers": [
+      "ACK_ONLY",
+      "TIME_ELAPSED",
+      "REPEAT_WITHOUT_NEW_EVIDENCE_OR_DECISION"
+    ]
+  }
+}

@@ -4,7 +4,7 @@ doc_type: decision_card
 repo: opt-trading
 project: opt-trading
 go_id: GO_OWNIT_CRYPTO_RULES_AUDIT_01
-status: pending
+status: closed
 lifecycle_stage: continuity
 surface: chantier
 source_kind: canonical
@@ -17,6 +17,8 @@ links:
 ---
 
 # Fiche de décision V17 — concevoir un contrat evidence-only séparé
+
+> **État V18 prioritaire :** Décision opérateur « Option b » reçue et consignée V18 : B_DESIGN_ONLY_APPROVED. Ce document est la fiche historique de soumission ; aucune approbation du contrat formel, de l'identifiant définitif, de l'attache, des droits ou du runtime. Voir [V18](33_V18_EVIDENCE_CONTRACT_DESIGN.md) et [décision](37_V18_DECISION_STATE.json).
 
 ## 3_INITIAL_NEED / 6_FINAL_TARGET
 Permettre ultérieurement à Trading Lab d'étudier coûts et qualité d'un proxy marché, sans données OWNIT reconstruites, sans simuler un prix absent, et sans coupler le laboratoire à un producteur. V16 a montré l'incompatibilité de ses summaries avec market_metrics.v1 et le rejet des anciens schémas. Cette fiche soumet un **choix de conception sur papier uniquement** ; aucune activation.
@@ -71,11 +73,12 @@ Règles fail-closed proposées : refuser version inconnue, ID/empreinte absents,
 4. GO d'implémentation, machine distincte, capacité/quotas/horloge/egress, politique de purge et tests hors ligne approuvés. Lancement réseau/stockage seulement si gates et autorisation opérationnelle explicites.
 5. Autorisation distincte du backtest/playbook en fonction des G01–G09 ; achat reste NO GO sans validation financière, contractuelle et de risque.
 
-## 11_KEY_DECISIONS — décision requise
+## 11_KEY_DECISIONS — décision reçue V18
 ```yaml
-design_decision: PENDING_EXPLICIT_OPERATOR
+design_decision: B_DESIGN_ONLY_APPROVED
 recommended: B_DESIGN_ONLY
-effective_until_decision: A_WAIT_EVIDENCE
+effective_design: B_DESIGN_ONLY
+operational_state: HOLD
 candidate_contract: market_cost_evidence.v0
 candidate_schema_reference: "0.3 (synthetic only)"
 structural_role: GO_PARENT
@@ -86,7 +89,7 @@ dq0: HOLD
 purchase: NO_GO
 ```
 
-**Question de décision :** accepter B comme direction documentaire (et uniquement documentaire), ou conserver A et attendre des preuves avant tout arbitrage ? Le choix B ne lève aucun gate et n'autorise aucune écriture/déploiement. Aucun contrat MPP réel ni nom définitif n'est adopté sans décision ultérieure.
+**Décision :** B choisie par l'opérateur (conception documentaire seulement). Aucun gate levé ni contrat MPP réel approuvé.
 
 ## 17_RESUME_POINT
-Après décision opérateur, consigner le choix dans PARENT_STATE et DECISIONS ; sinon pause WAIT_EVIDENCE_OR_EXPLICIT_DESIGN_DECISION. Ne pas ouvrir V18 ou un nouveau GO sans déclencheur défini dans [revue V17](30_V17_EVIDENCE_GATE_REVIEW.md).
+Décision enregistrée dans [V18](33_V18_EVIDENCE_CONTRACT_DESIGN.md). NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_FORMAL_GOVERNANCE_REVIEW — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V18 livrée, aucun V19 automatique. Direction B uniquement ; aucune mise en œuvre opérationnelle.
