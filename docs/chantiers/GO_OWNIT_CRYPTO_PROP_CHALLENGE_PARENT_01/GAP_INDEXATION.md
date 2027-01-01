@@ -28,3 +28,4 @@ links:
 - Raison : ouverture documentaire locale non promue comme flux produit global ; rattachement PF/MPP à qualifier.
 - Source : [INDEX_PATCH.md](INDEX_PATCH.md), `docs/index/inbox/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.md`.
 - Décision attendue : batch global dédié après arbitrage de rattachement et visibilité globale. Ne pas fermer comme livré sans gate.
+- V19 : divergence Data Center / Trading Lab entre dossiers _PARENT_OPEN_01 et entrées globales _PARENT_01 à créer/absent ; ne pas ouvrir de doublon. Qualification et batch dédié sur décision explicite ; aucun index global ni rattachement changé. [V19](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/38_V19_FORMAL_GOVERNANCE_REVIEW.md), [arbitrage](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/39_V19_GOVERNANCE_ARBITRATION.json), [politique](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/40_V19_TRUST_TRANSITION_POLICY.md).

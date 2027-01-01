@@ -22,16 +22,17 @@ links:
   - docs/index/inbox/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.md
 ---
 
+
 # INDEX_PATCH — candidat pour agrégation
 
 Statut : préparé, non appliqué aux index globaux.
 - GO_ID : `GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`
 - rôle : GO_PARENT
-- statut : OPEN — child OPEN/BLOCKED ; V18 conception documentaire livrée : option B_DESIGN_ONLY_APPROVED par l'opérateur ; market_cost_evidence.v0 candidat distinct, vue 0.1 / enveloppe V16 0.3 synthétique, 45/45 fixtures et 7/7 contrôles de compatibilité/projection, 50/50 régression V16. Aucun contrat formel, nom définitif ou attache validé ; Data Center candidat steward, Trading Lab evidence-only sélection fonctionnelle. 18 gates non levés (dernier contrôle V17), DQ0 HOLD, H01_EMAIL/D01 ACK_VERIFIED dernier contrôle V17, aucune réponse de fond nouvelle établie ; H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED, D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans nouvelle preuve. GO_PARENT, attache HOLD, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, stockage réel, export, runtime ni déploiement.
+- statut : OPEN — child OPEN/BLOCKED ; V19 revue de gouvernance documentaire livrée, 22/22 transitions synthétiques et 3/3 empreintes V18 conformes ; B_DESIGN_ONLY_APPROVED conservée. Trading Lab evidence-only primaire fonctionnel proposé, Data Center steward secondaire descriptif candidat ; contrat market_cost_evidence.v0, scope et attache formelle non approuvés, divergence index global à arbitrer séparément. GO_PARENT, attache HOLD, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. 18 gates non levés (dernier contrôle V17), DQ0 HOLD, H01_EMAIL/D01 ACK_VERIFIED dernier contrôle V17, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED, D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; aucun recontrôle support en V19. NO GO achat, HOLD playbook ; aucun réseau marché, stockage réel, export, runtime ou déploiement.
 - cible : méthode de challenge OWNIT qualifiée en simulation + suivi conditionnel funded/payout
-- NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_FORMAL_GOVERNANCE_REVIEW — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V18 livrée, aucun V19 automatique.
-- référence : `docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/01_cadrage_parent.md` et `docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md`
+- NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_GOVERNANCE_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V19 livrée documentaire, aucun V20 automatique.
+- référence : [cadrage](01_cadrage_parent.md), [PARENT_STATE](PARENT_STATE.md), [V19](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/38_V19_FORMAL_GOVERNANCE_REVIEW.md), [arbitrage](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/39_V19_GOVERNANCE_ARBITRATION.json), [politique](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/40_V19_TRUST_TRANSITION_POLICY.md).
 - branche : `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`
-- NEXT_ATTACH_TARGET : PF/MT/MPP_PERF_ENGINE_TRADING_LAB evidence-only sélection fonctionnelle, attache formelle et contrat HOLD ; Data Center candidat, Student CLOSED_FINAL exclu, host UNASSIGNED, aucune allocation.
-- GO_INDEX / ACTIVE_STREAMS / NEXT_GO_CANDIDATES / REPRISE / BRANCH_STATE : candidats à revue explicite lors d'un batch d'agrégation si le parent est promu globalement. Aucune modification implicite.
+- NEXT_ATTACH_TARGET : PF_PERF_ENGINE_TRADING_LAB / MT_PERF_ENGINE_TRADING_LAB / MPP_PERF_ENGINE_TRADING_LAB evidence-only primaire fonctionnel candidat ; Data Center steward secondaire descriptif (pas de double attache). SELECTED_FUNCTIONAL_PENDING_FORMAL_SCOPE, attache HOLD ; scope OWNIT complet hors preuve à arbitrer. Student CLOSED_FINAL, host UNASSIGNED.
+- GO_INDEX / ACTIVE_STREAMS / REPRISE / NEXT_GO_CANDIDATES : divergence déclarative vs dossiers _PARENT_OPEN_01 existants à qualifier dans un batch global séparé ; BRANCH_STATE global à revoir si requis. Ne pas créer de doublon ni modifier les index ici.
 - L'inbox atomique est `docs/index/inbox/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.md`.

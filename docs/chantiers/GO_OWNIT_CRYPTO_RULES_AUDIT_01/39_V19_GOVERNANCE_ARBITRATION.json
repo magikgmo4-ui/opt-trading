@@ -1,0 +1,480 @@
+{
+  "schema_version": "ownit_governance_arbitration.v19",
+  "date": "2026-12-31",
+  "base_commit": "851b2bdf2f6922e2aa795023e0e89cfe255d9e57",
+  "go_id": "GO_OWNIT_CRYPTO_RULES_AUDIT_01",
+  "operator_authorization": "FORMAL_DOCUMENTARY_REVIEW_ONLY",
+  "prior_design_decision": "B_DESIGN_ONLY_APPROVED",
+  "review_status": "DOCUMENTARY_REVIEW_DELIVERED",
+  "formal_adoption": "PENDING_EXPLICIT_GOVERNANCE_DECISION",
+  "candidate_contract": {
+    "class": "market_cost_evidence.v0",
+    "view_version": "0.1",
+    "input_envelope_version": "0.3",
+    "formal": false
+  },
+  "structure": {
+    "current_role": "GO_PARENT",
+    "child_role": "GO_CHILD_ATTACHED_TO_PARENT",
+    "parent_id": "GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01",
+    "attachment": "HOLD",
+    "primary_candidate": {
+      "pf": "PF_PERF_ENGINE_TRADING_LAB",
+      "mt": "MT_PERF_ENGINE_TRADING_LAB",
+      "mpp": "MPP_PERF_ENGINE_TRADING_LAB",
+      "parent": "GO_OPT_TRADING_PERF_ENGINE_TRADING_LAB_PARENT_OPEN_01",
+      "scope": "evidence-only",
+      "status": "PROPOSED_NOT_ATTACHED"
+    },
+    "secondary_candidate": {
+      "pf": "PF_DATA_CENTER",
+      "mt": "MT_DATA_CENTER_NORMALIZED_REGISTRY",
+      "mpp": "MPP_DATA_CENTER_NORMALIZED_REGISTRY",
+      "parent": "GO_OPT_TRADING_DATA_CENTER_PARENT_OPEN_01",
+      "role": "contract steward and neutral producer/consumer view",
+      "structural_attachment": false
+    },
+    "full_parent_scope_fit": false,
+    "global_index_discrepancy": "OPEN_DEDICATED_BATCH_ONLY",
+    "global_index_modified": false
+  },
+  "gates": {
+    "last_review": "V17",
+    "total": 18,
+    "cleared": 0,
+    "register": "31_V17_GATE_REGISTER.json",
+    "status_by_id": {
+      "G01": "OPEN",
+      "G02": "OPEN",
+      "G03": "OPEN",
+      "G04": "OPEN",
+      "G05": "OPEN",
+      "G06": "OPEN",
+      "G07": "OPEN",
+      "G08": "OPEN",
+      "G09": "OPEN",
+      "DQ0-R01": "OPEN",
+      "DQ0-R02": "UNVERIFIED",
+      "DQ0-R03": "DOC_SUPPORTED_ONLY",
+      "DQ0-R04": "RIGHTS_UNVERIFIED",
+      "DQ0-R05": "RIGHTS_UNVERIFIED",
+      "DQ0-R06": "RIGHTS_UNVERIFIED",
+      "DQ0-R07": "RIGHTS_UNVERIFIED",
+      "DQ0-R08": "OPEN",
+      "DQ0-R09": "DOC_SUPPORTED_CAPACITY_NOT_RUN"
+    },
+    "dq0": "HOLD",
+    "no_go_purchase": true,
+    "hold_playbook": true
+  },
+  "support_last_review": "V17",
+  "support": {
+    "H01_EMAIL": "ACK_VERIFIED",
+    "D01": "ACK_VERIFIED",
+    "H01_ZENDESK_FORM": "BLOCKED_REQUIRED_WALLET_NOT_SUBMITTED",
+    "D02": "REPORTÉ_NON_COMPLET",
+    "D03": "NO_NEW_EVIDENCE",
+    "D04": "NO_NEW_EVIDENCE"
+  },
+  "host": "UNASSIGNED",
+  "student": "CLOSED_FINAL",
+  "capacity": "NOT_RUN",
+  "permissions": {
+    "market_network": false,
+    "real_storage": false,
+    "export": false,
+    "runtime": false,
+    "attach": false,
+    "mpp_or_registry_write": false,
+    "financial_action": false,
+    "support_resend": false,
+    "contract_adoption": false,
+    "global_index_write": false,
+    "implementation": false,
+    "playbook": false,
+    "real_data_consume": false
+  },
+  "integrity": {
+    "v18_hashes_match": 3,
+    "v18_hashes_total": 3,
+    "prior_v18_results": "45/45 + 7/7 + 50/50 recorded in V18; not rerun V19"
+  },
+  "policy": {
+    "status": "DOCUMENTARY_SYNTHETIC_NOT_RUNTIME_ACL",
+    "current_inputs": {
+      "review_authorized": true,
+      "design_approved": true,
+      "governance_approved": false,
+      "scope_approved": false,
+      "attachment_authorized": false,
+      "rights_verified": false,
+      "implementation_authorized": false,
+      "acceptance_pass": false,
+      "runtime_authorized": false,
+      "receipt_verified": false,
+      "cutoff_verified": false,
+      "ownit_gates_verified": false,
+      "financial_authorized": false,
+      "export_authorized": false,
+      "export_rights_verified": false,
+      "revoked": false
+    },
+    "current_decisions": {
+      "REVIEW": true,
+      "ATTACH": false,
+      "IMPLEMENT": false,
+      "COLLECT": false,
+      "CONSUME": false,
+      "EXPORT": false,
+      "FINANCIAL": false
+    },
+    "fixture_count": 22,
+    "pass_count": 22,
+    "fixtures": [
+      {
+        "id": "review-current",
+        "action": "REVIEW",
+        "overrides": {},
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "review-no-go",
+        "action": "REVIEW",
+        "overrides": {
+          "review_authorized": false
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "design-not-attachment",
+        "action": "ATTACH",
+        "overrides": {},
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "governance-only",
+        "action": "ATTACH",
+        "overrides": {
+          "governance_approved": true
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "explicit-scope-attachment",
+        "action": "ATTACH",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true
+        },
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "missing-rights",
+        "action": "IMPLEMENT",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "implementation_authorized": true
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "rights-not-implementation",
+        "action": "IMPLEMENT",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "approved-offline-build",
+        "action": "IMPLEMENT",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true
+        },
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "no-runtime-authority",
+        "action": "COLLECT",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true,
+          "acceptance_pass": true
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "no-acceptance",
+        "action": "COLLECT",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true,
+          "runtime_authorized": true
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "all-collection-conditions",
+        "action": "COLLECT",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true,
+          "acceptance_pass": true,
+          "runtime_authorized": true
+        },
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "missing-trusted-receipt",
+        "action": "CONSUME",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true,
+          "acceptance_pass": true,
+          "runtime_authorized": true,
+          "cutoff_verified": true
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "missing-independent-cutoff",
+        "action": "CONSUME",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true,
+          "acceptance_pass": true,
+          "runtime_authorized": true,
+          "receipt_verified": true
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "accepted-evidence",
+        "action": "CONSUME",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true,
+          "acceptance_pass": true,
+          "runtime_authorized": true,
+          "receipt_verified": true,
+          "cutoff_verified": true
+        },
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "revoked-rights",
+        "action": "CONSUME",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true,
+          "acceptance_pass": true,
+          "runtime_authorized": true,
+          "receipt_verified": true,
+          "cutoff_verified": true,
+          "revoked": true
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "no-export-right",
+        "action": "EXPORT",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true,
+          "acceptance_pass": true,
+          "runtime_authorized": true,
+          "receipt_verified": true,
+          "cutoff_verified": true,
+          "export_authorized": true
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "no-export-authority",
+        "action": "EXPORT",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true,
+          "acceptance_pass": true,
+          "runtime_authorized": true,
+          "receipt_verified": true,
+          "cutoff_verified": true,
+          "export_rights_verified": true
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "scoped-export-hypothetical",
+        "action": "EXPORT",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true,
+          "acceptance_pass": true,
+          "runtime_authorized": true,
+          "receipt_verified": true,
+          "cutoff_verified": true,
+          "export_rights_verified": true,
+          "export_authorized": true
+        },
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "financial-separate-go",
+        "action": "FINANCIAL",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true,
+          "acceptance_pass": true,
+          "runtime_authorized": true,
+          "receipt_verified": true,
+          "cutoff_verified": true,
+          "ownit_gates_verified": true,
+          "financial_authorized": true
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "unknown",
+        "action": "UNRECOGNIZED",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true,
+          "acceptance_pass": true,
+          "runtime_authorized": true,
+          "receipt_verified": true,
+          "cutoff_verified": true
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "invalid-truthy-approval",
+        "action": "ATTACH",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": "true",
+          "attachment_authorized": true
+        },
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "revoked-implementation",
+        "action": "IMPLEMENT",
+        "overrides": {
+          "governance_approved": true,
+          "scope_approved": true,
+          "attachment_authorized": true,
+          "rights_verified": true,
+          "implementation_authorized": true,
+          "revoked": true
+        },
+        "expected": false,
+        "actual": false
+      }
+    ]
+  },
+  "resume": {
+    "status": "WAIT_EVIDENCE_OR_EXPLICIT_GOVERNANCE_DECISION",
+    "same_child": true,
+    "open_new_go": false,
+    "triggers": [
+      "SUBSTANTIVE_H01_OR_D01_RESPONSE",
+      "AUTHORIZED_INDEPENDENT_PRIMARY_EVIDENCE",
+      "EXPLICIT_GOVERNANCE_DECISION_ON_SCOPE_AND_OWNERSHIP"
+    ],
+    "non_triggers": [
+      "ACK_ONLY",
+      "TIME_ELAPSED",
+      "GENERIC_GO_WITHOUT_NEW_SUBSTANTIVE_TRIGGER",
+      "REPEAT_WITHOUT_NEW_EVIDENCE_OR_DECISION"
+    ],
+    "note": "An explicit paper decision is not activation; no automatic V20."
+  },
+  "file_scope_incremental": [
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/ACTIVE.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/BRANCH_STATE.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/DECISIONS.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/GAP_INDEXATION.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/INDEX_PATCH.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/NEXT.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/03_SOURCE_REGISTER.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/04_REMAINING_GAPS.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/07_DUE_DILIGENCE_FOLLOWUP.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/38_V19_FORMAL_GOVERNANCE_REVIEW.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/39_V19_GOVERNANCE_ARBITRATION.json",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/40_V19_TRUST_TRANSITION_POLICY.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/FILE_SCOPE.txt",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md",
+    "docs/index/inbox/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.md",
+    "docs/index/inbox/GO_OWNIT_CRYPTO_RULES_AUDIT_01.md"
+  ],
+  "cumulative_file_scope_count": 55
+}

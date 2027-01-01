@@ -24,11 +24,13 @@ links:
 
 # Audit V4 — suivi des recommandations et demandes d'éclaircissement
 
+> **État V19 prioritaire :** revue de gouvernance sur papier livrée ; aucune adoption/attache/droit/activation, 18 gates non levés. Supports et sources externes non reconsultés en V19 (dernier contrôle V17), aucune relance. [V19](38_V19_FORMAL_GOVERNANCE_REVIEW.md), [arbitrage](39_V19_GOVERNANCE_ARBITRATION.json), [politique](40_V19_TRUST_TRANSITION_POLICY.md). NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_GOVERNANCE_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V19 livrée documentaire, aucun V20 automatique.
+
 > **État V18 :** option B conception approuvée uniquement. Supports non reconsultés V18 (dernier contrôle V17), H01/D01 accusés seuls, D02 reportée. Aucun nouveau message ou relance. [Rapport V18](33_V18_EVIDENCE_CONTRACT_DESIGN.md).
 
-> **État V17 prioritaire :** Recontrôle ciblé Gmail V17 par objet, expéditeur et fil : H01_EMAIL/D01 accusés seuls ; aucun fond, aucune relance ni soumission. D02 reportée et D03/D04 sans preuve. [V17](30_V17_EVIDENCE_GATE_REVIEW.md).
+> **État V17 historique :** Recontrôle ciblé Gmail V17 par objet, expéditeur et fil : H01_EMAIL/D01 accusés seuls ; aucun fond, aucune relance ni soumission. D02 reportée et D03/D04 sans preuve. [V17](30_V17_EVIDENCE_GATE_REVIEW.md).
 
-> **État V16 prioritaire :** H01_EMAIL et D01 ACK_VERIFIED recontrôlés V16 (seuls accusés retrouvés, aucun fond), H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED. D02 NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle. Aucune relance ni nouvelle demande d'autorisation pour ces messages. Les démarches V4–V10 ci-dessous sont historiques. [V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md).
+> **État V16 historique :** H01_EMAIL et D01 ACK_VERIFIED recontrôlés V16 (seuls accusés retrouvés, aucun fond), H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED. D02 NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle. Aucune relance ni nouvelle demande d'autorisation pour ces messages. Les démarches V4–V10 ci-dessous sont historiques. [V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md).
 
 Date : 2026-12-31, fuseau Montréal. Périmètre : child GO_OWNIT_CRYPTO_RULES_AUDIT_01 uniquement, phase A. Pas de transaction, d'inscription, de signature, de réachat, de wallet, ni de GO supplémentaire. Le suivi de la réponse externe doit rester dans ce GO. 
 
