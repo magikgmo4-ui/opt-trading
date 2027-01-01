@@ -24,8 +24,8 @@ links:
 
 # ACTIVE
 
-- Parent OPEN, branche dédiée ; unique child actif `GO_OWNIT_CRYPTO_RULES_AUDIT_01` OPEN/BLOCKED. Aucun autre GO ouvert.
-- V16 livrée documentaire : réconciliation canonique, intégrité synthétique 50/50, compatibilité 4/4 (rejets attendus), régression V8/V14/V15 160/160. DQ0 HOLD ; H01_EMAIL/D01 ACK_VERIFIED recontrôlés V16 sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; DQ0-R01–DQ0-R09 et G01–G09 non levés. Trading Lab evidence-only sélection fonctionnelle ; Data Center candidat, contrat 0.3 non approuvé, attache formelle HOLD, GO_PARENT, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, stockage réel, runtime ni déploiement.
-- NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V17 (revue documentaire des preuves et qualification des gates ; OPEN/BLOCKED).
-- V1–V15 : preuves et plans historiques conservés, [V15](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/25_V13_V15_CANONICAL_SYNC.md) ; [V16](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md). L'état courant est [PARENT_STATE.md](PARENT_STATE.md).
-- Le compte 10K reste candidat non acheté, stratégie non qualifiée ; ne pas passer au playbook. Ne pas renvoyer les demandes H01/D01, ne pas réactiver Student.
+- Parent OPEN ; child unique OPEN/BLOCKED, `GO_OWNIT_CRYPTO_RULES_AUDIT_01`.
+- V17 revue documentaire livrée ; 18 gates réévalués (9 Gxx + 9 DQ0-Rxx), 0 levé ; V16 50/50 rejoués à l'identique, sans nouveaux cas. H01_EMAIL/D01 ACK_VERIFIED recontrôlés sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle. S38/S39 techniques relues, S44 sans texte lisible, recontrôle des documents OWNIT non accessible. DQ0 HOLD ; contrat distinct market_cost_evidence.v0 candidat de conception, option B proposée NON APPROUVÉE, A attente effective. Trading Lab evidence-only sélection fonctionnelle, Data Center candidat, GO_PARENT, attache formelle HOLD, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, export, stockage réel, runtime ou déploiement.
+- NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_DESIGN_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V17 livrée, aucun V18 automatique.
+- [PARENT_STATE.md](PARENT_STATE.md), [V17](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/30_V17_EVIDENCE_GATE_REVIEW.md), [fiche décision](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/32_V17_CONTRACT_DECISION_CARD.md).
+- Pause conditionnelle : ne pas réitérer une recherche identique sans preuve ou décision. Ne pas renvoyer les demandes H01/D01 ; aucun compte choisi ou acheté, aucun nouveau GO.

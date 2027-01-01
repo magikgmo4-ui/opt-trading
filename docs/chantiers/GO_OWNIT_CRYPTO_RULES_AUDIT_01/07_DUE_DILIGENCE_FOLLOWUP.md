@@ -24,6 +24,8 @@ links:
 
 # Audit V4 — suivi des recommandations et demandes d'éclaircissement
 
+> **État V17 prioritaire :** Recontrôle ciblé Gmail V17 par objet, expéditeur et fil : H01_EMAIL/D01 accusés seuls ; aucun fond, aucune relance ni soumission. D02 reportée et D03/D04 sans preuve. [V17](30_V17_EVIDENCE_GATE_REVIEW.md).
+
 > **État V16 prioritaire :** H01_EMAIL et D01 ACK_VERIFIED recontrôlés V16 (seuls accusés retrouvés, aucun fond), H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED. D02 NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle. Aucune relance ni nouvelle demande d'autorisation pour ces messages. Les démarches V4–V10 ci-dessous sont historiques. [V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md).
 
 Date : 2026-12-31, fuseau Montréal. Périmètre : child GO_OWNIT_CRYPTO_RULES_AUDIT_01 uniquement, phase A. Pas de transaction, d'inscription, de signature, de réachat, de wallet, ni de GO supplémentaire. Le suivi de la réponse externe doit rester dans ce GO. 
@@ -154,5 +156,8 @@ V10 : vérification humaine PASS, formulaire Zendesk exige Wallet address* ; H01
 
 Aucun identifiant privé ni copie de boîte dans Git. G01–G09 et DQ0-R01–DQ0-R09 non levés.
 
+## V17 — état de suivi
+H01_EMAIL et D01 ACK_VERIFIED, mêmes heures d'accusés historiques, aucun nouveau message de fond retrouvé ; formulaire H01 bloqué et non soumis. D02 reste non complète/reportée ; D03/D04 sans nouvelle preuve. Ne pas réitérer sans élément nouveau. Aucune donnée privée stockée.
+
 ## 17_RESUME_POINT
-[NEXT](NEXT.md) : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V17 (revue documentaire des preuves et qualification des gates ; OPEN/BLOCKED). Aucune relance automatique ni action financière.
+[NEXT](NEXT.md) — WAIT_EVIDENCE_OR_EXPLICIT_DESIGN_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V17 livrée, aucun V18 automatique. Pas de relance automatique.

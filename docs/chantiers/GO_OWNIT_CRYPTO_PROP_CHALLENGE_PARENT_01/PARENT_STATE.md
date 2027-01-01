@@ -27,11 +27,11 @@ point_de_reprise: docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/NEXT.m
 
 # GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01 — CANONICAL STATE
 
-Date : 2026-12-31 (Montréal) | Révision : 16 (réconciliation canonique et intégrité) | Statut parent : OUVERT
-État : V16 livrée documentaire : réconciliation canonique, intégrité synthétique 50/50, compatibilité 4/4 (rejets attendus), régression V8/V14/V15 160/160. DQ0 HOLD ; H01_EMAIL/D01 ACK_VERIFIED recontrôlés V16 sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; DQ0-R01–DQ0-R09 et G01–G09 non levés. Trading Lab evidence-only sélection fonctionnelle ; Data Center candidat, contrat 0.3 non approuvé, attache formelle HOLD, GO_PARENT, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, stockage réel, runtime ni déploiement.
+Date : 2026-12-31 (Montréal) | Révision : 17 (revue de preuves et pause conditionnelle) | Statut parent : OUVERT
+État : V17 revue documentaire livrée ; 18 gates réévalués (9 Gxx + 9 DQ0-Rxx), 0 levé ; V16 50/50 rejoués à l'identique, sans nouveaux cas. H01_EMAIL/D01 ACK_VERIFIED recontrôlés sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle. S38/S39 techniques relues, S44 sans texte lisible, recontrôle des documents OWNIT non accessible. DQ0 HOLD ; contrat distinct market_cost_evidence.v0 candidat de conception, option B proposée NON APPROUVÉE, A attente effective. Trading Lab evidence-only sélection fonctionnelle, Data Center candidat, GO_PARENT, attache formelle HOLD, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, export, stockage réel, runtime ou déploiement.
 
 ## 7_CANONICAL_STATE
-- État courant : V16 livrée documentaire : réconciliation canonique, intégrité synthétique 50/50, compatibilité 4/4 (rejets attendus), régression V8/V14/V15 160/160. DQ0 HOLD ; H01_EMAIL/D01 ACK_VERIFIED recontrôlés V16 sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; DQ0-R01–DQ0-R09 et G01–G09 non levés. Trading Lab evidence-only sélection fonctionnelle ; Data Center candidat, contrat 0.3 non approuvé, attache formelle HOLD, GO_PARENT, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, stockage réel, runtime ni déploiement. [Rapport V16](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md). NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V17 (revue documentaire des preuves et qualification des gates ; OPEN/BLOCKED). Les lignes relatives à V1–V15 ci-dessous constituent l'historique ; aucune instruction ancienne de soumission ne prévaut.
+- État courant : V17 revue documentaire livrée ; 18 gates réévalués (9 Gxx + 9 DQ0-Rxx), 0 levé ; V16 50/50 rejoués à l'identique, sans nouveaux cas. H01_EMAIL/D01 ACK_VERIFIED recontrôlés sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle. S38/S39 techniques relues, S44 sans texte lisible, recontrôle des documents OWNIT non accessible. DQ0 HOLD ; contrat distinct market_cost_evidence.v0 candidat de conception, option B proposée NON APPROUVÉE, A attente effective. Trading Lab evidence-only sélection fonctionnelle, Data Center candidat, GO_PARENT, attache formelle HOLD, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, export, stockage réel, runtime ou déploiement. [Rapport V17](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/30_V17_EVIDENCE_GATE_REVIEW.md), [fiche de décision](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/32_V17_CONTRACT_DECISION_CARD.md). NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_DESIGN_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V17 livrée, aucun V18 automatique. Les lignes V1–V16 ci-dessous sont historiques ; aucune instruction ancienne ne prévaut.
 - Parent : GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01
 - Cadrage V1.0 : `01_cadrage_parent.md` ; document initial figé : [00_INITIAL_PROJECT_DOC.md](00_INITIAL_PROJECT_DOC.md), snapshot historique V0.1.
 - Mode : documentation et monitor-only ; branche `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01` ; aucune opération financière, wallet, PR, merge ni code runtime.
@@ -59,14 +59,14 @@ A. Audit contractuel, sécurité et fiabilité. B. Playbook/risk. C. Backtest/fo
 ## 5_GO_PLAN
 | GO | Statut | Dépendance |
 |---|---|---|
-| GO_OWNIT_CRYPTO_RULES_AUDIT_01 | OPEN/BLOCKED — V16 documentaire livrée ; DQ0 HOLD, H01/D01 ACK_VERIFIED, 50/50 nouveaux cas et 4/4 compatibilité, attache formelle HOLD, G01–G09 ouverts | aucune |
+| GO_OWNIT_CRYPTO_RULES_AUDIT_01 | OPEN/BLOCKED — V17 livrée ; 18/18 gates non levés ; DQ0 HOLD, décision conception PENDING, pause sur preuve/décision | aucune |
 | GO_OWNIT_CRYPTO_RISK_PLAYBOOK_01 | EN ATTENTE | audit |
 | GO_OWNIT_CRYPTO_BACKTEST_VALIDATION_01 | EN ATTENTE | playbook |
 | GO_OWNIT_CRYPTO_EVALUATION_EXECUTION_01 | BLOQUÉ PAR GATE | tests et autorisation |
 | GO_OWNIT_CRYPTO_FUNDED_PAYOUT_01 | BLOQUÉ PAR GATE | challenge réussi |
 
 ## 6_FINAL_TARGET
-Phase A : audit V1–V16 ; V16 réconciliation documentaire, contrôle effectif de l'intégrité des octets synthétiques et revue effective des contrats existants. [Rapport V16](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md). Compléter les preuves contractuelles et droits, décision contrat producteur/consommateur et attache. Aucune qualification de source réelle ni validation de stratégie ; NO GO achat, HOLD playbook.
+Phase A : audit V1–V17 ; V16 intégrité synthétique, V17 recontrôle des preuves et proposition de décision contrat distinct. [Rapport V17](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/30_V17_EVIDENCE_GATE_REVIEW.md), [fiche de décision](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/32_V17_CONTRACT_DECISION_CARD.md). Jusqu'à preuve et arbitrage : OPEN/BLOCKED, NO GO achat, HOLD playbook.
 
 ## 8_VALIDATED_PLAN
 Cadrage et ordre des phases validés au niveau du projet par la demande d'ouverture ; le passage aux phases suivantes est conditionnel. Compte, risque, univers, seuils de performance et achat ne sont pas encore validés.
@@ -78,6 +78,7 @@ Stratégie intraday H4/H1 → M15/M5, 2 setups à qualifier : sweep et retournem
 Base de simulation proposée : compte 5K ou 10K (10K désormais candidat documenté, non choisi) ; risque 0,25 % tout compris par trade et cumulé ; stop jour -0,5 % ou 2 pertes, max 3 trades ; stop semaine -1,5 % ; suspension -3 % (sommet equity ou capital initial, premier seuil atteint) ; ratio net cible ≥2R ; réduire risque à proximité de l'objectif. Ce ne sont pas des paramètres autorisés pour achat/trading réel.
 
 ## 11_KEY_DECISIONS
+- V17 : aucune levée de gate ; recontrôle ciblé supports, pas de relance. Candidat market_cost_evidence.v0, option B conception seule soumise à décision opérateur ; A attente effective. Pause WAIT_EVIDENCE_OR_EXPLICIT_DESIGN_DECISION, pas de V18 automatique, aucune promotion ou mise en œuvre.
 - V16 : contrat candidat 0.3 evidence-only distinct de market_metrics.v1 ; asof externe obligatoire, digest calculé sur octets UTF-8, manifeste/agrégat liés et recomptés. Aucune migration automatique V14/V15, aucun MPP/registry ni attache modifiés ; G01–G09 et DQ0-R01–DQ0-R09 non levés.
 - V11/V12/V16 : H01 et D01 accusés seulement ; aucune relance, aucune nouvelle demande d'autorisation pour cet envoi. Historique V9/V10 non opératoire.
 - V15 sync : conserver les quatre JSON source exacts du patch, Trading Lab evidence-only ; contrat Data Center candidat, aucune promotion, MPP ni machine modifiés. G01–G09/R01–R09 maintenus.
@@ -97,6 +98,7 @@ Base de simulation proposée : compte 5K ou 10K (10K désormais candidat documen
 Pas de martingale, pas de rattrapage de pertes, pas de réachat automatique, aucune obligation quotidienne de trader ; ne jamais partager la seed phrase ; portefeuille dédié si nécessaire ; vérification du contrat et des preuves ; discipline des gates.
 
 ## 13_ESTABLISHED
+- V17 : 18 contrôles de gate réévalués, aucun levé ; 3 empreintes V16 conformes et 50/50 fixtures rejouées à l'identique. H01/D01 accusés seulement ; S38/S39 relues en public, S44 sans texte, accès OWNIT non rétabli. [Registre V17](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/31_V17_GATE_REGISTER.json), [rapport V17](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/30_V17_EVIDENCE_GATE_REVIEW.md).
 - V16 : 50/50 cas synthétiques, 4/4 contrôles de rejet de compatibilité et 160/160 régression V8/V14/V15 ; SHA-256 calculé à partir du dataset de base, cohérence temporelle et paires vérifiées en mémoire. Revue des registries et du reader market_metrics.v1, incompatibilité directe constatée ; aucune acceptation du contrat 0.3. Recontrôle Gmail H01/D01 : accusés seulement. [Rapport V16](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md).
 - V13–V15 : synthèse V13 (aucun artefact autonome), fichiers V14/V15 récupérés et contrôlés, deux schémas valides et 74/74 fixtures rejouées. [Consolidation V13–V15](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/25_V13_V15_CANONICAL_SYNC.md). H01/D01 accusés seulement au dernier contrôle V12 ; aucune nouvelle qualification de droit.
 - Parent ouvert le 31 décembre 2026. Aucune donnée de performance personnelle mesurée.
@@ -111,6 +113,7 @@ Pas de martingale, pas de rattrapage de pertes, pas de réachat automatique, auc
 - Canada/Québec non listés parmi exclusions publiques ; droit local exigé, non validation de l'admissibilité. AMF : liste des personnes agréées pour dérivés sans occurrence OWNIT ; modèle simulé à qualifier. D01 envoyé et accusé réception vérifié, réponse de fond non validée ; D02 non complet/reporté (formulaire non soumis). S30–S34 ajoutés, S21 lien corrigé.
 
 ## 14_HYPOTHESIS
+- V17 : nom de travail market_cost_evidence.v0, responsabilités, migration et provenance sont des propositions non approuvées ; le contrat 0.3 reste synthétique. A attente effective, B à décider. Aucune autorisation de source/retention.
 - V16 : schéma de preuve 0.3 candidat ; la convention de sérialisation et de moyenne, la provenance réelle, la migration et les responsabilités consommateur restent à approuver. SHA-256 prouve intégrité relative au digest fourni, pas authenticité. 99,5 % proposé V13 non validé, seuil candidat V7 99 % inchangé ; aucune mesure réelle.
 - Remboursement réel de la fee remisée, qualification locale, droit au payout et protections du pacte funded, sécurité, arrondis, funding frontière horaire et recalcul du floor post-payout le même jour UTC non prouvés.
 - V6 : comparaison Base/Stress sous prix, incréments et buffers arbitraires ; ne jamais interpréter les scénarios comme limites réelles des pertes. 0,25 % par idée corrélée, 0,5 % jour, 1,5 % semaine, 3 % suspension restent hypothèses.
@@ -120,6 +123,7 @@ Pas de martingale, pas de rattrapage de pertes, pas de réachat automatique, auc
 - Compte 5K/10K, BTC/ETH/SOL et paramètres de risque à éprouver ; prix checkout/limites spécifiques non vérifiés. Aucune probabilité de réussite validée.
 
 ## 15_REMAINING_GAP
+- V17 : 18 gates non levés, preuves contractuelles/source toujours absentes, décision B/A explicite en attente ; aucun cycle de répétition sans nouveau déclencheur.
 - V16 : compatibilité directe négative ; nouvelle classe evidence-only, contrat/migration/cutoff et attache à décider. Authenticité de la source, droits, capacité et comportement réel non établis ; DQ0-R01–DQ0-R09 et G01–G09 non levés.
 - Pacte funded et Risk Disclosure ; cohérence Terms/Rulebook/FAQ sur remboursements, activation/inactivité/résiliation, conditions modifiables, sanctions et retrait.
 - Admissibilité écrite Québec et qualification indépendante, sécurité et solvabilité ; historique TX insuffisant comme garantie.
@@ -129,15 +133,15 @@ Pas de martingale, pas de rattrapage de pertes, pas de réachat automatique, auc
 - [Gaps P0/P1 et questions](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/04_REMAINING_GAPS.md).
 
 ## 16_TODO — continuation du NEXT_GO
-1. Relire PARENT_STATE, initial docs, V16 et gaps ; recontrôler sans relance les réponses de fond H01/D01. Documenter G01–G09 et DQ0-R01–DQ0-R09 uniquement sur pièces ; D02 reste reportée.
-2. Soumettre pour décision le contrat evidence-only distinct de market_metrics.v1, le plan de migration/provenance/asof et les responsabilités Data Center/Trading Lab, sans attacher le GO ni modifier registre, MPP ou machine.
-3. Si les preuves de fond sont absentes, garder OPEN/BLOCKED et définir la pause/reprise sur preuve reçue. Aucun nouvel appel support ni changement de fournisseur implicite.
-4. Conserver toutes les interdictions : achat, playbook, backtest réel, réseau marché, export, stockage réel, déploiement et runtime ; pas de merge, PR, nouveau GO, allocation ou modification des index globaux.
+1. Pause conditionnelle : reprendre uniquement sur réponse de fond H01/D01, preuve primaire indépendante autorisée, ou décision explicite opérateur sur A/B de la fiche V17. Un accusé seul, le temps écoulé ou une répétition de l'audit sans nouvelle preuve/décision ne constitue pas un déclencheur.
+2. En cas de choix B, consigner approbation de conception seulement (pas contrat formel, ni attache, ni machine, ni registre, ni MPP, ni réseau) ; A reste l'état effectif faute de décision.
+3. Qualifier toute pièce nouvelle par date, version, entité, portée et mapping des G01–G09 / DQ0-R01–DQ0-R09. D02 reste reportée ; aucune nouvelle envoi/relance. Si refus ou droits incompatibles, STOP_SOURCE et arbitrage opérateur, jamais remplacement implicite.
+4. Aucun achat, backtest, playbook, réseau marché, export, stockage réel, déploiement, runtime, merge, PR, nouveau GO, allocation ni promotion globale.
 
 ## 17_RESUME_POINT
-NEXT_GO = GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V17 (revue documentaire des preuves et qualification des gates ; OPEN/BLOCKED)
+NEXT_GO = WAIT_EVIDENCE_OR_EXPLICIT_DESIGN_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V17 livrée, aucun V18 automatique
 
-Lire [NEXT child](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md), [V16](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md), [Consolidation V13–V15](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/25_V13_V15_CANONICAL_SYNC.md), puis rapport et gaps. Ne pas renvoyer H01/D01.
+Lire [NEXT child](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md), [V17](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/30_V17_EVIDENCE_GATE_REVIEW.md), [fiche de décision](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/32_V17_CONTRACT_DECISION_CARD.md), puis V16 et initial docs. Ne pas renvoyer H01/D01 ; reprise conditionnelle uniquement.
 
 Commande de reprise à utiliser dans n'importe quelle nouvelle conversation :
 "Reprendre GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01. Retrouve et lis `docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md` sur GitHub dans `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`, puis `01_cadrage_parent.md` et `00_INITIAL_PROJECT_DOC.md`. Repars de 7_CANONICAL_STATE, puis 1/2/4 et 5/6. Exécute uniquement le NEXT_GO ; distingue ESTABLISHED, HYPOTHESIS et TODO. À la clôture, mets à jour l'état canonique et le point de reprise. Ne modifie pas le plan initial sans décision explicite."
@@ -166,6 +170,7 @@ Bloc de continuité : ID parent + chemins Git + NEXT_GO + invariants. Git est la
 | 2026-12-31 | V10 vérification H01 et orientation juridique | Challenge humain PASS, wallet obligatoire, formulaire non soumis ; courriel PREPARED_NOT_SENT / AUTORISATION_DISTINCTE_EN_ATTENTE ; DQ0 HOLD, D01 accusé, D02 reportée, G01–G09 ouverts, aucun runtime | GO_OWNIT_CRYPTO_RULES_AUDIT_01 continuation V11 |
 | 2026-12-31 | V13–V15 et synchronisation Git | V13 cadrage ; 32/32 + 42/42 fixtures rejouées ; 4 JSON préservés ; gates inchangés | V16 documentaire |
 | 2026-12-31 | V16 réconciliation et intégrité | 50/50, 4/4 incompatibilité attendue, 160/160 régression ; H01/D01 accusés seuls ; tous gates inchangés | V17 revue documentaire |
+| 2026-12-31 | V17 revue de preuves/gates et décision proposée | 18 non levés ; V16 50/50 rejoués ; A attente effective / B conception en attente | pause conditionnelle |
 
 ## Rattachement et reprise Git
 - GO_STRUCTURAL_ROLE: GO_PARENT ; NEXT_ATTACH_TARGET : PF_PERF_ENGINE_TRADING_LAB / MT_PERF_ENGINE_TRADING_LAB / MPP_PERF_ENGINE_TRADING_LAB sélection fonctionnelle V9, SELECTED_FUNCTIONAL_PENDING_FORMAL_SCOPE ; MPP/contrat consommateur et attache structurelle restent HOLD. Student CLOSED_FINAL exclu, host UNASSIGNED, aucune allocation. Voir [plan V9](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/19_V9_ATTACHMENT_CONDITIONAL_IMPLEMENTATION.md).
@@ -183,5 +188,8 @@ Contrôle Gmail élargi par expéditeur : accusé Hyperliquid reçu à 19:47:20 
 V15_SYNC_GIT_CANONICAL_01 — V13–V15 consolidés ; V14 32/32 et V15 42/42 fixtures rejouées hors ligne ; DQ0 HOLD, H01_EMAIL et D01 ACK_VERIFIED (dernier contrôle V12, aucune réponse de fond alors validée), H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED, D02 AMF non complète/reportée, R01–R09 et G01–G09 ouverts. Trading Lab evidence-only sélection fonctionnelle, contrat/attache structurelle HOLD ; Data Center candidat, Student CLOSED_FINAL exclu, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché/stockage réel/déploiement/runtime.
 [Consolidation V13–V15](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/25_V13_V15_CANONICAL_SYNC.md). Les états précédents sont conservés comme historique. GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V16 (continuation documentaire hors ligne, OPEN/BLOCKED).
 
-## Actualisation V16 — priorité canonique
+## Actualisation V16 — historique (supplantée par V17)
 V16 livrée documentaire : réconciliation canonique, intégrité synthétique 50/50, compatibilité 4/4 (rejets attendus), régression V8/V14/V15 160/160. DQ0 HOLD ; H01_EMAIL/D01 ACK_VERIFIED recontrôlés V16 sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; DQ0-R01–DQ0-R09 et G01–G09 non levés. Trading Lab evidence-only sélection fonctionnelle ; Data Center candidat, contrat 0.3 non approuvé, attache formelle HOLD, GO_PARENT, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, stockage réel, runtime ni déploiement. [Rapport](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md). NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V17 (revue documentaire des preuves et qualification des gates ; OPEN/BLOCKED).
+
+## Actualisation V17 — priorité canonique
+V17 revue documentaire livrée ; 18 gates réévalués (9 Gxx + 9 DQ0-Rxx), 0 levé ; V16 50/50 rejoués à l'identique, sans nouveaux cas. H01_EMAIL/D01 ACK_VERIFIED recontrôlés sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle. S38/S39 techniques relues, S44 sans texte lisible, recontrôle des documents OWNIT non accessible. DQ0 HOLD ; contrat distinct market_cost_evidence.v0 candidat de conception, option B proposée NON APPROUVÉE, A attente effective. Trading Lab evidence-only sélection fonctionnelle, Data Center candidat, GO_PARENT, attache formelle HOLD, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, export, stockage réel, runtime ou déploiement. [Rapport](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/30_V17_EVIDENCE_GATE_REVIEW.md). NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_DESIGN_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V17 livrée, aucun V18 automatique.

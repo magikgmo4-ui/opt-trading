@@ -24,15 +24,12 @@ links:
 
 # 17_RESUME_POINT
 
-- NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V17 (revue documentaire des preuves et qualification des gates ; OPEN/BLOCKED).
-- État : V16 livrée documentaire : réconciliation canonique, intégrité synthétique 50/50, compatibilité 4/4 (rejets attendus), régression V8/V14/V15 160/160. DQ0 HOLD ; H01_EMAIL/D01 ACK_VERIFIED recontrôlés V16 sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; DQ0-R01–DQ0-R09 et G01–G09 non levés. Trading Lab evidence-only sélection fonctionnelle ; Data Center candidat, contrat 0.3 non approuvé, attache formelle HOLD, GO_PARENT, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, stockage réel, runtime ni déploiement.
-- Reprise : [PARENT_STATE](PARENT_STATE.md) → [cadrage](01_cadrage_parent.md) → [initial parent](00_INITIAL_PROJECT_DOC.md) → [NEXT enfant](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md) → [V16](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md).
+- NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_DESIGN_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V17 livrée, aucun V18 automatique.
+- État : V17 revue documentaire livrée ; 18 gates réévalués (9 Gxx + 9 DQ0-Rxx), 0 levé ; V16 50/50 rejoués à l'identique, sans nouveaux cas. H01_EMAIL/D01 ACK_VERIFIED recontrôlés sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle. S38/S39 techniques relues, S44 sans texte lisible, recontrôle des documents OWNIT non accessible. DQ0 HOLD ; contrat distinct market_cost_evidence.v0 candidat de conception, option B proposée NON APPROUVÉE, A attente effective. Trading Lab evidence-only sélection fonctionnelle, Data Center candidat, GO_PARENT, attache formelle HOLD, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, export, stockage réel, runtime ou déploiement.
+- Reprise : [PARENT_STATE](PARENT_STATE.md) → [cadrage](01_cadrage_parent.md) → [initial parent](00_INITIAL_PROJECT_DOC.md) → [V17](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/30_V17_EVIDENCE_GATE_REVIEW.md) → [fiche décision](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/32_V17_CONTRACT_DECISION_CARD.md).
 
 ## 16_TODO
-1. Relire PARENT_STATE, initial docs, V16 et gaps ; recontrôler sans relance les réponses de fond H01/D01. Documenter G01–G09 et DQ0-R01–DQ0-R09 uniquement sur pièces ; D02 reste reportée.
-2. Soumettre pour décision le contrat evidence-only distinct de market_metrics.v1, le plan de migration/provenance/asof et les responsabilités Data Center/Trading Lab, sans attacher le GO ni modifier registre, MPP ou machine.
-3. Si les preuves de fond sont absentes, garder OPEN/BLOCKED et définir la pause/reprise sur preuve reçue. Aucun nouvel appel support ni changement de fournisseur implicite.
-4. Conserver toutes les interdictions : achat, playbook, backtest réel, réseau marché, export, stockage réel, déploiement et runtime ; pas de merge, PR, nouveau GO, allocation ou modification des index globaux.
-
-## Précision historique
-V11 envoi H01 autorisé et vérifié ; V12 accusés. V16 recontrôle des fils : accusés seuls. Ne pas réexécuter les demandes V8–V10. DQ0-Rxx identifie les droits source ; R01–R32 la matrice OWNIT. V17 proposé dans le même enfant ; aucun nouveau GO ouvert.
+1. Pause conditionnelle : reprendre uniquement sur réponse de fond H01/D01, preuve primaire indépendante autorisée, ou décision explicite opérateur sur A/B de la fiche V17. Un accusé seul, le temps écoulé ou une répétition de l'audit sans nouvelle preuve/décision ne constitue pas un déclencheur.
+2. En cas de choix B, consigner approbation de conception seulement (pas contrat formel, ni attache, ni machine, ni registre, ni MPP, ni réseau) ; A reste l'état effectif faute de décision.
+3. Qualifier toute pièce nouvelle par date, version, entité, portée et mapping des G01–G09 / DQ0-R01–DQ0-R09. D02 reste reportée ; aucune nouvelle envoi/relance. Si refus ou droits incompatibles, STOP_SOURCE et arbitrage opérateur, jamais remplacement implicite.
+4. Aucun achat, backtest, playbook, réseau marché, export, stockage réel, déploiement, runtime, merge, PR, nouveau GO, allocation ni promotion globale.

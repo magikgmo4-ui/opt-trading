@@ -24,6 +24,8 @@ links:
 
 # Audit OWNIT — rapport V3.0 (lecture officielle détaillée)
 
+> **État V17 prioritaire :** V17 revue documentaire livrée, 18 gates non levés, [rapport](30_V17_EVIDENCE_GATE_REVIEW.md), [registre](31_V17_GATE_REGISTER.json), [fiche décision](32_V17_CONTRACT_DECISION_CARD.md). Le recontrôle public S17/S18/S30 n'a pas rétabli l'accès OWNIT ; S44 illisible, S38/S39 techniques relues ; H01/D01 accusés seuls.
+
 > **État V16 prioritaire :** V16 livrée documentaire : réconciliation canonique, intégrité synthétique 50/50, compatibilité 4/4 (rejets attendus), régression V8/V14/V15 160/160. DQ0 HOLD ; H01_EMAIL/D01 ACK_VERIFIED recontrôlés V16 sans réponse de fond, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET / NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; DQ0-R01–DQ0-R09 et G01–G09 non levés. Trading Lab evidence-only sélection fonctionnelle ; Data Center candidat, contrat 0.3 non approuvé, attache formelle HOLD, GO_PARENT, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. NO GO achat, HOLD playbook, aucun réseau marché, stockage réel, runtime ni déploiement. [Rapport V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md). Les entrées historiques V1–V15 ne constituent pas des instructions courantes.
 
 31 décembre 2026 (Montréal). **32/32 lignes réévaluées ; conditions d'évaluation publiques trouvées, règles opérationnelles deux phases documentées. Contrat funded distinct, divergences et admissibilité Québec non résolus. NO GO achat, HOLD playbook.**
@@ -111,3 +113,6 @@ Les paramètres de risque, le compte 5K/10K et les setups initiaux ne sont pas v
 
 ## Actualisation V16
 Revue des sources internes dépôt au HEAD V15, notamment registry producers/consumers, market_metrics.v1 et replay_context_reader ; preuves et chemins dans [V16](26_V16_CANONICAL_RECONCILIATION_INTEGRITY.md). H01/D01 accusés seuls recontrôlés sans relance. Aucune nouvelle licence/autorisation ni règle OWNIT établie ; la matrice R01–R32 n'est pas modifiée. DQ0-R01–DQ0-R09 séparés. V16 50/50 nouvelles fixtures, 4/4 contrôles incompatibilité et 160/160 régression documentaires. NEXT_GO : GO_OWNIT_CRYPTO_RULES_AUDIT_01 — V17 (revue documentaire des preuves et qualification des gates ; OPEN/BLOCKED).
+
+## Actualisation V17
+S38/S39 reconsultées : documentation technique uniquement ; S44 sans texte lisible. S17/S18/S30 n'ont pas été accessibles au recontrôle, preuves historiques conservées sans prétendre les avoir nouvellement vérifiées. H01/D01 accusés seuls au dernier contrôle. Aucun nouveau droit ni règle contractuelle établi. 18 gates non levés ; [registre V17](31_V17_GATE_REGISTER.json). Option B de conception proposée, A attente effective ; NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_DESIGN_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V17 livrée, aucun V18 automatique.

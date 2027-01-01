@@ -1,0 +1,210 @@
+{
+  "schema_version": "ownit_gate_review.v17",
+  "go_id": "GO_OWNIT_CRYPTO_RULES_AUDIT_01",
+  "date": "2026-12-31",
+  "base_commit": "3e47e53b8e863876a1586db013e7fc34afe2802a",
+  "scope": "DOCUMENTATION_ONLY",
+  "gate_status": "OPEN_BLOCKED",
+  "decision_status": "PENDING_EXPLICIT_OPERATOR_DESIGN_APPROVAL",
+  "no_go_purchase": true,
+  "hold_playbook": true,
+  "dq0": "HOLD",
+  "permissions": {
+    "market_network": false,
+    "real_storage": false,
+    "export": false,
+    "runtime": false,
+    "attach": false,
+    "mpp_or_registry_write": false,
+    "financial_action": false,
+    "support_resend": false
+  },
+  "support": {
+    "H01_EMAIL": "ACK_VERIFIED",
+    "D01": "ACK_VERIFIED",
+    "H01_ZENDESK_FORM": "BLOCKED_REQUIRED_WALLET_NOT_SUBMITTED",
+    "D02": "REPORTÉ_NON_COMPLET",
+    "D03": "NO_NEW_EVIDENCE",
+    "D04": "NO_NEW_EVIDENCE"
+  },
+  "gates": [
+    {
+      "id": "G01",
+      "priority": "P0",
+      "subject": "Pacte funded et Risk Disclosure",
+      "status": "OPEN",
+      "evidence": "S17/S30 historiques ; accès primaire OWNIT non rétabli V17 ; D01 accusé seul",
+      "required": "Texte daté des deux documents applicables au checkout, clauses droit/refus de récompense, recours, durée, résiliation, juridiction et cohérence avec Terms/Rulebook.",
+      "cleared": false
+    },
+    {
+      "id": "G02",
+      "priority": "P0",
+      "subject": "Québec/Canada, AML/KYC, recours",
+      "status": "OPEN",
+      "evidence": "S29/S31/S54 historiques de contexte ; D01 accusé ; D02 reportée",
+      "required": "Confirmation écrite officielle de l'éligibilité aux quatre étapes et clarification indépendante applicable au modèle simulé. Aucune conclusion juridique déduite d'une liste.",
+      "cleared": false
+    },
+    {
+      "id": "G03",
+      "priority": "P0",
+      "subject": "Refund et rétractation",
+      "status": "OPEN",
+      "evidence": "S16/S18–S22 historiques contradictoires ; D01 accusé",
+      "required": "Clause datée réconciliant refund premier payout (base réellement payée, remise et éligibilité) et rétractation, conditions ordre/fill, procédure et montant.",
+      "cleared": false
+    },
+    {
+      "id": "G04",
+      "priority": "P0",
+      "subject": "Activation, inactivité, résiliation, modifications",
+      "status": "OPEN",
+      "evidence": "S17/S18/S19 historiques divergents ; D01 accusé",
+      "required": "Règles versionnées et exemples conciliant 30/90 jours, 8 % et autres formulations, événement qualifiant, réactivation, pouvoirs discrétionnaires et modifications.",
+      "cleared": false
+    },
+    {
+      "id": "G05",
+      "priority": "P0",
+      "subject": "Payout et recalcul intraday",
+      "status": "OPEN",
+      "evidence": "S18–S20 et 9 TX historiques, sans droit garanti ; D01 accusé",
+      "required": "Contrat et exemples de payout net, seuil, plafonds, fuseau, surplus, arrondi, retrait intégral et recalcul du floor le jour même.",
+      "cleared": false
+    },
+    {
+      "id": "G06",
+      "priority": "P0",
+      "subject": "Pratiques interdites, limites et sanctions",
+      "status": "OPEN",
+      "evidence": "S25/S17 historiques ; V6 synthétique uniquement ; D01 accusé",
+      "required": "Seuils/exemples opposables du risque corrélé, notionnel, levier, conduite, sanctions et procédure de revue d'erreur/breach/refus.",
+      "cleared": false
+    },
+    {
+      "id": "G07",
+      "priority": "P1",
+      "subject": "Coûts, fills, données et précision OWNIT",
+      "status": "OPEN",
+      "evidence": "V7 X01–X18 et S21/S23/S26 historiques ; HL proxy indépendant seulement",
+      "required": "Pages/écrans datés, tailles minimum/step/max, maintenance, règles fill et coût/funding/FX/arrondi, règles de données puis rapprochement OWNIT/externe autorisé.",
+      "cleared": false
+    },
+    {
+      "id": "G08",
+      "priority": "P1",
+      "subject": "Checkout et prix final",
+      "status": "OPEN",
+      "evidence": "S16 historique : tarif affiché candidat ; pas reçu/contrat signé",
+      "required": "Récapitulatif expurgé sans achat ni signature, devise, frais, taxes, éligibilité et expiration de l'offre, conditions applicables.",
+      "cleared": false
+    },
+    {
+      "id": "G09",
+      "priority": "P0",
+      "subject": "Sécurité et solvabilité",
+      "status": "OPEN",
+      "evidence": "9 TX historiques et programme recoupé ; aucun audit indépendant nouveau",
+      "required": "Audit indépendant, gouvernance/upgrade/garde/flux et preuves de capacité de paiement, ou risque résiduel soumis explicitement à décision ; pas de preuve inférée des TX.",
+      "cleared": false
+    },
+    {
+      "id": "DQ0-R01",
+      "priority": "DQ0",
+      "subject": "Texte actuel et autorité de licence",
+      "status": "OPEN",
+      "evidence": "S44 V17 page sans texte lisible ; H01 accusé seul",
+      "required": "Texte applicable daté/versionné, entité compétente et articulation Terms/licence de l'API publique.",
+      "cleared": false
+    },
+    {
+      "id": "DQ0-R02",
+      "priority": "DQ0",
+      "subject": "Territoire Québec/Canada et lieu/IP réel d'accès",
+      "status": "UNVERIFIED",
+      "evidence": "H01 accusé seul ; host UNASSIGNED",
+      "required": "Clarification documentée de l'accès depuis le territoire de l'utilisateur et du futur hôte, sans contournement.",
+      "cleared": false
+    },
+    {
+      "id": "DQ0-R03",
+      "priority": "DQ0",
+      "subject": "Lecture seule historique et recherche",
+      "status": "DOC_SUPPORTED_ONLY",
+      "evidence": "S39 reconsultée V17 : possibilité technique d'enregistrer des historiques via API ; aucune licence explicite portée privée",
+      "required": "Conditions et confirmation applicables à la lecture seule, enregistrement et contexte recherche ; l'accès technique ne signifie pas permission de conservation.",
+      "cleared": false
+    },
+    {
+      "id": "DQ0-R04",
+      "priority": "DQ0",
+      "subject": "Projection et normalisation",
+      "status": "RIGHTS_UNVERIFIED",
+      "evidence": "S39 technique ; H01 accusé ; V16 synthétique",
+      "required": "Droit et contraintes de projection book/bbo/trades/ohlcv/context/funding sans données privées, exactitude et attribution.",
+      "cleared": false
+    },
+    {
+      "id": "DQ0-R05",
+      "priority": "DQ0",
+      "subject": "Conservation, compression, sauvegarde et purge",
+      "status": "RIGHTS_UNVERIFIED",
+      "evidence": "S39 accès historique ne définit pas la durée de stockage ni les droits ; 7j/30j seulement hypothèses",
+      "required": "Conditions explicites de conservation privée, rétention et purge des copies pour le périmètre voulu.",
+      "cleared": false
+    },
+    {
+      "id": "DQ0-R06",
+      "priority": "DQ0",
+      "subject": "Dérivés statistiques et usage privé/pro",
+      "status": "RIGHTS_UNVERIFIED",
+      "evidence": "H01 accusé ; V16 moyenne synthétique illustrative",
+      "required": "Conditions explicites d'analyse, d'indicateurs, agrégats, attribution et usages professionnel/privé.",
+      "cleared": false
+    },
+    {
+      "id": "DQ0-R07",
+      "priority": "DQ0",
+      "subject": "Transfert entre hôtes et consommation Trading Lab",
+      "status": "RIGHTS_UNVERIFIED",
+      "evidence": "H01 accusé ; contrat candidat ; export_allowed=false",
+      "required": "Permission explicite de partage interne, destinataires, transfert, stockage et consommation ; aucun droit inféré du registry.",
+      "cleared": false
+    },
+    {
+      "id": "DQ0-R08",
+      "priority": "DQ0",
+      "subject": "Publication, redistribution, termes évolutifs",
+      "status": "OPEN",
+      "evidence": "S44 illisible ; H01 accusé ; interdiction projet maintenue",
+      "required": "Clauses attribution, redistribution/revente, publication/GitHub, modification des termes, révocation et arrêt de source.",
+      "cleared": false
+    },
+    {
+      "id": "DQ0-R09",
+      "priority": "DQ0",
+      "subject": "Quotas, capacité et horloge",
+      "status": "DOC_SUPPORTED_CAPACITY_NOT_RUN",
+      "evidence": "S38 reconsultée V17 : REST 1200 poids/min/IP, maximal 10 connexions WS ; pas de test marché",
+      "required": "Quota partagé et limites applicables requalifiés, capacité/horloge/egress réellement prouvés uniquement sur host attribué et autorisé.",
+      "cleared": false
+    }
+  ],
+  "resume": {
+    "status": "WAIT_EVIDENCE_OR_EXPLICIT_DESIGN_DECISION",
+    "same_child": true,
+    "open_new_go": false,
+    "triggers": [
+      "SUBSTANTIVE_H01_OR_D01_RESPONSE",
+      "AUTHORIZED_INDEPENDENT_PRIMARY_EVIDENCE",
+      "EXPLICIT_OPERATOR_DESIGN_DECISION"
+    ],
+    "non_triggers": [
+      "ACK_ONLY",
+      "TIME_ELAPSED",
+      "REPEAT_NEXT_GO_WITHOUT_NEW_EVIDENCE_OR_DECISION"
+    ],
+    "on_denial_or_incompatible_rights": "STOP_SOURCE_AND_REVIEW_OPERATOR_NO_SUBSTITUTE_AUTO"
+  }
+}
