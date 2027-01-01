@@ -24,7 +24,9 @@ links:
 
 # Audit V4 — suivi des recommandations et demandes d'éclaircissement
 
-> **État V20 prioritaire :** scope Trading Lab evidence-only et Data Center steward approuvés sur papier, parent OWNIT autonome ; aucune adoption, attache, droit ni activation. 18 gates non levés, aucun recontrôle support/source externe en V20 (dernier contrôle V17), aucune relance. [V20](41_V20_SCOPE_OWNERSHIP_DECISION.md), [décision JSON](42_V20_DECISION_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V20 décision documentaire enregistrée, aucun V21 automatique.
+> **État post-V20 prioritaire :** [CHECK_POST_V20_SUPPORT_01](#check_post_v20_support_01--31-12-2026) — contrôle Gmail ciblé, accusés historiques seuls, aucune réponse de fond ni pièce jointe nouvelle ; 18 gates maintenus, aucun V21, aucune relance.
+
+> **État V20 historique :** scope Trading Lab evidence-only et Data Center steward approuvés sur papier, parent OWNIT autonome ; aucune adoption, attache, droit ni activation. 18 gates non levés, aucun recontrôle support/source externe en V20 (dernier contrôle V17), aucune relance. [V20](41_V20_SCOPE_OWNERSHIP_DECISION.md), [décision JSON](42_V20_DECISION_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V20 décision documentaire enregistrée, aucun V21 automatique.
 
 > **État V19 historique :** revue de gouvernance sur papier livrée ; aucune adoption/attache/droit/activation, 18 gates non levés. Supports et sources externes non reconsultés en V19 (dernier contrôle V17), aucune relance. [V19](38_V19_FORMAL_GOVERNANCE_REVIEW.md), [arbitrage](39_V19_GOVERNANCE_ARBITRATION.json), [politique](40_V19_TRUST_TRANSITION_POLICY.md). NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_GOVERNANCE_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V19 livrée documentaire, aucun V20 automatique.
 
@@ -167,3 +169,14 @@ H01_EMAIL et D01 ACK_VERIFIED, mêmes heures d'accusés historiques, aucun nouve
 
 ## 17_RESUME_POINT
 [NEXT](NEXT.md) — WAIT_EVIDENCE_OR_EXPLICIT_FORMAL_GOVERNANCE_REVIEW — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V18 livrée, aucun V19 automatique. Pas de recontrôle répétitif sans preuve/décision nouvelle, pas de relance automatique.
+
+## CHECK_POST_V20_SUPPORT_01 — 31-12-2026
+
+Contrôle ponctuel autorisé par l'opérateur après V20 : vérifier les réponses H01/D01, qualifier uniquement les preuves éventuelles, maintenir les 18 gates, aucune relance ni opération runtime. Pas une nouvelle version V21 ; aucune preuve nouvelle.
+
+- Recherches Gmail ciblées par expéditeurs/destinataires, objets exacts, référence de ticket et périmètre après le 30-12-2026, incluant recherche élargie in:anywhere ; aucune pagination restante. Lecture des 3 fils correspondants, 4 messages uniques : 2 demandes historiques et 2 accusés historiques, sans pièces jointes. Aucun autre message de fond correspondant retrouvé au moment du contrôle.
+- D01 OWNIT : ACK_VERIFIED, 31-12-2026 18:54:48 UTC (13:54:48 Montréal). Accusé reçu et délai indicatif de réponse sous 12 h, pas de réponse aux 9 questions ni document funded/Risk Disclosure. Expéditeur et authentification de transport cohérents selon les en-têtes Gmail ; cela ne prouve aucun droit.
+- H01_EMAIL Hyperliquid : ACK_VERIFIED, 31-12-2026 19:47:20 UTC (14:47:20 Montréal). Demande reçue et prise en charge annoncée par support ; pas de qualification juridique/licence ni conditions de conservation, accès Québec, dérivés ou partage. En-têtes de transport cohérents avec Zendesk ; aucun droit déduit de l'accusé.
+- H01_ZENDESK_FORM reste BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ ; D03/D04 non recontrôlés, aucune nouvelle preuve ici.
+- Aucun texte de correspondance, identifiant de ticket, identifiant de messagerie, adresse personnelle ni pièce privée ajouté au dépôt. Aucun courriel envoyé, brouillon, relance ou modification de messagerie.
+- Registre [V17](31_V17_GATE_REGISTER.json) préservé : 18 gates non levés, 0 levée, DQ0 HOLD. Décision [V20](42_V20_DECISION_STATE.json) intacte ; parent autonome, interdictions inchangées. NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE, pas de V21 automatique. Vérifier uniquement une réponse nouvelle ou preuve primaire autorisée.

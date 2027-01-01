@@ -30,3 +30,4 @@ links:
 - Checkpoint V19 précédant V20 : `2276afe6716227a1c4764d99478aeeb79a465512`, 22 commits d'avance, aucun retard, 55 fichiers au contrôle initial. Le commit portant ce document constitue le checkpoint V20 ; lire la ref distante pour connaître SHA.
 - Parent autonome, child hérite branche ; aucun merge, PR, runtime, MPP/registry, attache ou index global modifié.
 - NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V20 décision documentaire enregistrée, aucun V21 automatique.
+- CHECK_POST_V20_SUPPORT_01 : trace de contrôle ciblée, sans nouvelle version ni preuve de fond. Base du contrôle : `da2c008c711a919e95e972dd62e202a91ed6c500`. Le commit portant cette note est un suivi documentaire V20, pas V21 ; lire la ref distante pour son SHA.
