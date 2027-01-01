@@ -24,7 +24,9 @@ links:
 
 # Audit V4 — suivi des recommandations et demandes d'éclaircissement
 
-> **État V21 prioritaire :** 9/9 gates OWNIT revus, 0 levé, 18 non levés ; S55 CNB contexte étranger, prix final et audit/solvabilité non qualifiés. DQ0 HOLD ; D01/H01 dernier contrôle post-V20, pas de nouvel accès boîte. D02 reportée, D03 capture préconfirmation recommandée, D04 preuves insuffisantes. [V21](43_V21_INDEPENDENT_OWNIT_GATE_REVIEW.md), [registre JSON](44_V21_INDEPENDENT_GATE_REVIEW.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V21 revue documentaire livrée, D03 capture expurgée préconfirmation recommandée (fournie par l'opérateur), D02 reste reportée ; aucun V22 automatique.
+> **État V22 prioritaire :** D04 partiellement établi, S60–S69 : programme/autorité/rotation et statut non vérifié, registre primaire et actes ; audit indépendant, garde et solvabilité non démontrés, G09 P0 OPEN, 18 non levés. DQ0 HOLD, D02 reportée, D03 en attente ; pas de relance/runtime. [V22](45_V22_D04_INDEPENDENT_SECURITY_AUDIT.md), [état JSON](46_V22_D04_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V22 D04 preuves spécifiques partielles enregistrées, G09 P0 maintenu, D03 capture expurgée préconfirmation recommandée, D02 reste reportée ; aucun V23 automatique.
+
+> **État V21 historique :** 9/9 gates OWNIT revus, 0 levé, 18 non levés ; S55 CNB contexte étranger, prix final et audit/solvabilité non qualifiés. DQ0 HOLD ; D01/H01 dernier contrôle post-V20, pas de nouvel accès boîte. D02 reportée, D03 capture préconfirmation recommandée, D04 preuves insuffisantes. [V21](43_V21_INDEPENDENT_OWNIT_GATE_REVIEW.md), [registre JSON](44_V21_INDEPENDENT_GATE_REVIEW.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V21 revue documentaire livrée, D03 capture expurgée préconfirmation recommandée (fournie par l'opérateur), D02 reste reportée ; aucun V22 automatique.
 
 > **État post-V20 historique :** [CHECK_POST_V20_SUPPORT_01](#check_post_v20_support_01--31-12-2026) — contrôle Gmail ciblé, accusés historiques seuls, aucune réponse de fond ni pièce jointe nouvelle ; 18 gates maintenus, aucun V21, aucune relance.
 
@@ -188,3 +190,6 @@ Contrôle ponctuel autorisé par l'opérateur après V20 : vérifier les répons
 - D02 : NON COMPLET/REPORTÉ ; listes AMF relues et contexte CNB S55, aucune soumission ni conclusion juridique.
 - D03 : checkout non accessible au recontrôle public ; capture expurgée préconfirmation fournie par opérateur recommandée ; aucun wallet, compte, achat, signature ni acceptation.
 - D04 : critères gouvernance/audit/capacité précisés S57/S58 et S33 historique corroborée ; preuves spécifiques insuffisantes. 18 gates non levés. [V21](43_V21_INDEPENDENT_OWNIT_GATE_REVIEW.md), [registre JSON](44_V21_INDEPENDENT_GATE_REVIEW.json).
+
+## V22 D04 — preuve substantielle partielle
+D04 = PARTIAL_SUBSTANTIVE_EVIDENCE_NO_CLOSURE ; nouvelles pièces S60–S69 (programme/autorité, statut non vérifié, registre actuel et actes). G09 P0 OPEN, critères V17 inchangés. Aucun audit indépendant, garantie FTMO, bilan ou couverture des engagements prouvés. D01/H01 non recontrôlés V22, aucun envoi/relance ; D02 reportée ; D03 preuves manquantes. [V22](45_V22_D04_INDEPENDENT_SECURITY_AUDIT.md), [état JSON](46_V22_D04_EVIDENCE_STATE.json).

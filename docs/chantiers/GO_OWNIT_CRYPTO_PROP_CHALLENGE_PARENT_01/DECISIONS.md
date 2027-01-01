@@ -24,7 +24,9 @@ links:
 
 # DECISIONS
 
-> **État V21 prioritaire :** revue indépendante des neuf Gxx, 0 levée ; 18 gates maintenus. D02 reportée, D03 capture préconfirmation expurgée recommandée, D04 contexte seul. [V21](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/43_V21_INDEPENDENT_OWNIT_GATE_REVIEW.md), [registre JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/44_V21_INDEPENDENT_GATE_REVIEW.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V21 revue documentaire livrée, D03 capture expurgée préconfirmation recommandée (fournie par l'opérateur), D02 reste reportée ; aucun V22 automatique.
+> **État V22 prioritaire :** audit D04 autorisé, preuves nouvelles spécifiques S60–S69, G09 P0 maintenu, aucun arbitrage de risque résiduel ni action opérationnelle. [V22](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/45_V22_D04_INDEPENDENT_SECURITY_AUDIT.md), [état JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/46_V22_D04_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V22 D04 preuves spécifiques partielles enregistrées, G09 P0 maintenu, D03 capture expurgée préconfirmation recommandée, D02 reste reportée ; aucun V23 automatique.
+
+> **État V21 historique :** revue indépendante des neuf Gxx, 0 levée ; 18 gates maintenus. D02 reportée, D03 capture préconfirmation expurgée recommandée, D04 contexte seul. [V21](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/43_V21_INDEPENDENT_OWNIT_GATE_REVIEW.md), [registre JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/44_V21_INDEPENDENT_GATE_REVIEW.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V21 revue documentaire livrée, D03 capture expurgée préconfirmation recommandée (fournie par l'opérateur), D02 reste reportée ; aucun V22 automatique.
 
 > **État V20 historique :** scope evidence-only et steward Data Center explicitement approuvés sur papier ; parent autonome, aucune autre autorisation. [V20](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/41_V20_SCOPE_OWNERSHIP_DECISION.md), [décision JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/42_V20_DECISION_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V20 décision documentaire enregistrée, aucun V21 automatique.
 
@@ -73,3 +75,5 @@ links:
 Invariants : ne pas confondre plan, hypothèses et performance prouvée ; aucune opération financière ; aucune clé/seed ; pas de martingale ou achat automatique ; ne pas modifier la fiche initiale.
 
 Décision V21 : revue documentaire autorisée, aucun droit, changement structurel, runtime ni achat ; décision V20 préservée.
+
+Décision V22 : consigner uniquement les preuves substantielles nouvelles ; aucune levée des 18 gates, aucune modification des décisions V20.
