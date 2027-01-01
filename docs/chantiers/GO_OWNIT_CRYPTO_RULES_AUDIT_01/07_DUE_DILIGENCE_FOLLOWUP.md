@@ -24,7 +24,9 @@ links:
 
 # Audit V4 — suivi des recommandations et demandes d'éclaircissement
 
-> **État post-V20 prioritaire :** [CHECK_POST_V20_SUPPORT_01](#check_post_v20_support_01--31-12-2026) — contrôle Gmail ciblé, accusés historiques seuls, aucune réponse de fond ni pièce jointe nouvelle ; 18 gates maintenus, aucun V21, aucune relance.
+> **État V21 prioritaire :** 9/9 gates OWNIT revus, 0 levé, 18 non levés ; S55 CNB contexte étranger, prix final et audit/solvabilité non qualifiés. DQ0 HOLD ; D01/H01 dernier contrôle post-V20, pas de nouvel accès boîte. D02 reportée, D03 capture préconfirmation recommandée, D04 preuves insuffisantes. [V21](43_V21_INDEPENDENT_OWNIT_GATE_REVIEW.md), [registre JSON](44_V21_INDEPENDENT_GATE_REVIEW.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V21 revue documentaire livrée, D03 capture expurgée préconfirmation recommandée (fournie par l'opérateur), D02 reste reportée ; aucun V22 automatique.
+
+> **État post-V20 historique :** [CHECK_POST_V20_SUPPORT_01](#check_post_v20_support_01--31-12-2026) — contrôle Gmail ciblé, accusés historiques seuls, aucune réponse de fond ni pièce jointe nouvelle ; 18 gates maintenus, aucun V21, aucune relance.
 
 > **État V20 historique :** scope Trading Lab evidence-only et Data Center steward approuvés sur papier, parent OWNIT autonome ; aucune adoption, attache, droit ni activation. 18 gates non levés, aucun recontrôle support/source externe en V20 (dernier contrôle V17), aucune relance. [V20](41_V20_SCOPE_OWNERSHIP_DECISION.md), [décision JSON](42_V20_DECISION_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V20 décision documentaire enregistrée, aucun V21 automatique.
 
@@ -180,3 +182,9 @@ Contrôle ponctuel autorisé par l'opérateur après V20 : vérifier les répons
 - H01_ZENDESK_FORM reste BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED ; D02 AMF NON COMPLET/REPORTÉ ; D03/D04 non recontrôlés, aucune nouvelle preuve ici.
 - Aucun texte de correspondance, identifiant de ticket, identifiant de messagerie, adresse personnelle ni pièce privée ajouté au dépôt. Aucun courriel envoyé, brouillon, relance ou modification de messagerie.
 - Registre [V17](31_V17_GATE_REGISTER.json) préservé : 18 gates non levés, 0 levée, DQ0 HOLD. Décision [V20](42_V20_DECISION_STATE.json) intacte ; parent autonome, interdictions inchangées. NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE, pas de V21 automatique. Vérifier uniquement une réponse nouvelle ou preuve primaire autorisée.
+
+## V21 — revue indépendante
+- D01/H01_EMAIL : dernier contrôle post-V20, pas de boîte reconsultée ni relance V21.
+- D02 : NON COMPLET/REPORTÉ ; listes AMF relues et contexte CNB S55, aucune soumission ni conclusion juridique.
+- D03 : checkout non accessible au recontrôle public ; capture expurgée préconfirmation fournie par opérateur recommandée ; aucun wallet, compte, achat, signature ni acceptation.
+- D04 : critères gouvernance/audit/capacité précisés S57/S58 et S33 historique corroborée ; preuves spécifiques insuffisantes. 18 gates non levés. [V21](43_V21_INDEPENDENT_OWNIT_GATE_REVIEW.md), [registre JSON](44_V21_INDEPENDENT_GATE_REVIEW.json).

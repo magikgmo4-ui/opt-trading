@@ -24,7 +24,9 @@ links:
 
 # DECISIONS
 
-> **État V20 prioritaire :** scope evidence-only et steward Data Center explicitement approuvés sur papier ; parent autonome, aucune autre autorisation. [V20](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/41_V20_SCOPE_OWNERSHIP_DECISION.md), [décision JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/42_V20_DECISION_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V20 décision documentaire enregistrée, aucun V21 automatique.
+> **État V21 prioritaire :** revue indépendante des neuf Gxx, 0 levée ; 18 gates maintenus. D02 reportée, D03 capture préconfirmation expurgée recommandée, D04 contexte seul. [V21](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/43_V21_INDEPENDENT_OWNIT_GATE_REVIEW.md), [registre JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/44_V21_INDEPENDENT_GATE_REVIEW.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V21 revue documentaire livrée, D03 capture expurgée préconfirmation recommandée (fournie par l'opérateur), D02 reste reportée ; aucun V22 automatique.
+
+> **État V20 historique :** scope evidence-only et steward Data Center explicitement approuvés sur papier ; parent autonome, aucune autre autorisation. [V20](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/41_V20_SCOPE_OWNERSHIP_DECISION.md), [décision JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/42_V20_DECISION_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V20 décision documentaire enregistrée, aucun V21 automatique.
 
 > **État V19 historique :** revue documentaire autorisée et livrée ; proposition de responsabilités/scope, aucune adoption, attache ou droit approuvé. [V19](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/38_V19_FORMAL_GOVERNANCE_REVIEW.md), [arbitrage](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/39_V19_GOVERNANCE_ARBITRATION.json), [politique](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/40_V19_TRUST_TRANSITION_POLICY.md). NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_GOVERNANCE_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V19 livrée documentaire, aucun V20 automatique.
 
@@ -69,3 +71,5 @@ links:
 | 2026-12-31 | V20 : opérateur approuve sur papier Trading Lab evidence-only et Data Center steward ; parent autonome, 18 gates et toutes interdictions maintenus. | SCOPE_AND_STEWARDSHIP_PAPER_APPROVED / ATTACHE HOLD |
 
 Invariants : ne pas confondre plan, hypothèses et performance prouvée ; aucune opération financière ; aucune clé/seed ; pas de martingale ou achat automatique ; ne pas modifier la fiche initiale.
+
+Décision V21 : revue documentaire autorisée, aucun droit, changement structurel, runtime ni achat ; décision V20 préservée.

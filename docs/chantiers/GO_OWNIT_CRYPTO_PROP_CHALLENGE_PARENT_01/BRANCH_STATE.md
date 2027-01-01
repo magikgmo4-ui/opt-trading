@@ -22,12 +22,13 @@ links:
   - docs/index/inbox/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.md
 ---
 
-# BRANCH_STATE — état distant V20
+# BRANCH_STATE — état distant V21
 
 - Repo : `magikgmo4-ui/opt-trading`
 - Branche : `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`
 - Base : `sot/mainline` au commit `4b974100b0703cec743023dfa665ae50ddd9813d`.
 - Checkpoint V19 précédant V20 : `2276afe6716227a1c4764d99478aeeb79a465512`, 22 commits d'avance, aucun retard, 55 fichiers au contrôle initial. Le commit portant ce document constitue le checkpoint V20 ; lire la ref distante pour connaître SHA.
 - Parent autonome, child hérite branche ; aucun merge, PR, runtime, MPP/registry, attache ou index global modifié.
-- NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V20 décision documentaire enregistrée, aucun V21 automatique.
+- NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V21 revue documentaire livrée, D03 capture expurgée préconfirmation recommandée (fournie par l'opérateur), D02 reste reportée ; aucun V22 automatique.
 - CHECK_POST_V20_SUPPORT_01 : trace de contrôle ciblée, sans nouvelle version ni preuve de fond. Base du contrôle : `da2c008c711a919e95e972dd62e202a91ed6c500`. Le commit portant cette note est un suivi documentaire V20, pas V21 ; lire la ref distante pour son SHA.
+- Checkpoint V21 : base post-V20 `cbe72c462d6b160e8688e9569db0c0cdf7726147` (24 commits d'avance, 0 retard, 57 fichiers). Le commit portant ce document constitue V21 ; lire ref distante pour SHA. Deux nouveaux fichiers de preuve/état, 59 fichiers dans scope cumulatif. Aucun changement runtime, index global ni merge.
