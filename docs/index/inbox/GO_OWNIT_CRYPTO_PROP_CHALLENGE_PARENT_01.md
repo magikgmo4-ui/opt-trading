@@ -27,13 +27,12 @@ applied_by_go:
 archive_after_apply: false
 ---
 
-
 # GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01 — entrée atomique
 
-- OPEN — parent documentaire ; V19 revue de gouvernance documentaire livrée, 22/22 transitions synthétiques et 3/3 empreintes V18 conformes ; B_DESIGN_ONLY_APPROVED conservée. Trading Lab evidence-only primaire fonctionnel proposé, Data Center steward secondaire descriptif candidat ; contrat market_cost_evidence.v0, scope et attache formelle non approuvés, divergence index global à arbitrer séparément. GO_PARENT, attache HOLD, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. 18 gates non levés (dernier contrôle V17), DQ0 HOLD, H01_EMAIL/D01 ACK_VERIFIED dernier contrôle V17, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED, D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; aucun recontrôle support en V19. NO GO achat, HOLD playbook ; aucun réseau marché, stockage réel, export, runtime ou déploiement.
+- OPEN — parent autonome documentaire ; V20 décision opérateur explicite SCOPE_AND_STEWARDSHIP_PAPER_APPROVED : Trading Lab evidence-only consommateur principal fonctionnel et Data Center steward descriptif du contrat candidat, approuvés sur papier. B_DESIGN_ONLY_APPROVED conservée ; classe/version market_cost_evidence.v0 candidate, adoption produit, attache et autorité opérationnelle non approuvées. Parent OWNIT autonome GO_PARENT, child unique hérite branche, attache HOLD ; Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. Divergence d'index à batch dédié ultérieur. 18 gates non levés (dernier contrôle V17), DQ0 HOLD, H01_EMAIL/D01 ACK_VERIFIED dernier contrôle V17, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED, D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; aucun recontrôle support/source externe V20. NO GO achat, HOLD playbook ; aucun réseau marché, stockage réel, export, runtime ou déploiement.
 - Branche : `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01` ; base : `sot/mainline`.
 - Cible : audit et préparation d'une méthode de challenge OWNIT, tests avant toute décision financière.
-- NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_GOVERNANCE_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V19 livrée documentaire, aucun V20 automatique.
-- NEXT_ATTACH_TARGET : PF_PERF_ENGINE_TRADING_LAB / MT_PERF_ENGINE_TRADING_LAB / MPP_PERF_ENGINE_TRADING_LAB evidence-only primaire fonctionnel candidat ; Data Center steward secondaire descriptif (pas de double attache). SELECTED_FUNCTIONAL_PENDING_FORMAL_SCOPE, attache HOLD ; scope OWNIT complet hors preuve à arbitrer. Student CLOSED_FINAL, host UNASSIGNED.
+- NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V20 décision documentaire enregistrée, aucun V21 automatique.
+- NEXT_ATTACH_TARGET : PF_PERF_ENGINE_TRADING_LAB / MT_PERF_ENGINE_TRADING_LAB / MPP_PERF_ENGINE_TRADING_LAB : référence fonctionnelle evidence-only approuvée sur papier ; Data Center steward secondaire descriptif approuvé sur papier. NO_STRUCTURAL_ATTACHMENT_AUTHORIZED, HOLD ; parent OWNIT autonome, aucune promotion, aucun nouveau GO. Student CLOSED_FINAL, host UNASSIGNED.
 - Reprise : [PARENT_STATE.md](../../chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md).
 - Agrégation globale pending ; divergence de dossiers/indices à batch dédié ; aucune promotion implicite.

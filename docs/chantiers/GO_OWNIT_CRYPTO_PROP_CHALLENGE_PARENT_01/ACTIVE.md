@@ -22,11 +22,10 @@ links:
   - docs/index/inbox/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.md
 ---
 
-
 # ACTIVE
 
-- Parent OPEN ; child unique OPEN/BLOCKED, `GO_OWNIT_CRYPTO_RULES_AUDIT_01`.
-- V19 revue de gouvernance documentaire livrée, 22/22 transitions synthétiques et 3/3 empreintes V18 conformes ; B_DESIGN_ONLY_APPROVED conservée. Trading Lab evidence-only primaire fonctionnel proposé, Data Center steward secondaire descriptif candidat ; contrat market_cost_evidence.v0, scope et attache formelle non approuvés, divergence index global à arbitrer séparément. GO_PARENT, attache HOLD, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. 18 gates non levés (dernier contrôle V17), DQ0 HOLD, H01_EMAIL/D01 ACK_VERIFIED dernier contrôle V17, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED, D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; aucun recontrôle support en V19. NO GO achat, HOLD playbook ; aucun réseau marché, stockage réel, export, runtime ou déploiement.
-- NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_GOVERNANCE_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V19 livrée documentaire, aucun V20 automatique.
-- [PARENT_STATE.md](PARENT_STATE.md), [V19](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/38_V19_FORMAL_GOVERNANCE_REVIEW.md), [arbitrage](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/39_V19_GOVERNANCE_ARBITRATION.json), [politique](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/40_V19_TRUST_TRANSITION_POLICY.md).
-- Attendre preuve ou décision explicite de gouvernance, pas de promotion/répétition implicite.
+- Parent autonome OPEN ; child unique OPEN/BLOCKED, `GO_OWNIT_CRYPTO_RULES_AUDIT_01`.
+- V20 décision opérateur explicite SCOPE_AND_STEWARDSHIP_PAPER_APPROVED : Trading Lab evidence-only consommateur principal fonctionnel et Data Center steward descriptif du contrat candidat, approuvés sur papier. B_DESIGN_ONLY_APPROVED conservée ; classe/version market_cost_evidence.v0 candidate, adoption produit, attache et autorité opérationnelle non approuvées. Parent OWNIT autonome GO_PARENT, child unique hérite branche, attache HOLD ; Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. Divergence d'index à batch dédié ultérieur. 18 gates non levés (dernier contrôle V17), DQ0 HOLD, H01_EMAIL/D01 ACK_VERIFIED dernier contrôle V17, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED, D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; aucun recontrôle support/source externe V20. NO GO achat, HOLD playbook ; aucun réseau marché, stockage réel, export, runtime ou déploiement.
+- NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V20 décision documentaire enregistrée, aucun V21 automatique.
+- [PARENT_STATE.md](PARENT_STATE.md), [V20](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/41_V20_SCOPE_OWNERSHIP_DECISION.md), [décision JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/42_V20_DECISION_STATE.json).
+- Attendre preuve substantielle ; ne pas réouvrir le scope approuvé sans raison explicite.

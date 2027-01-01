@@ -24,7 +24,9 @@ links:
 
 # Audit OWNIT — rapport V3.0 (lecture officielle détaillée)
 
-> **État V19 prioritaire :** revue de gouvernance sur papier livrée ; aucune adoption/attache/droit/activation, 18 gates non levés. Supports et sources externes non reconsultés en V19 (dernier contrôle V17), aucune relance. [V19](38_V19_FORMAL_GOVERNANCE_REVIEW.md), [arbitrage](39_V19_GOVERNANCE_ARBITRATION.json), [politique](40_V19_TRUST_TRANSITION_POLICY.md). NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_GOVERNANCE_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V19 livrée documentaire, aucun V20 automatique.
+> **État V20 prioritaire :** scope Trading Lab evidence-only et Data Center steward approuvés sur papier, parent OWNIT autonome ; aucune adoption, attache, droit ni activation. 18 gates non levés, aucun recontrôle support/source externe en V20 (dernier contrôle V17), aucune relance. [V20](41_V20_SCOPE_OWNERSHIP_DECISION.md), [décision JSON](42_V20_DECISION_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V20 décision documentaire enregistrée, aucun V21 automatique.
+
+> **État V19 historique :** revue de gouvernance sur papier livrée ; aucune adoption/attache/droit/activation, 18 gates non levés. Supports et sources externes non reconsultés en V19 (dernier contrôle V17), aucune relance. [V19](38_V19_FORMAL_GOVERNANCE_REVIEW.md), [arbitrage](39_V19_GOVERNANCE_ARBITRATION.json), [politique](40_V19_TRUST_TRANSITION_POLICY.md). NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_GOVERNANCE_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V19 livrée documentaire, aucun V20 automatique.
 
 > **État V18 historique :** V18 : option B conception approuvée ; vue candidate et reçu synthétique qualifiés (45/45 + 7/7, 50/50 régression), aucun droit ou gate changé. [V18](33_V18_EVIDENCE_CONTRACT_DESIGN.md), [état décision](37_V18_DECISION_STATE.json).
 

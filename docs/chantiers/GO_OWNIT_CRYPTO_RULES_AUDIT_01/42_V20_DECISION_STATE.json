@@ -1,0 +1,209 @@
+{
+  "schema_version": "ownit_scope_ownership_decision.v20",
+  "date": "2026-12-31",
+  "base_commit": "2276afe6716227a1c4764d99478aeeb79a465512",
+  "go_id": "GO_OWNIT_CRYPTO_RULES_AUDIT_01",
+  "operator_decision": "SCOPE_AND_STEWARDSHIP_PAPER_APPROVED",
+  "operator_decision_evidence": "GO V20 — J'approuve sur papier le périmètre evidence-only Trading Lab et Data Center comme steward du contrat. Maintenir les 18 gates, le parent OWNIT autonome et toutes les interdictions opérationnelles.",
+  "authority_scope": "OPERATOR_DOCUMENTARY_ONLY_NOT_PRODUCT_OWNER_SIGNOFF",
+  "previous_decision": "B_DESIGN_ONLY_APPROVED",
+  "scope_approved_on_paper": true,
+  "stewardship_approved_on_paper": true,
+  "formal_contract_adoption": false,
+  "product_owner_signoff": false,
+  "contract": {
+    "class": "market_cost_evidence.v0",
+    "view_version": "0.1",
+    "input_envelope_version": "0.3",
+    "formal": false
+  },
+  "structure": {
+    "current_role": "GO_PARENT",
+    "parent_autonomous": true,
+    "parent_id": "GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01",
+    "parent_pf_id": null,
+    "parent_master_target_id": null,
+    "parent_master_project_plan_id": null,
+    "child_role": "GO_CHILD_ATTACHED_TO_PARENT",
+    "child_go_id": "GO_OWNIT_CRYPTO_RULES_AUDIT_01",
+    "child_parent_id": "GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01",
+    "branch": "go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01",
+    "primary_functional": {
+      "pf": "PF_PERF_ENGINE_TRADING_LAB",
+      "mt": "MT_PERF_ENGINE_TRADING_LAB",
+      "mpp": "MPP_PERF_ENGINE_TRADING_LAB",
+      "parent": "GO_OPT_TRADING_PERF_ENGINE_TRADING_LAB_PARENT_OPEN_01",
+      "scope": "evidence-only",
+      "status": "OPERATOR_PAPER_APPROVED_NOT_ATTACHED",
+      "structural_attachment": false
+    },
+    "secondary_steward": {
+      "pf": "PF_DATA_CENTER",
+      "mt": "MT_DATA_CENTER_NORMALIZED_REGISTRY",
+      "mpp": "MPP_DATA_CENTER_NORMALIZED_REGISTRY",
+      "parent": "GO_OPT_TRADING_DATA_CENTER_PARENT_OPEN_01",
+      "role": "contract steward and neutral producer/consumer view",
+      "structural_attachment": false,
+      "status": "OPERATOR_PAPER_APPROVED_NOT_ATTACHED",
+      "operational_steward_activation": false
+    },
+    "attachment": "HOLD",
+    "full_parent_scope_fit": false,
+    "global_index_discrepancy": "OPEN_DEDICATED_BATCH_ONLY",
+    "global_index_modified": false
+  },
+  "gates": {
+    "last_review": "V17",
+    "total": 18,
+    "cleared": 0,
+    "register": "31_V17_GATE_REGISTER.json",
+    "status_by_id": {
+      "G01": "OPEN",
+      "G02": "OPEN",
+      "G03": "OPEN",
+      "G04": "OPEN",
+      "G05": "OPEN",
+      "G06": "OPEN",
+      "G07": "OPEN",
+      "G08": "OPEN",
+      "G09": "OPEN",
+      "DQ0-R01": "OPEN",
+      "DQ0-R02": "UNVERIFIED",
+      "DQ0-R03": "DOC_SUPPORTED_ONLY",
+      "DQ0-R04": "RIGHTS_UNVERIFIED",
+      "DQ0-R05": "RIGHTS_UNVERIFIED",
+      "DQ0-R06": "RIGHTS_UNVERIFIED",
+      "DQ0-R07": "RIGHTS_UNVERIFIED",
+      "DQ0-R08": "OPEN",
+      "DQ0-R09": "DOC_SUPPORTED_CAPACITY_NOT_RUN"
+    },
+    "dq0": "HOLD",
+    "no_go_purchase": true,
+    "hold_playbook": true
+  },
+  "support_last_review": "V17",
+  "support": {
+    "H01_EMAIL": "ACK_VERIFIED",
+    "D01": "ACK_VERIFIED",
+    "H01_ZENDESK_FORM": "BLOCKED_REQUIRED_WALLET_NOT_SUBMITTED",
+    "D02": "REPORTÉ_NON_COMPLET",
+    "D03": "NO_NEW_EVIDENCE",
+    "D04": "NO_NEW_EVIDENCE"
+  },
+  "host": "UNASSIGNED",
+  "capacity": "NOT_RUN",
+  "student": "CLOSED_FINAL",
+  "permissions": {
+    "market_network": false,
+    "real_storage": false,
+    "export": false,
+    "runtime": false,
+    "attach": false,
+    "mpp_or_registry_write": false,
+    "financial_action": false,
+    "support_resend": false,
+    "contract_adoption": false,
+    "global_index_write": false,
+    "implementation": false,
+    "playbook": false,
+    "real_data_consume": false,
+    "structural_attachment": false,
+    "operational_steward_activation": false,
+    "new_go": false,
+    "merge": false,
+    "pr": false,
+    "backtest": false,
+    "deploy": false,
+    "allocation": false,
+    "wallet": false
+  },
+  "policy": {
+    "source": "40_V19_TRUST_TRANSITION_POLICY.md",
+    "baseline": "39_V19_GOVERNANCE_ARBITRATION.json",
+    "status": "DOCUMENTARY_SYNTHETIC_NOT_RUNTIME_ACL",
+    "current_inputs": {
+      "review_authorized": true,
+      "design_approved": true,
+      "governance_approved": false,
+      "scope_approved": true,
+      "attachment_authorized": false,
+      "rights_verified": false,
+      "implementation_authorized": false,
+      "acceptance_pass": false,
+      "runtime_authorized": false,
+      "receipt_verified": false,
+      "cutoff_verified": false,
+      "ownit_gates_verified": false,
+      "financial_authorized": false,
+      "export_authorized": false,
+      "export_rights_verified": false,
+      "revoked": false
+    },
+    "current_decisions": {
+      "REVIEW": true,
+      "ATTACH": false,
+      "IMPLEMENT": false,
+      "COLLECT": false,
+      "CONSUME": false,
+      "EXPORT": false,
+      "FINANCIAL": false
+    },
+    "delta": {
+      "scope_approved": [
+        false,
+        true
+      ]
+    },
+    "scope_approved_meaning": "Operator paper approval of the functional scope only; not authority to attach or adopt a contract.",
+    "validation": {
+      "v19_replay_total": 22,
+      "v19_replay_pass": 22,
+      "v20_actions_checked": 7,
+      "v20_actions_matching_v19": 7,
+      "operational_actions_allowed": 0
+    }
+  },
+  "resume": {
+    "status": "WAIT_SUBSTANTIVE_EVIDENCE",
+    "same_child": true,
+    "open_new_go": false,
+    "automatic_v21": false,
+    "triggers": [
+      "SUBSTANTIVE_H01_OR_D01_RESPONSE",
+      "AUTHORIZED_INDEPENDENT_PRIMARY_EVIDENCE"
+    ],
+    "non_triggers": [
+      "ACK_ONLY",
+      "TIME_ELAPSED",
+      "REPEAT_WITHOUT_NEW_EVIDENCE",
+      "SCOPE_PAPER_APPROVAL_ALREADY_RECORDED"
+    ],
+    "separate_decision_required": [
+      "FORMAL_CONTRACT_ADOPTION_AND_PRODUCT_OWNER_SIGNOFF",
+      "ANY_STRUCTURAL_CHANGE",
+      "ANY_IMPLEMENTATION_OR_RUNTIME",
+      "GLOBAL_INDEX_RECONCILIATION"
+    ],
+    "next_action": "Qualify substantive evidence against affected gates, no automatic lifting; any bounded recheck of inbox or new primary source must be explicitly targeted. No resend."
+  },
+  "file_scope_incremental": [
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/ACTIVE.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/BRANCH_STATE.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/DECISIONS.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/GAP_INDEXATION.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/INDEX_PATCH.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/NEXT.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/03_SOURCE_REGISTER.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/04_REMAINING_GAPS.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/07_DUE_DILIGENCE_FOLLOWUP.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/41_V20_SCOPE_OWNERSHIP_DECISION.md",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/42_V20_DECISION_STATE.json",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/FILE_SCOPE.txt",
+    "docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/NEXT.md",
+    "docs/index/inbox/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.md",
+    "docs/index/inbox/GO_OWNIT_CRYPTO_RULES_AUDIT_01.md"
+  ],
+  "cumulative_file_scope_count": 57
+}

@@ -22,17 +22,16 @@ links:
   - docs/index/inbox/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.md
 ---
 
-
 # INDEX_PATCH — candidat pour agrégation
 
 Statut : préparé, non appliqué aux index globaux.
 - GO_ID : `GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`
-- rôle : GO_PARENT
-- statut : OPEN — child OPEN/BLOCKED ; V19 revue de gouvernance documentaire livrée, 22/22 transitions synthétiques et 3/3 empreintes V18 conformes ; B_DESIGN_ONLY_APPROVED conservée. Trading Lab evidence-only primaire fonctionnel proposé, Data Center steward secondaire descriptif candidat ; contrat market_cost_evidence.v0, scope et attache formelle non approuvés, divergence index global à arbitrer séparément. GO_PARENT, attache HOLD, Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. 18 gates non levés (dernier contrôle V17), DQ0 HOLD, H01_EMAIL/D01 ACK_VERIFIED dernier contrôle V17, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED, D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; aucun recontrôle support en V19. NO GO achat, HOLD playbook ; aucun réseau marché, stockage réel, export, runtime ou déploiement.
+- rôle : GO_PARENT autonome
+- statut : OPEN — child OPEN/BLOCKED ; V20 décision opérateur explicite SCOPE_AND_STEWARDSHIP_PAPER_APPROVED : Trading Lab evidence-only consommateur principal fonctionnel et Data Center steward descriptif du contrat candidat, approuvés sur papier. B_DESIGN_ONLY_APPROVED conservée ; classe/version market_cost_evidence.v0 candidate, adoption produit, attache et autorité opérationnelle non approuvées. Parent OWNIT autonome GO_PARENT, child unique hérite branche, attache HOLD ; Student CLOSED_FINAL, host UNASSIGNED, capacité NOT_RUN. Divergence d'index à batch dédié ultérieur. 18 gates non levés (dernier contrôle V17), DQ0 HOLD, H01_EMAIL/D01 ACK_VERIFIED dernier contrôle V17, H01_ZENDESK_FORM BLOCKED_REQUIRED_WALLET/NOT_SUBMITTED, D02 AMF NON COMPLET/REPORTÉ, D03/D04 sans preuve nouvelle ; aucun recontrôle support/source externe V20. NO GO achat, HOLD playbook ; aucun réseau marché, stockage réel, export, runtime ou déploiement.
 - cible : méthode de challenge OWNIT qualifiée en simulation + suivi conditionnel funded/payout
-- NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_GOVERNANCE_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V19 livrée documentaire, aucun V20 automatique.
-- référence : [cadrage](01_cadrage_parent.md), [PARENT_STATE](PARENT_STATE.md), [V19](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/38_V19_FORMAL_GOVERNANCE_REVIEW.md), [arbitrage](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/39_V19_GOVERNANCE_ARBITRATION.json), [politique](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/40_V19_TRUST_TRANSITION_POLICY.md).
+- NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V20 décision documentaire enregistrée, aucun V21 automatique.
+- référence : [cadrage](01_cadrage_parent.md), [PARENT_STATE](PARENT_STATE.md), [V20](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/41_V20_SCOPE_OWNERSHIP_DECISION.md), [décision JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/42_V20_DECISION_STATE.json).
 - branche : `go/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01`
-- NEXT_ATTACH_TARGET : PF_PERF_ENGINE_TRADING_LAB / MT_PERF_ENGINE_TRADING_LAB / MPP_PERF_ENGINE_TRADING_LAB evidence-only primaire fonctionnel candidat ; Data Center steward secondaire descriptif (pas de double attache). SELECTED_FUNCTIONAL_PENDING_FORMAL_SCOPE, attache HOLD ; scope OWNIT complet hors preuve à arbitrer. Student CLOSED_FINAL, host UNASSIGNED.
-- GO_INDEX / ACTIVE_STREAMS / REPRISE / NEXT_GO_CANDIDATES : divergence déclarative vs dossiers _PARENT_OPEN_01 existants à qualifier dans un batch global séparé ; BRANCH_STATE global à revoir si requis. Ne pas créer de doublon ni modifier les index ici.
+- NEXT_ATTACH_TARGET : PF_PERF_ENGINE_TRADING_LAB / MT_PERF_ENGINE_TRADING_LAB / MPP_PERF_ENGINE_TRADING_LAB : référence fonctionnelle evidence-only approuvée sur papier ; Data Center steward secondaire descriptif approuvé sur papier. NO_STRUCTURAL_ATTACHMENT_AUTHORIZED, HOLD ; parent OWNIT autonome, aucune promotion, aucun nouveau GO. Student CLOSED_FINAL, host UNASSIGNED.
+- GO_INDEX / ACTIVE_STREAMS / REPRISE / NEXT_GO_CANDIDATES : divergence V19 à qualifier dans un batch global séparé après autorisation explicite ; BRANCH_STATE global à revoir si requis. Aucun doublon ni agrégation implicite.
 - L'inbox atomique est `docs/index/inbox/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01.md`.

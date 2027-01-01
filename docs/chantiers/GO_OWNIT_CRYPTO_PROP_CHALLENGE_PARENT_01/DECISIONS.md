@@ -24,7 +24,9 @@ links:
 
 # DECISIONS
 
-> **État V19 prioritaire :** revue documentaire autorisée et livrée ; proposition de responsabilités/scope, aucune adoption, attache ou droit approuvé. [V19](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/38_V19_FORMAL_GOVERNANCE_REVIEW.md), [arbitrage](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/39_V19_GOVERNANCE_ARBITRATION.json), [politique](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/40_V19_TRUST_TRANSITION_POLICY.md). NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_GOVERNANCE_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V19 livrée documentaire, aucun V20 automatique.
+> **État V20 prioritaire :** scope evidence-only et steward Data Center explicitement approuvés sur papier ; parent autonome, aucune autre autorisation. [V20](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/41_V20_SCOPE_OWNERSHIP_DECISION.md), [décision JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/42_V20_DECISION_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V20 décision documentaire enregistrée, aucun V21 automatique.
+
+> **État V19 historique :** revue documentaire autorisée et livrée ; proposition de responsabilités/scope, aucune adoption, attache ou droit approuvé. [V19](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/38_V19_FORMAL_GOVERNANCE_REVIEW.md), [arbitrage](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/39_V19_GOVERNANCE_ARBITRATION.json), [politique](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/40_V19_TRUST_TRANSITION_POLICY.md). NEXT_GO : WAIT_EVIDENCE_OR_EXPLICIT_GOVERNANCE_DECISION — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V19 livrée documentaire, aucun V20 automatique.
 
 > **État V18 historique :** Option B_DESIGN_ONLY_APPROVED par l'opérateur en V18. [Rapport](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/33_V18_EVIDENCE_CONTRACT_DESIGN.md), [état de décision](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/37_V18_DECISION_STATE.json). Aucune approbation de contrat formel/attache/droits ; gates inchangés.
 
@@ -64,5 +66,6 @@ links:
 | 2026-12-31 | V17 : relecture 18 gates, zéro levé ; 50/50 V16 rejoués à l'identique. A attente effective ; B conception seule soumise à arbitrage ; pause conditionnelle sur nouvelle preuve/décision. | DOCUMENTÉ / OPEN-BLOCKED / DÉCISION EN ATTENTE |
 | 2026-12-31 | V18 : option B conception documentaire approuvée explicitement ; vue evidence-only 0.1 et reçu de test sur V16 0.3, 45/45 + 7/7, régression 50/50. Aucun registre, MPP, attache ou machine modifié ; pause jusqu'à preuve ou revue formelle autorisée. | CONCEPTION APPROUVÉE / CONTRAT FORMEL HOLD |
 | 2026-12-31 | V19 : revue et arbitrage sur papier, primaire evidence-only Trading Lab, steward secondaire Data Center ; 22/22 transitions, divergence index à batch dédié. | DOCUMENTÉ / ARBITRAGE EN ATTENTE |
+| 2026-12-31 | V20 : opérateur approuve sur papier Trading Lab evidence-only et Data Center steward ; parent autonome, 18 gates et toutes interdictions maintenus. | SCOPE_AND_STEWARDSHIP_PAPER_APPROVED / ATTACHE HOLD |
 
 Invariants : ne pas confondre plan, hypothèses et performance prouvée ; aucune opération financière ; aucune clé/seed ; pas de martingale ou achat automatique ; ne pas modifier la fiche initiale.
