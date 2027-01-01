@@ -15,7 +15,7 @@ topic_keys:
   - rules_audit
 surface: chantier
 source_kind: canonical
-updated_at: 2026-12-31
+updated_at: 2027-01-01
 links:
   - docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md
   - docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/00_INITIAL_PROJECT_DOC.md
@@ -24,7 +24,9 @@ links:
 
 # 15_REMAINING_GAP / 16_TODO — V17 (registre Gxx historique conservé)
 
-> **État V23 prioritaire :** D03 partiel, S70 quatre captures opérateur : 5K nouveau prix affiché 24,50/49 $, 10K/règles corroborés ; G01/G03/G04/G08 ouverts, 18 non levés. D04 V22 partiel G09 P0, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V23](47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](48_V23_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V23 D03 preuves UI partielles enregistrées, attendre checkout préconfirmation expurgé et conditions, D04 partiel, D02 reportée ; aucun V24 automatique.
+> **État V24 prioritaire :** D03 PARTIAL_CHECKOUT_TERMS_CORROBORATED_NO_CLOSURE ; S71/E11 5K checkout 24,50 $ après remise, S72–S73 Terms/Rulebook/Choose/Claim relus ; G01/G03/G04/G08 OPEN, 18 non levés, G09 V22, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](50_V24_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V24 D03 checkout 5K et Terms documentés, attendre clauses funded/Risk Disclosure, réconciliation refund/activation et conditions/frais de paiement ; D04 partiel, D02 reportée ; aucun V25 automatique.
+
+> **État V23 historique (supplanté par V24) :** D03 partiel, S70 quatre captures opérateur : 5K nouveau prix affiché 24,50/49 $, 10K/règles corroborés ; G01/G03/G04/G08 ouverts, 18 non levés. D04 V22 partiel G09 P0, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V23](47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](48_V23_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V23 D03 preuves UI partielles enregistrées, attendre checkout préconfirmation expurgé et conditions, D04 partiel, D02 reportée ; aucun V24 automatique.
 
 > **État V22 historique :** D04 partiellement établi, S60–S69 : programme/autorité/rotation et statut non vérifié, registre primaire et actes ; audit indépendant, garde et solvabilité non démontrés, G09 P0 OPEN, 18 non levés. DQ0 HOLD, D02 reportée, D03 en attente ; pas de relance/runtime. [V22](45_V22_D04_INDEPENDENT_SECURITY_AUDIT.md), [état JSON](46_V22_D04_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V22 D04 preuves spécifiques partielles enregistrées, G09 P0 maintenu, D03 capture expurgée préconfirmation recommandée, D02 reste reportée ; aucun V23 automatique.
 
@@ -109,3 +111,12 @@ G09 P0 OPEN, preuve partielle substantielle de programme, autorité, historique,
 - G08 : OPEN. Nouveau prix 5K affiché 24,50 $ contre 49 $, 10K affiché 47,50 $ contre 95 $ reconfirmé, remise 50 % première évaluation sur les deux ; capture avant Continue seulement. Devise, taxes, conversion/frais, conditions promotionnelles/expiration, total effectivement payable inconnus. Action : Attendre récapitulatif expurgé préconfirmation et liens vers clauses datées, uniquement si accessible sans compte/login, wallet, acceptation, signature ou paiement.
 
 [V23](47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](48_V23_D03_EVIDENCE_STATE.json). 18 gates non levés, D04 V22 inchangée. NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V23 D03 preuves UI partielles enregistrées, attendre checkout préconfirmation expurgé et conditions, D04 partiel, D02 reportée ; aucun V24 automatique.
+
+## Actualisation V24 — 01-01-2027
+| Gate | Qualification V24 | Reste nécessaire (critères V17 inchangés) | État |
+|---|---|---|---|
+| G01 P0 | §6 distingue le Trader Program ; offre non automatique, contrat distinct. Capture n'affiche que Terms/Privacy Policy. | Accord funded et Risk Disclosure datés, applicabilité avant achat, droit/refus de payout et litiges. | OPEN |
+| G03 P0 | Checkout rétractation 14j jusqu'au trading ; §11 précise Consumer, premier trade, notification e-mail et remboursement ; §3.12 exclut par défaut sauf exception. Choose/Claim promettent retour de fee au premier payout ; Rulebook Refunds ne décrit que rétractation. | Réconciliation écrite ; procédure, montant (fee remisée ou autre), premier payout admissible, ordre/fill, exclusions, portée Québec. | OPEN |
+| G04 P0 | §5.7.3 activation 30j, possibilité demande de réactivation sous six mois après suspension ; §12.2.3 90j et perte persistante 8–10 % ; §12.2.4 résiliation sans motif ; §14 modifications. Rulebook : fill 90j et exception position ouverte, règles figées à achat ; évaluation sans délai de réussite distincte. | Harmoniser déclencheurs, exceptions, plafond 8 %, règle de modification et résiliation, portée et version. | OPEN |
+| G08 P1 | Checkout 5K affiche total net 24,50 $, 50 %, devise USD d'après Terms §3.7 et taxes dues par OWNIT incluses §3.9 ; frais transaction/conversion possibles §3.8. | Frais réellement applicables, montant net à transférer, éligibilité/durée remise, version applicable, 10K non confirmé au checkout si retenu. Aucun paiement pour obtenir preuve. | OPEN |
+[V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](50_V24_D03_EVIDENCE_STATE.json).

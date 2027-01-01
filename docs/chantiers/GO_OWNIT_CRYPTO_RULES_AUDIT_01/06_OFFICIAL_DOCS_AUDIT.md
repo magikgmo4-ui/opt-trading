@@ -15,7 +15,7 @@ topic_keys:
   - rules_audit
 surface: chantier
 source_kind: canonical
-updated_at: 2026-12-31
+updated_at: 2027-01-01
 links:
   - docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md
   - docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/00_INITIAL_PROJECT_DOC.md
@@ -23,6 +23,8 @@ links:
 ---
 
 # Audit détaillé des documents officiels — V3
+
+> **État V24 prioritaire :** D03 PARTIAL_CHECKOUT_TERMS_CORROBORATED_NO_CLOSURE ; S71/E11 5K checkout 24,50 $ après remise, S72–S73 Terms/Rulebook/Choose/Claim relus ; G01/G03/G04/G08 OPEN, 18 non levés, G09 V22, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](50_V24_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V24 D03 checkout 5K et Terms documentés, attendre clauses funded/Risk Disclosure, réconciliation refund/activation et conditions/frais de paiement ; D04 partiel, D02 reportée ; aucun V25 automatique.
 
 Consultation publique le 31 décembre 2026, Montréal. Les pages officielles ont été ouvertes via leur navigation documentaire ; conditions d'utilisation datées du 7 septembre 2026. Aucune connexion, acceptation contractuelle, commande, transaction ni prise de contact. Les IDs S17–S29 renvoient au [registre des sources](03_SOURCE_REGISTER.md). Synthèse et interprétation, pas une reproduction du contrat ni un avis juridique.
 
@@ -98,3 +100,7 @@ S29 AMF : documentation publique et listes consultées, aucune approbation OWNIT
 
 
 > Addendum V4 (31-12-2026) : lien S21 corrigé dans le [registre](03_SOURCE_REGISTER.md) : /trading/funding est la page de transition funded ; funding horaire documenté dans Fees, Perps and CFDs et FAQ. Le suivi de la demande support expédiée, des pièces non publiques et de la demande AMF non soumise figure dans [07_DUE_DILIGENCE_FOLLOWUP.md](07_DUE_DILIGENCE_FOLLOWUP.md). Pas de changement de règle ni fermeture de gap sans preuve.
+
+## Actualisation V24 — 01-01-2027
+S72 relecture du Terms S17 daté 7 septembre 2026 et S73 Rulebook/Choose/Claim au 01-01-2027. §§3.7–3.9 devise USD, taxes dues par OWNIT incluses, frais paiement/conversion possibles ; §§3.12/11 refund non automatique, rétractation Consumer 14j avant premier trade ; §§5.7.3/12/14 activation 30j, renouvellement six mois après suspension, inactivité 90j et résiliations/modifications ; §6 accord funded distinct et offre non garantie ; §19.4 priorité du texte Terms. Le Rulebook réfère au fill et maintient règles à achat ; Choose et Claim annoncent remboursement premier payout, rubrique Refunds Rulebook traite seulement rétractation. Contradictions V3 maintenues. Pas d'avis juridique Québec ni d'acceptation ; dossier détaillé V24.
+[V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](50_V24_D03_EVIDENCE_STATE.json).

@@ -15,7 +15,7 @@ topic_keys:
   - rules_audit
 surface: chantier
 source_kind: canonical
-updated_at: 2026-12-31
+updated_at: 2027-01-01
 links:
   - docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md
   - docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/00_INITIAL_PROJECT_DOC.md
@@ -24,7 +24,9 @@ links:
 
 # Audit V4 — suivi des recommandations et demandes d'éclaircissement
 
-> **État V23 prioritaire :** D03 partiel, S70 quatre captures opérateur : 5K nouveau prix affiché 24,50/49 $, 10K/règles corroborés ; G01/G03/G04/G08 ouverts, 18 non levés. D04 V22 partiel G09 P0, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V23](47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](48_V23_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V23 D03 preuves UI partielles enregistrées, attendre checkout préconfirmation expurgé et conditions, D04 partiel, D02 reportée ; aucun V24 automatique.
+> **État V24 prioritaire :** D03 PARTIAL_CHECKOUT_TERMS_CORROBORATED_NO_CLOSURE ; S71/E11 5K checkout 24,50 $ après remise, S72–S73 Terms/Rulebook/Choose/Claim relus ; G01/G03/G04/G08 OPEN, 18 non levés, G09 V22, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](50_V24_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V24 D03 checkout 5K et Terms documentés, attendre clauses funded/Risk Disclosure, réconciliation refund/activation et conditions/frais de paiement ; D04 partiel, D02 reportée ; aucun V25 automatique.
+
+> **État V23 historique (supplanté par V24) :** D03 partiel, S70 quatre captures opérateur : 5K nouveau prix affiché 24,50/49 $, 10K/règles corroborés ; G01/G03/G04/G08 ouverts, 18 non levés. D04 V22 partiel G09 P0, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V23](47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](48_V23_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V23 D03 preuves UI partielles enregistrées, attendre checkout préconfirmation expurgé et conditions, D04 partiel, D02 reportée ; aucun V24 automatique.
 
 > **État V22 historique :** D04 partiellement établi, S60–S69 : programme/autorité/rotation et statut non vérifié, registre primaire et actes ; audit indépendant, garde et solvabilité non démontrés, G09 P0 OPEN, 18 non levés. DQ0 HOLD, D02 reportée, D03 en attente ; pas de relance/runtime. [V22](45_V22_D04_INDEPENDENT_SECURITY_AUDIT.md), [état JSON](46_V22_D04_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V22 D04 preuves spécifiques partielles enregistrées, G09 P0 maintenu, D03 capture expurgée préconfirmation recommandée, D02 reste reportée ; aucun V23 automatique.
 
@@ -198,3 +200,9 @@ D04 = PARTIAL_SUBSTANTIVE_EVIDENCE_NO_CLOSURE ; nouvelles pièces S60–S69 (pro
 
 ## V23 — D03 audit préachat partiel
 D03 = PARTIAL_APP_EVIDENCE_NO_CHECKOUT ; S70 E07–E10, prix affiché nouveau 5K, 10K/règles corroborés ; ni prix total ni clauses funded/Risk Disclosure/rétractation/activation. G01/G03/G04/G08 OPEN. D04 V22 partielle G09 OPEN ; D02 reportée, D01/H01 dernier contrôle enregistré post-V20 (pas de boîte vérifiée en V23) ; aucune relance. [V23](47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](48_V23_D03_EVIDENCE_STATE.json).
+
+## Actualisation V24 — 01-01-2027
+D03 PARTIAL_CHECKOUT_TERMS_CORROBORATED_NO_CLOSURE ; S71/E11 5K checkout 24,50 $ après remise, S72–S73 Terms/Rulebook/Choose/Claim relus ; G01/G03/G04/G08 OPEN, 18 non levés, G09 V22, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime.
+1. D03 : capture préconfirmation 5K acquise. Attendre documents funded/Risk Disclosure applicables, clarification refund base remisée/conditions et garanties, activation/inactivité/modifications, confirmation frais de paiement/conversion, durée/éligibilité remise ; 10K reste prix d'affichage, pas de checkout. Uniquement pièces publiques ou transmises sans engagement ; ne pas cocher les cases ni choisir un moyen de paiement si l'effet est incertain ; arrêt avant compte/login, wallet, signature, acceptation et paiement. Aucun achat pour révéler des pièces.
+D01/H01 dernier contrôle CHECK_POST_V20_SUPPORT_01, non recontrôlés ; D04 V22 inchangé et D02 reportée. Attendre preuve de fond sans relance.
+[V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](50_V24_D03_EVIDENCE_STATE.json).

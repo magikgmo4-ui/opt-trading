@@ -15,7 +15,7 @@ topic_keys:
   - parent_continuity
 surface: chantier
 source_kind: canonical
-updated_at: 2026-12-31
+updated_at: 2027-01-01
 links:
   - docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/01_cadrage_parent.md
   - docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md
@@ -24,7 +24,9 @@ links:
 
 # DECISIONS
 
-> **État V23 prioritaire :** preuves UI S70 fournies par l'opérateur, D03 partiel ; 4 Gxx revus, 18 non levés, aucun achat ni choix compte, D04 V22 et décisions V20 intactes. [V23](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/48_V23_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V23 D03 preuves UI partielles enregistrées, attendre checkout préconfirmation expurgé et conditions, D04 partiel, D02 reportée ; aucun V24 automatique.
+> **État V24 prioritaire :** D03 PARTIAL_CHECKOUT_TERMS_CORROBORATED_NO_CLOSURE ; S71/E11 5K checkout 24,50 $ après remise, S72–S73 Terms/Rulebook/Choose/Claim relus ; G01/G03/G04/G08 OPEN, 18 non levés, G09 V22, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V24](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/50_V24_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V24 D03 checkout 5K et Terms documentés, attendre clauses funded/Risk Disclosure, réconciliation refund/activation et conditions/frais de paiement ; D04 partiel, D02 reportée ; aucun V25 automatique.
+
+> **État V23 historique (supplanté par V24) :** preuves UI S70 fournies par l'opérateur, D03 partiel ; 4 Gxx revus, 18 non levés, aucun achat ni choix compte, D04 V22 et décisions V20 intactes. [V23](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/48_V23_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V23 D03 preuves UI partielles enregistrées, attendre checkout préconfirmation expurgé et conditions, D04 partiel, D02 reportée ; aucun V24 automatique.
 
 > **État V22 historique :** audit D04 autorisé, preuves nouvelles spécifiques S60–S69, G09 P0 maintenu, aucun arbitrage de risque résiduel ni action opérationnelle. [V22](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/45_V22_D04_INDEPENDENT_SECURITY_AUDIT.md), [état JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/46_V22_D04_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V22 D04 preuves spécifiques partielles enregistrées, G09 P0 maintenu, D03 capture expurgée préconfirmation recommandée, D02 reste reportée ; aucun V23 automatique.
 
@@ -81,3 +83,7 @@ Décision V21 : revue documentaire autorisée, aucun droit, changement structure
 Décision V22 : consigner uniquement les preuves substantielles nouvelles ; aucune levée des 18 gates, aucune modification des décisions V20.
 
 Décision V23 : enregistrer uniquement données d'affichage et limites, aucun checkout final ni pièces contractuelles acquises ; tous gates maintenus.
+
+## Actualisation V24 — 01-01-2027
+Décision V24 : enregistrer le checkout 5K et les clauses recoupées ; critères V17, décisions V20 et 18 gates inchangés. Pas de choix de compte, de moyen de paiement ni acceptation ; reprise sur preuves substantielles.
+[V24](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](../GO_OWNIT_CRYPTO_RULES_AUDIT_01/50_V24_D03_EVIDENCE_STATE.json).

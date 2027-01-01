@@ -15,7 +15,7 @@ topic_keys:
   - app_evidence
 surface: chantier
 source_kind: canonical
-updated_at: 2026-12-31
+updated_at: 2027-01-01
 links:
   - docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/01_RULES_AUDIT_REPORT.md
   - docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/03_SOURCE_REGISTER.md
@@ -23,6 +23,8 @@ links:
 ---
 
 # S16 — preuves in-app OWNIT, révision V2
+
+> **État V24 prioritaire :** D03 PARTIAL_CHECKOUT_TERMS_CORROBORATED_NO_CLOSURE ; S71/E11 5K checkout 24,50 $ après remise, S72–S73 Terms/Rulebook/Choose/Claim relus ; G01/G03/G04/G08 OPEN, 18 non levés, G09 V22, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](50_V24_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V24 D03 checkout 5K et Terms documentés, attendre clauses funded/Risk Disclosure, réconciliation refund/activation et conditions/frais de paiement ; D04 partiel, D02 reportée ; aucun V25 automatique.
 
 Six captures fournies par l'utilisateur lors de la continuation du chantier. Date de réception : 2026-12-31 (Montréal) ; date/version de production de l'app inconnue. Les captures originales restent hors du dépôt public. Ce document en restitue les faits utiles, sans identifiants privés, images, ni lien privé. APP_CONFIRMED = information directement observée dans ces écrans, pas validation du contrat signé, éligibilité, disponibilité future ou paiement effectif.
 
@@ -76,3 +78,7 @@ Date de réception : 2026-12-31 (Montréal) ; production/version inconnues. Orig
 | E10 | Evaluation rules | Même résumé visible qu'E08 : 10/3/8, unlimited, best day 50 %, refund 100 % au premier payout. | Corroboration visuelle, pas quatrième jeu de règles distinct, pas d'égalité binaire présumée. |
 
 5K candidat d'affichage, non choisi ; 10K reconfirmé. Les valeurs de départ calculées par S16 (pas un nouveau recalcul contractuel) : cible 5500/11000, floor daily initial 4850/9700, floor global 4600/9200. Formules précédentes inchangées. Voir [V23](47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](48_V23_D03_EVIDENCE_STATE.json). Aucun checkout ni achat, 18 gates non levés.
+
+## Actualisation V24 — 01-01-2027
+S71/E11 — 4985.png, Confirm order 5K : prix 49,00 $, remise 50 % -24,50 $, total dû 24,50 $, fee annoncée 100 % remboursable, wallet ou transfert manuel USDC sans choix ; deux consentements non cochés (Terms/Privacy et début prestation au paiement/perte rétractation au trading). Date/version image non visibles. Terms S72 §3.7 USD, §3.8 frais possibles, §3.9 taxes dues à OWNIT incluses. Aucune transaction ni droit au refund prouvés, 10K checkout non observé. Aucune diffusion image originale.
+[V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](50_V24_D03_EVIDENCE_STATE.json).

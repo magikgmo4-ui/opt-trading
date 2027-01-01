@@ -15,7 +15,7 @@ topic_keys:
   - rules_audit
 surface: chantier
 source_kind: canonical
-updated_at: 2026-12-31
+updated_at: 2027-01-01
 links:
   - docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md
   - docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/00_INITIAL_PROJECT_DOC.md
@@ -24,7 +24,9 @@ links:
 
 # Sources et portée de preuve
 
-> **État V23 prioritaire :** D03 partiel, S70 quatre captures opérateur : 5K nouveau prix affiché 24,50/49 $, 10K/règles corroborés ; G01/G03/G04/G08 ouverts, 18 non levés. D04 V22 partiel G09 P0, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V23](47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](48_V23_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V23 D03 preuves UI partielles enregistrées, attendre checkout préconfirmation expurgé et conditions, D04 partiel, D02 reportée ; aucun V24 automatique.
+> **État V24 prioritaire :** D03 PARTIAL_CHECKOUT_TERMS_CORROBORATED_NO_CLOSURE ; S71/E11 5K checkout 24,50 $ après remise, S72–S73 Terms/Rulebook/Choose/Claim relus ; G01/G03/G04/G08 OPEN, 18 non levés, G09 V22, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](50_V24_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V24 D03 checkout 5K et Terms documentés, attendre clauses funded/Risk Disclosure, réconciliation refund/activation et conditions/frais de paiement ; D04 partiel, D02 reportée ; aucun V25 automatique.
+
+> **État V23 historique (supplanté par V24) :** D03 partiel, S70 quatre captures opérateur : 5K nouveau prix affiché 24,50/49 $, 10K/règles corroborés ; G01/G03/G04/G08 ouverts, 18 non levés. D04 V22 partiel G09 P0, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V23](47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](48_V23_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V23 D03 preuves UI partielles enregistrées, attendre checkout préconfirmation expurgé et conditions, D04 partiel, D02 reportée ; aucun V24 automatique.
 
 > **État V22 historique :** D04 partiellement établi, S60–S69 : programme/autorité/rotation et statut non vérifié, registre primaire et actes ; audit indépendant, garde et solvabilité non démontrés, G09 P0 OPEN, 18 non levés. DQ0 HOLD, D02 reportée, D03 en attente ; pas de relance/runtime. [V22](45_V22_D04_INDEPENDENT_SECURITY_AUDIT.md), [état JSON](46_V22_D04_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V22 D04 preuves spécifiques partielles enregistrées, G09 P0 maintenu, D03 capture expurgée préconfirmation recommandée, D02 reste reportée ; aucun V23 automatique.
 
@@ -151,3 +153,11 @@ S07 reconsultée : mêmes neuf paiements historiques. S60/S65 ne sont pas deux a
 | ID | Source | Qualification | Limite |
 |---|---|---|---|
 | S70 | [Quatre captures opérateur E07–E10](47_V23_D03_PRE_PURCHASE_AUDIT.md) ; [registre app](05_APP_EVALUATION_EVIDENCE.md) | UI : 5K nouvel affichage 24,50 $/49 $, 10K 47,50 $/95 $, remise première évaluation 50 %, règles 10/3/8, durée pour passer illimitée, best day 50 %, remboursement annoncé 100 % premier payout | Ne prouve pas prix final, devise, taxes, frais, expiration, contrat funded, Risk Disclosure, rétractation, activation/inactivité ; date/version de production inconnues. Originaux hors Git. |
+
+## Actualisation V24 — 01-01-2027
+| ID | Source / date de lecture ou réception | Portée | Limites |
+|---|---|---|---|
+| S71 | Capture E11 4985.png fournie le 01-01-2027, [V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md) | Checkout 5K : 49 $ - 24,50 $ = total 24,50 $, deux cases non cochées ; wallet ou manuel USDC | Pas de confirmation ni débit, date/version capture inconnues, aucun original dans Git ; frais/durée/éligibilité promotion et contrats complémentaires inconnus. |
+| S72 | [Terms of use](https://docs.ownit.xyz/appendix/terms-of-use), 07-09-2026 ; relus 01-01-2027 (S17) | USD, fiscalité/frais, rétractation, activation/inactivité et contrat funded séparé ; cohérence partielle | Texte fournisseur non accepté ; pas de preuve version incorporée, portée Québec, résolution contradictions ni contrat funded. |
+| S73 | [Rulebook](https://docs.ownit.xyz/resources/rulebook), [Choose](https://docs.ownit.xyz/getting-started/choosing-a-challenge), [Claim](https://docs.ownit.xyz/trading/funding), ouverts via navigation Terms 01-01-2027 | Recoupement S18/S28 ; refund et inactivité, accès funded | Pages aide non datées/versionnées dans lecture, contradictions persistent ; pas d'audit indépendant ni garantie. |
+[V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](50_V24_D03_EVIDENCE_STATE.json).
