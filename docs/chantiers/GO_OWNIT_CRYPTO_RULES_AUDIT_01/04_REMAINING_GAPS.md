@@ -15,7 +15,7 @@ topic_keys:
   - rules_audit
 surface: chantier
 source_kind: canonical
-updated_at: 2027-01-01
+updated_at: 2027-01-02
 links:
   - docs/chantiers/GO_OWNIT_CRYPTO_PROP_CHALLENGE_PARENT_01/PARENT_STATE.md
   - docs/chantiers/GO_OWNIT_CRYPTO_RULES_AUDIT_01/00_INITIAL_PROJECT_DOC.md
@@ -24,7 +24,9 @@ links:
 
 # 15_REMAINING_GAP / 16_TODO — V17 (registre Gxx historique conservé)
 
-> **État V24 prioritaire :** D03 PARTIAL_CHECKOUT_TERMS_CORROBORATED_NO_CLOSURE ; S71/E11 5K checkout 24,50 $ après remise, S72–S73 Terms/Rulebook/Choose/Claim relus ; G01/G03/G04/G08 OPEN, 18 non levés, G09 V22, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](50_V24_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V24 D03 checkout 5K et Terms documentés, attendre clauses funded/Risk Disclosure, réconciliation refund/activation et conditions/frais de paiement ; D04 partiel, D02 reportée ; aucun V25 automatique.
+> **État V25 prioritaire :** V25 revue documentaire privée ; source, contenu et qualification détaillée conservés hors dépôt public. Aucun changement de statut ni de critère des 18 gates ; DQ0 HOLD, D03 V24 et D04 V22 partiels, D02 reportée. NO GO achat et runtime. [V25](51_V25_PRIVATE_EVIDENCE_REVIEW_PUBLIC_STATE.md), [état JSON](52_V25_PUBLIC_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V25 revue documentaire privée, aucune levée ; attendre pièces versionnées applicables et preuves indépendantes qualifiantes ; D03/D04 partiels, D02 reportée ; aucun V26 automatique.
+
+> **État V24 historique (supplantée par V25) :** D03 PARTIAL_CHECKOUT_TERMS_CORROBORATED_NO_CLOSURE ; S71/E11 5K checkout 24,50 $ après remise, S72–S73 Terms/Rulebook/Choose/Claim relus ; G01/G03/G04/G08 OPEN, 18 non levés, G09 V22, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](50_V24_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V24 D03 checkout 5K et Terms documentés, attendre clauses funded/Risk Disclosure, réconciliation refund/activation et conditions/frais de paiement ; D04 partiel, D02 reportée ; aucun V25 automatique.
 
 > **État V23 historique (supplanté par V24) :** D03 partiel, S70 quatre captures opérateur : 5K nouveau prix affiché 24,50/49 $, 10K/règles corroborés ; G01/G03/G04/G08 ouverts, 18 non levés. D04 V22 partiel G09 P0, DQ0 HOLD, D02 reportée ; aucun achat, relance ni runtime. [V23](47_V23_D03_PRE_PURCHASE_AUDIT.md), [état JSON](48_V23_D03_EVIDENCE_STATE.json). NEXT_GO : WAIT_SUBSTANTIVE_EVIDENCE — même GO_OWNIT_CRYPTO_RULES_AUDIT_01, OPEN/BLOCKED ; V23 D03 preuves UI partielles enregistrées, attendre checkout préconfirmation expurgé et conditions, D04 partiel, D02 reportée ; aucun V24 automatique.
 
@@ -120,3 +122,7 @@ G09 P0 OPEN, preuve partielle substantielle de programme, autorité, historique,
 | G04 P0 | §5.7.3 activation 30j, possibilité demande de réactivation sous six mois après suspension ; §12.2.3 90j et perte persistante 8–10 % ; §12.2.4 résiliation sans motif ; §14 modifications. Rulebook : fill 90j et exception position ouverte, règles figées à achat ; évaluation sans délai de réussite distincte. | Harmoniser déclencheurs, exceptions, plafond 8 %, règle de modification et résiliation, portée et version. | OPEN |
 | G08 P1 | Checkout 5K affiche total net 24,50 $, 50 %, devise USD d'après Terms §3.7 et taxes dues par OWNIT incluses §3.9 ; frais transaction/conversion possibles §3.8. | Frais réellement applicables, montant net à transférer, éligibilité/durée remise, version applicable, 10K non confirmé au checkout si retenu. Aucun paiement pour obtenir preuve. | OPEN |
 [V24](49_V24_D03_CHECKOUT_TERMS_RECONCILIATION.md), [état JSON](50_V24_D03_EVIDENCE_STATE.json).
+
+## Actualisation V25 — 02-01-2027 (état public minimal)
+V25 : aucune levée, registre G01–G09 et DQ0-R01–R09 identique au V17 ; dernières qualifications publiques V21–V24 conservées. Toute preuve privée est traitée hors dépôt. Reprendre uniquement sur preuve substantielle ; aucun déblocage implicite.
+[V25](51_V25_PRIVATE_EVIDENCE_REVIEW_PUBLIC_STATE.md), [état JSON](52_V25_PUBLIC_EVIDENCE_STATE.json).
